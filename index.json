@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "updatedAt": "2026-11-24T16:58:37.100Z",
+  "updatedAt": "2026-12-05T00:30:31.346Z",
   "entries": [
     {
       "hash": "1507476c002f2457",
@@ -6240,6 +6240,89 @@
       "problems": 0
     },
     {
+      "hash": "66194f3a16077b36",
+      "plugin": "Spectral Time",
+      "maker": "Ableton",
+      "format": "STOCK",
+      "daw": "ableton",
+      "logicPlugin": null,
+      "category": "fx",
+      "knobs": [
+        "Fade In",
+        "XFade %",
+        "Fade Out",
+        "Sensitivity",
+        "Delay Tilt",
+        "Delay Spray",
+        "Delay Mask",
+        "Dry Wet",
+        "Time Syncd",
+        "Delay Synced",
+        "Time ms",
+        "Feedback",
+        "Shift",
+        "Stereo",
+        "Delay Mix",
+        "Dry Wet"
+      ],
+      "buttons": [
+        "Mode",
+        "Onset / Sync",
+        "Freeze",
+        "Fade Type",
+        "Device On",
+        "Delay On",
+        "Mode",
+        "Device On"
+      ],
+      "file": "mappings/ableton/Spectral Time (Ableton stock).json",
+      "sha1": "52ede1855c2cbd3f2e92697f73d264a0e6be64dd",
+      "label": "approved",
+      "checkedIn": {
+        "daw": "ableton",
+        "version": "12.4.16"
+      },
+      "credit": null,
+      "live11": {
+        "file": "mappings/ableton-live11/Spectral Time (Ableton stock).json",
+        "sha1": "3e082a2a7bc65be87ac62b8b3cc2b5d46101355e",
+        "knobs": [
+          "Fade In",
+          "XFade %",
+          "Fade Out",
+          "Sensitivity",
+          "Delay Tilt",
+          "Delay Spray",
+          "Delay Mask",
+          "Dry Wet",
+          "Time Syncd",
+          "Delay Time D",
+          "Time ms",
+          "Feedback",
+          "Shift",
+          "Stereo",
+          "Delay Mix",
+          "Dry Wet"
+        ],
+        "buttons": [
+          "Mode",
+          "Onset / Sync",
+          "Freeze",
+          "Fade Type",
+          "Device On",
+          "Delay On",
+          "Device On"
+        ],
+        "leftOut": [
+          "Mode"
+        ]
+      },
+      "addedAt": "2026-12-05T00:30:31.346Z",
+      "updatedAt": "2026-12-05T00:30:31.346Z",
+      "worksForMe": 0,
+      "problems": 0
+    },
+    {
       "hash": "33660a030872675c",
       "plugin": "SSL Digicrush",
       "maker": "SSL",
@@ -7258,6 +7341,36 @@
       "credit": null,
       "addedAt": "2026-11-19T23:24:00.403Z",
       "updatedAt": "2026-11-19T23:24:00.403Z",
+      "worksForMe": 0,
+      "problems": 0
+    },
+    {
+      "hash": "6a7e183b3324177f",
+      "plugin": "Distructor",
+      "maker": "FL Studio (stock plugins)",
+      "format": "",
+      "daw": "fl",
+      "logicPlugin": null,
+      "flStock": true,
+      "category": "saturation",
+      "knobs": [
+        "Input",
+        "Cutoff",
+        "Resonance",
+        "Output",
+        "Mix"
+      ],
+      "buttons": [],
+      "file": "mappings/fl/Distructor (FL Studio stock).json",
+      "sha1": "ee718fba4823c67c661c7d950a98b73d97242bc3",
+      "label": "approved",
+      "checkedIn": {
+        "daw": "fl",
+        "version": "26.2"
+      },
+      "credit": null,
+      "addedAt": "2026-12-05T00:30:31.346Z",
+      "updatedAt": "2026-12-05T00:30:31.346Z",
       "worksForMe": 0,
       "problems": 0
     },
