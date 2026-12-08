@@ -1,12 +1,12 @@
 # ROTO-CONTROL Mapping Library
 
-Ready-made plugin mappings for the Melbourne Instruments ROTO-CONTROL, for Ableton Live, Logic Pro and Bitwig Studio.
+Ready-made plugin mappings for the Melbourne Instruments ROTO-CONTROL, for Ableton Live, Logic Pro, Bitwig Studio and FL Studio.
 
 This is an independent library. It isn't made or checked by Melbourne Instruments.
 
 ## What's here
 
-- `mappings/ableton/`, `mappings/logic/`, `mappings/bitwig/`: one file per plugin, named after the plugin and its format, for example `Decapitator (AU).json` or `ChromaVerb (Logic stock).json`.
+- `mappings/ableton/`, `mappings/logic/`, `mappings/bitwig/`, `mappings/fl/`: one file per plugin, named after the plugin and its format, for example `Decapitator (AU).json`, `ChromaVerb (Logic stock).json` or `Decapitator (FL Studio).json` (one FL Studio file serves the plugin's AU and VST3).
 - `index.json`: the list of every mapping, with its plugin, developer, type and label.
 
 Each mapping has a label:
