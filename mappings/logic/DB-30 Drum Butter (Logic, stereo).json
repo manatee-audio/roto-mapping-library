@@ -6,7 +6,7 @@
     "knobs": [
         {
             "controlIndex": 0,
-            "mappedParam": 2,
+            "mappedParam": 45,
             "paramHash": "01475a427445",
             "macroParam": false,
             "minValue": 0,
@@ -38,7 +38,7 @@
         },
         {
             "controlIndex": 1,
-            "mappedParam": 4,
+            "mappedParam": 37,
             "paramHash": "12337e242536",
             "macroParam": false,
             "minValue": 0,
@@ -70,7 +70,7 @@
         },
         {
             "controlIndex": 2,
-            "mappedParam": 5,
+            "mappedParam": 56,
             "paramHash": "605e1a60213e",
             "macroParam": false,
             "minValue": 0,
@@ -102,7 +102,7 @@
         },
         {
             "controlIndex": 3,
-            "mappedParam": 6,
+            "mappedParam": 70,
             "paramHash": "633432260717",
             "macroParam": false,
             "minValue": 0,
@@ -134,7 +134,7 @@
         },
         {
             "controlIndex": 4,
-            "mappedParam": 7,
+            "mappedParam": 0,
             "paramHash": "1c443918194d",
             "macroParam": false,
             "minValue": 0,
@@ -166,7 +166,7 @@
         },
         {
             "controlIndex": 5,
-            "mappedParam": 8,
+            "mappedParam": 38,
             "paramHash": "073b024e5b27",
             "macroParam": false,
             "minValue": 0,
@@ -198,7 +198,7 @@
         },
         {
             "controlIndex": 6,
-            "mappedParam": 1,
+            "mappedParam": 72,
             "paramHash": "7e32591c5c3a",
             "macroParam": false,
             "minValue": 0,
@@ -230,7 +230,7 @@
         },
         {
             "controlIndex": 7,
-            "mappedParam": 72,
+            "mappedParam": 29,
             "paramHash": "1c2f3a380305",
             "macroParam": false,
             "minValue": 0,
@@ -264,7 +264,7 @@
     "buttons": [
         {
             "controlIndex": 6,
-            "mappedParam": 62,
+            "mappedParam": 49,
             "paramHash": "296f3a125d42",
             "minValue": 0,
             "maxValue": 127,
@@ -295,7 +295,7 @@
         },
         {
             "controlIndex": 7,
-            "mappedParam": 0,
+            "mappedParam": 67,
             "paramHash": "12687f04484f",
             "minValue": 0,
             "maxValue": 127,

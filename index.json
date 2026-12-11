@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "updatedAt": "2026-12-11T15:55:51.412Z",
+  "updatedAt": "2026-12-11T15:57:45.002Z",
   "entries": [
     {
       "hash": "1507476c002f2457",
@@ -7620,15 +7620,15 @@
         "Bypass"
       ],
       "file": "mappings/logic/DB-30 Drum Butter (Logic, stereo).json",
-      "sha1": "8ff17ee3912267de2882d6a399a814652320a3d6",
+      "sha1": "494969930936aa53183f46d11c147a4dc0a11acb",
       "label": "approved",
       "checkedIn": {
         "daw": "logic",
-        "version": ""
+        "version": "12.4"
       },
       "credit": null,
       "addedAt": "2026-11-19T13:30:26.236Z",
-      "updatedAt": "2026-11-19T13:30:26.236Z",
+      "updatedAt": "2026-12-11T15:57:45.002Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -7659,15 +7659,15 @@
         "Bypass"
       ],
       "file": "mappings/logic/DB-30 Drum Butter (Logic, mono).json",
-      "sha1": "01009879d4b74b1165fdbcaab6983af8d7589b69",
+      "sha1": "9bcc7a445940204d80e781ed6bb25ab8c88eb621",
       "label": "approved",
       "checkedIn": {
         "daw": "logic",
-        "version": ""
+        "version": "12.4"
       },
       "credit": null,
       "addedAt": "2026-11-19T13:30:26.236Z",
-      "updatedAt": "2026-11-19T13:30:26.236Z",
+      "updatedAt": "2026-12-11T15:57:45.002Z",
       "worksForMe": 0,
       "problems": 0
     },
