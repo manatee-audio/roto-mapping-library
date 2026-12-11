@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "updatedAt": "2026-12-05T00:30:31.346Z",
+  "updatedAt": "2026-12-11T15:55:51.412Z",
   "entries": [
     {
       "hash": "1507476c002f2457",
@@ -8555,6 +8555,52 @@
       "credit": null,
       "addedAt": "2026-11-20T15:15:17.074Z",
       "updatedAt": "2026-11-20T15:15:17.074Z",
+      "worksForMe": 0,
+      "problems": 0
+    },
+    {
+      "hash": "0527473f6a4d381e",
+      "plugin": "Kraftur",
+      "maker": "Soundtheory",
+      "format": "AU",
+      "daw": "logic",
+      "logicPlugin": {
+        "name": "Kraftur",
+        "channels": "stereo",
+        "stock": false
+      },
+      "category": "clipper",
+      "knobs": [
+        "Drive",
+        "Offset",
+        "Knee",
+        "Low Shift",
+        "Mid Shift",
+        "High Shift",
+        "Mix",
+        "LoBandTrnsto",
+        "HiBandTrnsto",
+        "ClppngCeilng",
+        "Output Gain",
+        "Mix"
+      ],
+      "buttons": [
+        "Band Solo",
+        "Bypass",
+        "Clip",
+        "Match",
+        "Bypass"
+      ],
+      "file": "mappings/logic/Kraftur (Logic, stereo).json",
+      "sha1": "40e64938c02cc0e29982ce94b2f505e2ff1d81a7",
+      "label": "approved",
+      "checkedIn": {
+        "daw": "logic",
+        "version": "12.4"
+      },
+      "credit": null,
+      "addedAt": "2026-12-11T15:55:51.412Z",
+      "updatedAt": "2026-12-11T15:55:51.412Z",
       "worksForMe": 0,
       "problems": 0
     },
