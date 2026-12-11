@@ -102,7 +102,7 @@
         },
         {
             "controlIndex": 4,
-            "mappedParam": 6,
+            "mappedParam": 41,
             "paramHash": "07254f6e1109",
             "macroParam": false,
             "minValue": 0,
@@ -166,7 +166,7 @@
         },
         {
             "controlIndex": 6,
-            "mappedParam": 4,
+            "mappedParam": 5,
             "paramHash": "3a6338343100",
             "macroParam": false,
             "minValue": 0,
@@ -232,7 +232,7 @@
     "buttons": [
         {
             "controlIndex": 6,
-            "mappedParam": 5,
+            "mappedParam": 13,
             "paramHash": "3f2e295e1c3d",
             "minValue": 0,
             "maxValue": 127,
@@ -263,7 +263,7 @@
         },
         {
             "controlIndex": 7,
-            "mappedParam": 7,
+            "mappedParam": 42,
             "paramHash": "0d37721a0e4f",
             "minValue": 0,
             "maxValue": 127,

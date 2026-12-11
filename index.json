@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "updatedAt": "2026-12-11T15:57:45.002Z",
+  "updatedAt": "2026-12-11T16:03:09.481Z",
   "entries": [
     {
       "hash": "1507476c002f2457",
@@ -8011,7 +8011,7 @@
         "Power"
       ],
       "file": "mappings/logic/Filtron (Logic, mono).json",
-      "sha1": "fbec8ba45cb5d444cd368b2fc0efc4a37519b910",
+      "sha1": "0080458eae5f7dd3ff694aafe8ad781b66e43d85",
       "label": "approved",
       "checkedIn": {
         "daw": "logic",
@@ -8019,7 +8019,7 @@
       },
       "credit": null,
       "addedAt": "2026-11-20T11:25:43.559Z",
-      "updatedAt": "2026-11-20T11:25:43.559Z",
+      "updatedAt": "2026-12-11T16:03:09.481Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -8049,7 +8049,7 @@
         "Power"
       ],
       "file": "mappings/logic/Filtron (Logic, stereo).json",
-      "sha1": "6e0a70299865bc93ab01e3d485328c24fbabf21c",
+      "sha1": "eec496b4bbe6aae486f198e8bf9ef5a419fd29b3",
       "label": "approved",
       "checkedIn": {
         "daw": "logic",
@@ -8057,7 +8057,7 @@
       },
       "credit": null,
       "addedAt": "2026-11-20T11:25:43.559Z",
-      "updatedAt": "2026-11-20T11:25:43.559Z",
+      "updatedAt": "2026-12-11T16:03:09.481Z",
       "worksForMe": 0,
       "problems": 0
     },
