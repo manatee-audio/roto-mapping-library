@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "updatedAt": "2026-12-11T16:03:09.481Z",
+  "updatedAt": "2026-12-11T16:43:35.056Z",
   "entries": [
     {
       "hash": "1507476c002f2457",
@@ -7781,7 +7781,7 @@
         "Bypass"
       ],
       "file": "mappings/logic/Pro-C 2 (Logic, mono).json",
-      "sha1": "64237feee5b403477feaec414549914347b34bd8",
+      "sha1": "a321af8de5126b67deb5a9d77dd4e077773b20c8",
       "label": "approved",
       "checkedIn": {
         "daw": "logic",
@@ -7789,7 +7789,7 @@
       },
       "credit": null,
       "addedAt": "2026-11-19T19:27:19.019Z",
-      "updatedAt": "2026-11-19T19:27:19.019Z",
+      "updatedAt": "2026-12-11T16:43:35.056Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -7821,7 +7821,7 @@
         "Bypass"
       ],
       "file": "mappings/logic/Pro-C 2 (Logic, stereo).json",
-      "sha1": "514b8e976bf10f4c8e582125a33a8a004cb55f22",
+      "sha1": "2ecee83a92072dbe1895690646f1ef7d42463711",
       "label": "approved",
       "checkedIn": {
         "daw": "logic",
@@ -7829,7 +7829,7 @@
       },
       "credit": null,
       "addedAt": "2026-11-19T19:27:19.019Z",
-      "updatedAt": "2026-11-19T19:27:19.019Z",
+      "updatedAt": "2026-12-11T16:43:35.056Z",
       "worksForMe": 0,
       "problems": 0
     },

@@ -230,7 +230,7 @@
         },
         {
             "controlIndex": 7,
-            "mappedParam": 22,
+            "mappedParam": 34,
             "paramHash": "4e2b017c0232",
             "macroParam": false,
             "minValue": 0,
@@ -326,7 +326,7 @@
         },
         {
             "controlIndex": 7,
-            "mappedParam": 27,
+            "mappedParam": 39,
             "paramHash": "12687f04484f",
             "minValue": 0,
             "maxValue": 127,
