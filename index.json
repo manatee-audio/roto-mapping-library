@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "updatedAt": "2026-12-11T18:54:23.199Z",
+  "updatedAt": "2026-12-20T00:27:28.608Z",
   "entries": [
     {
       "hash": "1507476c002f2457",
@@ -7345,6 +7345,38 @@
       "problems": 0
     },
     {
+      "hash": "6b7f077e113c5f1f",
+      "plugin": "Brickwall Limiter",
+      "maker": "Cubase (stock plugins)",
+      "format": "",
+      "daw": "cubase",
+      "logicPlugin": null,
+      "cubaseStock": true,
+      "category": "limiter",
+      "knobs": [
+        "Threshold",
+        "Release",
+        "DIC"
+      ],
+      "buttons": [
+        "Link",
+        "Auto Release",
+        "Bypass"
+      ],
+      "file": "mappings/cubase/Brickwall Limiter (Cubase stock).json",
+      "sha1": "277d13e6842a0533ee9d1d93eb08451464e7a656",
+      "label": "approved",
+      "checkedIn": {
+        "daw": "cubase",
+        "version": "16"
+      },
+      "credit": null,
+      "addedAt": "2026-12-20T00:27:28.608Z",
+      "updatedAt": "2026-12-20T00:27:28.608Z",
+      "worksForMe": 0,
+      "problems": 0
+    },
+    {
       "hash": "6a7e183b3324177f",
       "plugin": "Distructor",
       "maker": "FL Studio (stock plugins)",
@@ -7512,50 +7544,25 @@
       },
       "category": "reverb",
       "knobs": [
-        "Predelay",
-        "DECAY",
+        "Room Type",
         "Attack",
         "Size",
         "Density",
+        "Decay Time",
         "Distance",
         "Dry",
         "Wet",
-        "Low Cut Freq",
-        "Lo Sh Gain",
-        "Lo Peak Gain",
-        "Hi Peak Gain",
-        "Hi Sh Gain",
-        "Hi Cut Freq",
-        "LoSh Freq",
-        "LoSh Ratio",
-        "LoPk Freq",
-        "LoPk Ratio",
-        "HiPk Freq",
-        "HiPk Ratio",
-        "HiSh Freq",
-        "HiSh Ratio",
-        "Mod Speed",
-        "Mod Depth",
-        "Mod Source",
-        "ModSmoothing",
-        "Earl/LateMix",
-        "Width",
-        "MM Freq",
-        "Quality"
+        "Predelay"
       ],
       "buttons": [
-        "Visualizer",
+        "Dcy Time Syn",
+        "Freeze",
         "EQ On/Off",
-        "LoCutOn/Off",
-        "Lo Sh On/Off",
-        "LoPeakOn/Off",
-        "HiPeakOn/Off",
-        "Hi Sh On/Off",
-        "HiCutOn/Off",
-        "Mono Maker"
+        "Visualizer",
+        "Predelay Syn"
       ],
       "file": "mappings/logic/ChromaVerb (Logic stock, stereo).json",
-      "sha1": "c0f5d02c5bc1197916a6102a5bb260c4e697a326",
+      "sha1": "4ea5407cb7e249e6db9a47263666fe185bf260e4",
       "label": "approved",
       "checkedIn": {
         "daw": "logic",
@@ -7563,7 +7570,7 @@
       },
       "credit": null,
       "addedAt": "2026-12-11T18:54:23.199Z",
-      "updatedAt": "2026-12-11T18:54:23.199Z",
+      "updatedAt": "2026-12-20T00:27:28.608Z",
       "worksForMe": 0,
       "problems": 0
     },
