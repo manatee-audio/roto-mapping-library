@@ -1,0 +1,73 @@
+{
+    "version": 1,
+    "type": "PLUGIN",
+    "name": "FL Soft Clip",
+    "hash": "450a004d127b2042",
+    "knobs": [
+        {
+            "controlIndex": 0,
+            "mappedParam": 0,
+            "paramHash": "18291d435d2f",
+            "macroParam": false,
+            "minValue": 0,
+            "maxValue": 16383,
+            "controlName": "Threshold",
+            "colorScheme": 14,
+            "hapticMode": 0,
+            "hapticIndent1": 255,
+            "hapticIndent2": 255,
+            "hapticSteps": 0,
+            "stepNames": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        },
+        {
+            "controlIndex": 1,
+            "mappedParam": 1,
+            "paramHash": "7e6151596f08",
+            "macroParam": false,
+            "minValue": 0,
+            "maxValue": 16383,
+            "controlName": "Post Gain",
+            "colorScheme": 16,
+            "hapticMode": 0,
+            "hapticIndent1": 255,
+            "hapticIndent2": 255,
+            "hapticSteps": 0,
+            "stepNames": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        }
+    ],
+    "buttons": []
+}

@@ -1,0 +1,73 @@
+{
+    "version": 1,
+    "type": "PLUGIN",
+    "name": "FL BassBoost",
+    "hash": "5807345e2412096e",
+    "knobs": [
+        {
+            "controlIndex": 0,
+            "mappedParam": 0,
+            "paramHash": "4144095e4975",
+            "macroParam": false,
+            "minValue": 0,
+            "maxValue": 16383,
+            "controlName": "Freq",
+            "colorScheme": 1,
+            "hapticMode": 0,
+            "hapticIndent1": 255,
+            "hapticIndent2": 255,
+            "hapticSteps": 0,
+            "stepNames": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        },
+        {
+            "controlIndex": 1,
+            "mappedParam": 1,
+            "paramHash": "4972026c5262",
+            "macroParam": false,
+            "minValue": 0,
+            "maxValue": 16383,
+            "controlName": "Amount",
+            "colorScheme": 24,
+            "hapticMode": 0,
+            "hapticIndent1": 255,
+            "hapticIndent2": 255,
+            "hapticSteps": 0,
+            "stepNames": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        }
+    ],
+    "buttons": []
+}

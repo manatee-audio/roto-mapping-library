@@ -1,0 +1,73 @@
+{
+    "version": 1,
+    "type": "PLUGIN",
+    "name": "Hi-Drive",
+    "hash": "325f401004240b50",
+    "knobs": [
+        {
+            "controlIndex": 0,
+            "mappedParam": 0,
+            "paramHash": "783e3f703a56",
+            "macroParam": false,
+            "minValue": 0,
+            "maxValue": 16383,
+            "controlName": "Level",
+            "colorScheme": 16,
+            "hapticMode": 0,
+            "hapticIndent1": 255,
+            "hapticIndent2": 255,
+            "hapticSteps": 0,
+            "stepNames": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        }
+    ],
+    "buttons": [
+        {
+            "controlIndex": 0,
+            "mappedParam": 1,
+            "paramHash": "2c317f58595c",
+            "minValue": 0,
+            "maxValue": 127,
+            "controlName": "Boost Mode",
+            "colorScheme": 16,
+            "ledOnColor": 13,
+            "ledOffColor": 70,
+            "hapticMode": 1,
+            "hapticSteps": 2,
+            "stepNames": [
+                "Off",
+                "On",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        }
+    ]
+}

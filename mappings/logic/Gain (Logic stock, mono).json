@@ -1,0 +1,41 @@
+{
+    "version": 1,
+    "type": "PLUGIN",
+    "name": "Gain",
+    "hash": "79443844727d2812",
+    "knobs": [
+        {
+            "controlIndex": 0,
+            "mappedParam": 0,
+            "paramHash": "3f34213e3337",
+            "macroParam": false,
+            "minValue": 0,
+            "maxValue": 16383,
+            "controlName": "Gain",
+            "colorScheme": 16,
+            "hapticMode": 0,
+            "hapticIndent1": 255,
+            "hapticIndent2": 255,
+            "hapticSteps": 0,
+            "stepNames": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        }
+    ],
+    "buttons": []
+}

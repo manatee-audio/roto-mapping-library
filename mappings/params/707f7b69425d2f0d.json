@@ -1,0 +1,206 @@
+{
+ "format": "AU",
+ "name": "PrimalTap",
+ "shown": [
+  "Bypass",
+  "AB_Link",
+  "Sync_Mode_A",
+  "Sync_Mode_B",
+  "Time_A",
+  "Beats_A",
+  "Time_B",
+  "Beats_B",
+  "Delay_Adjust",
+  "Multiply",
+  "Input_Gain",
+  "Algorithm",
+  "Feedback_A",
+  "Feedback_B",
+  "Output_Gain_A",
+  "Output_Gain_B",
+  "Mix",
+  "VCO_Depth",
+  "VCO_Rate",
+  "Freeze",
+  "Rolloff_Mode",
+  "High_Cut",
+  "Low_Cut",
+  "Output_Pan_A",
+  "Output_Pan_B",
+  "Output_Polarity_A",
+  "Output_Polarity_B",
+  "VCO_Depth_A",
+  "VCO_Depth_B",
+  "VCO_Polarity_A",
+  "VCO_Polarity_B",
+  "VCO_Shape",
+  "Tempo"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "AB_Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync_Mode_A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync_Mode_B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time_A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beats_A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time_B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beats_B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay_Adjust",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Multiply",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input_Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Algorithm",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback_A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback_B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_Gain_A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_Gain_B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCO_Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCO_Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freeze",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rolloff_Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High_Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low_Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_Pan_A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_Pan_B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_Polarity_A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_Polarity_B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCO_Depth_A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCO_Depth_B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCO_Polarity_A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCO_Polarity_B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCO_Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tempo",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

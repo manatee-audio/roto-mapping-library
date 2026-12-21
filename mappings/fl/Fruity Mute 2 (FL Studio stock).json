@@ -1,0 +1,73 @@
+{
+    "version": 1,
+    "type": "PLUGIN",
+    "name": "FL Mute 2",
+    "hash": "730d17122f327715",
+    "knobs": [
+        {
+            "controlIndex": 0,
+            "mappedParam": 0,
+            "paramHash": "141f3e226955",
+            "macroParam": false,
+            "minValue": 0,
+            "maxValue": 16383,
+            "controlName": "Mute",
+            "colorScheme": 1,
+            "hapticMode": 0,
+            "hapticIndent1": 255,
+            "hapticIndent2": 255,
+            "hapticSteps": 0,
+            "stepNames": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        },
+        {
+            "controlIndex": 1,
+            "mappedParam": 1,
+            "paramHash": "04445e6e1b2a",
+            "macroParam": false,
+            "minValue": 0,
+            "maxValue": 16383,
+            "controlName": "Channel",
+            "colorScheme": 24,
+            "hapticMode": 0,
+            "hapticIndent1": 255,
+            "hapticIndent2": 255,
+            "hapticSteps": 0,
+            "stepNames": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        }
+    ],
+    "buttons": []
+}

@@ -1,0 +1,73 @@
+{
+    "version": 1,
+    "type": "PLUGIN",
+    "name": "FL Balance",
+    "hash": "3c342a23376d7d1a",
+    "knobs": [
+        {
+            "controlIndex": 0,
+            "mappedParam": 0,
+            "paramHash": "6b3c7168771b",
+            "macroParam": false,
+            "minValue": 0,
+            "maxValue": 16383,
+            "controlName": "Balance",
+            "colorScheme": 82,
+            "hapticMode": 2,
+            "hapticIndent1": 255,
+            "hapticIndent2": 255,
+            "hapticSteps": 0,
+            "stepNames": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        },
+        {
+            "controlIndex": 1,
+            "mappedParam": 1,
+            "paramHash": "2f013160764f",
+            "macroParam": false,
+            "minValue": 0,
+            "maxValue": 16383,
+            "controlName": "Volume",
+            "colorScheme": 16,
+            "hapticMode": 0,
+            "hapticIndent1": 101,
+            "hapticIndent2": 255,
+            "hapticSteps": 0,
+            "stepNames": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        }
+    ],
+    "buttons": []
+}

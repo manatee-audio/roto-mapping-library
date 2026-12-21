@@ -1,0 +1,73 @@
+{
+    "version": 1,
+    "type": "PLUGIN",
+    "name": "UAD Studio D",
+    "hash": "606f55417f52002d",
+    "knobs": [
+        {
+            "controlIndex": 7,
+            "mappedParam": 1,
+            "paramHash": "1f506f794e72",
+            "macroParam": false,
+            "minValue": 0,
+            "maxValue": 16383,
+            "controlName": "Mod Mode",
+            "colorScheme": 5,
+            "hapticMode": 1,
+            "hapticIndent1": 255,
+            "hapticIndent2": 255,
+            "hapticSteps": 16,
+            "stepNames": [
+                "Off",
+                "1",
+                "2",
+                "1+2",
+                "3",
+                "1+3",
+                "2+3",
+                "1+2+3",
+                "4",
+                "1+4",
+                "2+4",
+                "1+2+4",
+                "3+4",
+                "1+3+4",
+                "2+3+4",
+                "All"
+            ]
+        }
+    ],
+    "buttons": [
+        {
+            "controlIndex": 7,
+            "mappedParam": 3,
+            "paramHash": "75482b524351",
+            "minValue": 0,
+            "maxValue": 127,
+            "controlName": "Power",
+            "colorScheme": 11,
+            "ledOnColor": 13,
+            "ledOffColor": 70,
+            "hapticMode": 1,
+            "hapticSteps": 2,
+            "stepNames": [
+                "Off",
+                "On",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        }
+    ]
+}

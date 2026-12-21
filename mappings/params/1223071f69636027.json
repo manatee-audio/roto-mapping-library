@@ -1,0 +1,116 @@
+{
+ "format": "AU",
+ "name": "UAD Cooper Time Cube",
+ "shown": [
+  "Tempo Sync",
+  "Send",
+  "Gain",
+  "Coils",
+  "Color",
+  "HP Filter",
+  "Treble",
+  "Bass",
+  "Delay A",
+  "Delay B",
+  "Decay A",
+  "Decay B",
+  "Pan A",
+  "Pan B",
+  "Echo Vol A",
+  "Echo Vol B",
+  "Wet Solo",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Tempo Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Send",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Coils",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Decay A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Decay B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Vol A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Vol B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}
