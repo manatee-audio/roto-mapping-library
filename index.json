@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "updatedAt": "2026-12-20T00:27:28.608Z",
+  "updatedAt": "2026-12-21T13:19:20.750Z",
   "entries": [
     {
       "hash": "1507476c002f2457",
@@ -7403,6 +7403,72 @@
       "credit": null,
       "addedAt": "2026-12-05T00:30:31.346Z",
       "updatedAt": "2026-12-05T00:30:31.346Z",
+      "worksForMe": 0,
+      "problems": 0
+    },
+    {
+      "hash": "4a70013c74043d3d",
+      "plugin": "Adaptive Limiter",
+      "maker": "Logic (stock plugins)",
+      "format": "STOCK",
+      "daw": "logic",
+      "logicPlugin": {
+        "name": "Adaptive Limiter",
+        "channels": "stereo",
+        "stock": true
+      },
+      "category": "limiter",
+      "knobs": [
+        "Gain",
+        "Out Ceiling",
+        "Lookahead"
+      ],
+      "buttons": [
+        "Remove DC"
+      ],
+      "file": "mappings/logic/Adaptive Limiter (Logic stock, stereo).json",
+      "sha1": "08772ede9cd5b465e2f0723d252925f9bd7fbe85",
+      "label": "approved",
+      "checkedIn": {
+        "daw": "logic",
+        "version": "12.4"
+      },
+      "credit": null,
+      "addedAt": "2026-12-21T13:19:20.750Z",
+      "updatedAt": "2026-12-21T13:19:20.750Z",
+      "worksForMe": 0,
+      "problems": 0
+    },
+    {
+      "hash": "7e05023c1c59357f",
+      "plugin": "Adaptive Limiter",
+      "maker": "Logic (stock plugins)",
+      "format": "STOCK",
+      "daw": "logic",
+      "logicPlugin": {
+        "name": "Adaptive Limiter",
+        "channels": "mono",
+        "stock": true
+      },
+      "category": "limiter",
+      "knobs": [
+        "Gain",
+        "Out Ceiling",
+        "Lookahead"
+      ],
+      "buttons": [
+        "Remove DC"
+      ],
+      "file": "mappings/logic/Adaptive Limiter (Logic stock, mono).json",
+      "sha1": "1274b62a52e82d9de957dec6706d06d335e82848",
+      "label": "approved",
+      "checkedIn": {
+        "daw": "logic",
+        "version": "12.4"
+      },
+      "credit": null,
+      "addedAt": "2026-12-21T13:19:20.750Z",
+      "updatedAt": "2026-12-21T13:19:20.750Z",
       "worksForMe": 0,
       "problems": 0
     },
