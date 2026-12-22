@@ -10,4 +10,8 @@ When you share a mapping to the ROTO-CONTROL Mapping Library, you agree to these
 6. **Mappings only.** Share mapping files only. Never plugin files, presets, samples or anything else that belongs to someone else.
 7. **As it is.** Community mappings aren't checked by us and come with no promise that they work. Use them at your own risk.
 
+## Mappings by Manatee Audio
+
+Mappings by Manatee Audio are free to use with your ROTO-CONTROL. Don't sell them or republish the collection.
+
 Questions or a mapping you'd like removed: open an issue in this repository.
