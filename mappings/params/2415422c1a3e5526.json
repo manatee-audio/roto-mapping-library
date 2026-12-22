@@ -1,0 +1,164 @@
+{
+ "format": "AU",
+ "name": "MixWave DW Fearn VT-5",
+ "shown": [
+  "Bypass",
+  "Input Level",
+  "Oversampling",
+  "Mix",
+  "Output Level",
+  "Input Filter On/Off",
+  "Input Highpass Frequency",
+  "Input Lowpass Frequency",
+  "Output Filter On/Off",
+  "Output Highpass Frequency",
+  "Output Lowpass Frequency",
+  "VT-5 On/Off",
+  "VT-5 EQ In-Out",
+  "VT-5 Input Level",
+  "VT-5 Low Cut",
+  "VT-5 Low Cut Freq",
+  "VT-5 Low Boost",
+  "VT-5 Low Boost Freq",
+  "VT-5 Mid Cut",
+  "VT-5 Mid Cut Freq",
+  "VT-5 High Boost",
+  "VT-5 High Boost Freq",
+  "VT-5 HF Q",
+  "VT-5 High Cut",
+  "VT-5 High Cut Freq",
+  "VT-5 Clean Mode On/Off"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Input Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oversampling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Filter On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Highpass Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Lowpass Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Filter On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Highpass Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Lowpass Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VT-5 On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VT-5 EQ In-Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VT-5 Input Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VT-5 Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VT-5 Low Cut Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VT-5 Low Boost",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VT-5 Low Boost Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VT-5 Mid Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VT-5 Mid Cut Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VT-5 High Boost",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VT-5 High Boost Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VT-5 HF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VT-5 High Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VT-5 High Cut Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VT-5 Clean Mode On/Off",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

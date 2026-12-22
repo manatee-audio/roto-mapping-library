@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "updatedAt": "2026-12-21T19:09:03.364Z",
+  "updatedAt": "2026-12-22T11:36:40.817Z",
   "entries": [
     {
       "hash": "155563571c69754d",
@@ -1533,7 +1533,7 @@
         "Mode",
         "Device On"
       ],
-      "file": "mappings/ableton/Air Mover (VST).json",
+      "file": "mappings/ableton/Air Mover (VST3).json",
       "sha1": "6535bf9f15429fd7a2a44adbf03360e0dcb3ee70",
       "label": "community",
       "checkedIn": null,
@@ -1547,7 +1547,7 @@
         "at": "2026-11-04T19:36:33"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -1645,7 +1645,7 @@
         "DT Phase",
         "Bass Mono"
       ],
-      "file": "mappings/ableton/AIR Tape Double Track (VST).json",
+      "file": "mappings/ableton/AIR Tape Double Track (VST3).json",
       "sha1": "62d2cef16e670b2392d85a55266f0097c1a54bd8",
       "label": "community",
       "checkedIn": null,
@@ -1659,7 +1659,7 @@
         "at": "2026-11-04T19:31:30"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -1767,7 +1767,7 @@
         "Link",
         "Oversample"
       ],
-      "file": "mappings/ableton/AL-1 (VST).json",
+      "file": "mappings/ableton/AL-1 (VST3).json",
       "sha1": "498279f6a9c287ec1c4c8075969763b3a3e43978",
       "label": "community",
       "checkedIn": null,
@@ -1781,7 +1781,7 @@
         "at": "2026-11-04T19:34:12"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -2233,7 +2233,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/ANINA (VST).json",
+      "file": "mappings/ableton/ANINA (VST3).json",
       "sha1": "ba31bb7266c59486509e5b0cde64a8b6acc92a29",
       "label": "community",
       "checkedIn": null,
@@ -2247,7 +2247,7 @@
         "at": "2026-11-04T19:31:47"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -4293,7 +4293,7 @@
         "Device On",
         "DC"
       ],
-      "file": "mappings/ableton/Bite (VST).json",
+      "file": "mappings/ableton/Bite (VST3).json",
       "sha1": "d0190bb7e999e45bcbad9bc7da604db01374e8a4",
       "label": "community",
       "checkedIn": null,
@@ -4307,7 +4307,7 @@
         "at": "2026-11-04T19:33:09"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -8854,7 +8854,7 @@
         "Analog",
         "Duck Mode"
       ],
-      "file": "mappings/ableton/Crystallizer (VST).json",
+      "file": "mappings/ableton/Crystallizer (VST3).json",
       "sha1": "96d3aac0b77d042462b69cde03036c2d43824006",
       "label": "community",
       "checkedIn": null,
@@ -8868,7 +8868,7 @@
         "at": "2026-11-04T19:35:19"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -8976,7 +8976,7 @@
         "Device On",
         "MIDI Latch"
       ],
-      "file": "mappings/ableton/Cthulhu (VST).json",
+      "file": "mappings/ableton/Cthulhu (VST3).json",
       "sha1": "debc26b0cc9f9e6123c0c4257d5a1569ef923451",
       "label": "community",
       "checkedIn": null,
@@ -8990,7 +8990,7 @@
         "at": "2026-11-04T19:47:02"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -9319,7 +9319,7 @@
         "AutoGain",
         "Device On"
       ],
-      "file": "mappings/ableton/Decapitator (VST).json",
+      "file": "mappings/ableton/Decapitator (VST3).json",
       "sha1": "97328c8833410195aa3a43492ce9c9981af2def9",
       "label": "approved",
       "checkedIn": {
@@ -9338,7 +9338,7 @@
       "params": "mappings/params/2e7805071e711f34.json",
       "paramsSha1": "576fad30177072f602f8a28b51c2395fab2f86d3",
       "addedAt": "2026-11-19T13:45:41.976Z",
-      "updatedAt": "2026-11-21T21:45:45.087Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -9515,7 +9515,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/Devil-Loc (VST).json",
+      "file": "mappings/ableton/Devil-Loc (VST3).json",
       "sha1": "0c04836b3f93563deecbf16a535d72424aaebd5e",
       "label": "community",
       "checkedIn": null,
@@ -9529,7 +9529,7 @@
         "at": "2026-11-04T19:35:25"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -9552,7 +9552,7 @@
         "Release",
         "Device On"
       ],
-      "file": "mappings/ableton/Devil-Loc Deluxe (VST).json",
+      "file": "mappings/ableton/Devil-Loc Deluxe (VST3).json",
       "sha1": "b5624e45c703f7f099eb6aafb0a27a3ce1a03a72",
       "label": "community",
       "checkedIn": null,
@@ -9566,7 +9566,7 @@
         "at": "2026-11-04T19:35:27"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -10071,7 +10071,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/Dirty Tape (VST).json",
+      "file": "mappings/ableton/Dirty Tape (VST3).json",
       "sha1": "2aed125da7a4b31ac5975b7ff70d3b700089dc25",
       "label": "community",
       "checkedIn": null,
@@ -10085,7 +10085,7 @@
         "at": "2026-11-04T19:34:56"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -10315,7 +10315,7 @@
         "Air",
         "Device On"
       ],
-      "file": "mappings/ableton/Drawmer S73 (VST).json",
+      "file": "mappings/ableton/Drawmer S73 (VST3).json",
       "sha1": "2ec6a3e5e35925d89b0f6c2d8d1c2d3afb93aafa",
       "label": "community",
       "checkedIn": null,
@@ -10329,7 +10329,7 @@
         "at": "2026-11-04T19:34:58"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -10497,7 +10497,7 @@
         "AM.Mode",
         "Range"
       ],
-      "file": "mappings/ableton/Driver (VST).json",
+      "file": "mappings/ableton/Driver (VST3).json",
       "sha1": "1802f39eeef7ed537e5a076faddea7bbc7901e5b",
       "label": "community",
       "checkedIn": null,
@@ -10511,7 +10511,7 @@
         "at": "2026-11-04T19:33:12"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -10710,7 +10710,7 @@
         "2 Rec Sync",
         "2 Retrig Syn"
       ],
-      "file": "mappings/ableton/Drum Leveler (VST).json",
+      "file": "mappings/ableton/Drum Leveler (VST3).json",
       "sha1": "fdd585128d596e67ce555121ba26f166fceb4ba2",
       "label": "community",
       "checkedIn": null,
@@ -10724,7 +10724,7 @@
         "at": "2026-11-04T19:35:17"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -11425,7 +11425,7 @@
         "Device On",
         "PrimeNumbers"
       ],
-      "file": "mappings/ableton/EchoBoy (VST).json",
+      "file": "mappings/ableton/EchoBoy (VST3).json",
       "sha1": "aa1bfccc891f11053ac4feb71594034131249a70",
       "label": "approved",
       "checkedIn": {
@@ -11444,7 +11444,7 @@
       "params": "mappings/params/3c140b5213040763.json",
       "paramsSha1": "e98ffd1115094a1dfe30ec9a4c77217e4ea76d9e",
       "addedAt": "2026-11-19T15:53:58.613Z",
-      "updatedAt": "2026-11-20T21:04:01.787Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -11586,7 +11586,7 @@
         "Mode",
         "Device On"
       ],
-      "file": "mappings/ableton/EchoBoy Jr (VST).json",
+      "file": "mappings/ableton/EchoBoy Jr (VST3).json",
       "sha1": "836154e73aaddfa06f37a255495f7ba272617574",
       "label": "community",
       "checkedIn": null,
@@ -11600,7 +11600,7 @@
         "at": "2026-11-04T19:35:32"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -12412,7 +12412,7 @@
       "buttons": [
         "On/Off"
       ],
-      "file": "mappings/ableton/ERA 6 De-Esser Pro (VST).json",
+      "file": "mappings/ableton/ERA 6 De-Esser Pro (VST3).json",
       "sha1": "62e0c7c31ef112c83d4544707d7eaa39005d4a2a",
       "label": "community",
       "checkedIn": null,
@@ -12426,7 +12426,7 @@
         "at": "2026-11-04T19:31:24"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -12555,7 +12555,7 @@
       "buttons": [
         "On/Off"
       ],
-      "file": "mappings/ableton/ERA 6 Noise Remover Pro (VST).json",
+      "file": "mappings/ableton/ERA 6 Noise Remover Pro (VST3).json",
       "sha1": "1f512f196ad8d2066e325a3cf78009ed02eaef6c",
       "label": "community",
       "checkedIn": null,
@@ -12569,7 +12569,7 @@
         "at": "2026-11-04T19:31:26"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -12663,7 +12663,7 @@
       "buttons": [
         "On/Off"
       ],
-      "file": "mappings/ableton/ERA 6 Reverb Remover Pro (VST).json",
+      "file": "mappings/ableton/ERA 6 Reverb Remover Pro (VST3).json",
       "sha1": "4077ab35d957c7a0708fceb6154cb8adf9e42c87",
       "label": "community",
       "checkedIn": null,
@@ -12677,7 +12677,7 @@
         "at": "2026-11-04T19:31:27"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -13103,7 +13103,7 @@
         "Auto Gain",
         "Bypass"
       ],
-      "file": "mappings/ableton/FabFilter Pro-C 2 (VST).json",
+      "file": "mappings/ableton/FabFilter Pro-C 2 (VST3).json",
       "sha1": "9437f77e181c08b3fe491191692f5cd5ec75d92f",
       "label": "approved",
       "checkedIn": {
@@ -13120,7 +13120,7 @@
         "at": null
       },
       "addedAt": "2026-11-19T19:00:38.681Z",
-      "updatedAt": "2026-11-19T19:00:38.681Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -13191,7 +13191,7 @@
         "Stereo M/S",
         "Device On"
       ],
-      "file": "mappings/ableton/FabFilter Pro-DS (VST).json",
+      "file": "mappings/ableton/FabFilter Pro-DS (VST3).json",
       "sha1": "d289515b0e5410b4656b6f9b724026a2457d0b18",
       "label": "approved",
       "checkedIn": {
@@ -13208,7 +13208,7 @@
         "at": null
       },
       "addedAt": "2026-11-19T19:27:19.019Z",
-      "updatedAt": "2026-11-19T19:27:19.019Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -13317,7 +13317,7 @@
       "buttons": [
         "Bypass"
       ],
-      "file": "mappings/ableton/FabFilter Pro-L 2 (VST).json",
+      "file": "mappings/ableton/FabFilter Pro-L 2 (VST3).json",
       "sha1": "7529e8c0361e4b5575774276b1547e91fc29f589",
       "label": "approved",
       "checkedIn": {
@@ -13334,7 +13334,7 @@
         "at": null
       },
       "addedAt": "2026-11-20T12:16:31.914Z",
-      "updatedAt": "2026-11-20T12:16:31.914Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -13602,7 +13602,7 @@
         "Analog",
         "Device On"
       ],
-      "file": "mappings/ableton/FilterFreak1 (VST).json",
+      "file": "mappings/ableton/FilterFreak1 (VST3).json",
       "sha1": "b1d0a0575021d9b759da8668bde164d0a56c645e",
       "label": "community",
       "checkedIn": null,
@@ -13616,7 +13616,7 @@
         "at": "2026-11-04T19:35:38"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -13747,7 +13747,7 @@
         "Device On",
         "LFO Trigger"
       ],
-      "file": "mappings/ableton/FilterFreak2 (VST).json",
+      "file": "mappings/ableton/FilterFreak2 (VST3).json",
       "sha1": "3d5ba435e9cd839601da9056d56011516527d729",
       "label": "community",
       "checkedIn": null,
@@ -13761,7 +13761,7 @@
         "at": "2026-11-04T19:35:41"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -13831,7 +13831,7 @@
         "Drive Mode",
         "Power"
       ],
-      "file": "mappings/ableton/Filtron (VST).json",
+      "file": "mappings/ableton/Filtron (VST3).json",
       "sha1": "c5b02c267e56909950ae5806e5d788b1a8750e98",
       "label": "approved",
       "checkedIn": {
@@ -13848,7 +13848,7 @@
         "at": null
       },
       "addedAt": "2026-11-20T11:25:43.559Z",
-      "updatedAt": "2026-11-20T11:25:43.559Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -13873,7 +13873,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/FIN-RETRO (VST).json",
+      "file": "mappings/ableton/FIN-RETRO (VST3).json",
       "sha1": "2f8de2db6e4659eca6c057cd2bedb45773f3a126",
       "label": "community",
       "checkedIn": null,
@@ -13887,7 +13887,7 @@
         "at": "2026-11-04T19:36:51"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -14172,7 +14172,7 @@
       "buttons": [
         "Bypass"
       ],
-      "file": "mappings/ableton/Fresh Air (VST).json",
+      "file": "mappings/ableton/Fresh Air (VST3).json",
       "sha1": "30d5799fb9136a7b32741d8980d60b2176b2b0ce",
       "label": "approved",
       "checkedIn": {
@@ -14189,7 +14189,7 @@
         "at": null
       },
       "addedAt": "2026-11-20T11:29:02.141Z",
-      "updatedAt": "2026-11-20T11:29:02.141Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -14211,7 +14211,7 @@
         "Soft Clip",
         "Device On"
       ],
-      "file": "mappings/ableton/Frontier (VST).json",
+      "file": "mappings/ableton/Frontier (VST3).json",
       "sha1": "b5326d4fb6599274c887e107d0cef1535c45d495",
       "label": "approved",
       "checkedIn": {
@@ -14228,7 +14228,7 @@
         "at": null
       },
       "addedAt": "2026-11-20T12:16:31.914Z",
-      "updatedAt": "2026-11-20T12:16:31.914Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -14522,7 +14522,7 @@
         "AutoGain",
         "Device On"
       ],
-      "file": "mappings/ableton/Gorilla Drive (VST).json",
+      "file": "mappings/ableton/Gorilla Drive (VST3).json",
       "sha1": "4268cad1283b0cbd562b4a6e45a3533842c316e2",
       "label": "approved",
       "checkedIn": {
@@ -14541,7 +14541,7 @@
       "params": "mappings/params/0f4a587e6370780c.json",
       "paramsSha1": "440d2381412c229e0efc9fa234e66135fd2c5264",
       "addedAt": "2026-11-20T13:24:06.399Z",
-      "updatedAt": "2026-11-20T13:24:06.399Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -14827,7 +14827,7 @@
       "buttons": [
         "Bypass"
       ],
-      "file": "mappings/ableton/Gullfoss Master (VST).json",
+      "file": "mappings/ableton/Gullfoss Master (VST3).json",
       "sha1": "80ce3d2db49d90a689e37ab3eedd040cea49453a",
       "label": "approved",
       "checkedIn": {
@@ -14844,7 +14844,7 @@
         "at": null
       },
       "addedAt": "2026-11-20T13:29:31.470Z",
-      "updatedAt": "2026-11-20T13:29:31.470Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -16435,7 +16435,7 @@
         "Scale Link L",
         "Power"
       ],
-      "file": "mappings/ableton/HEARS Perfection (VST).json",
+      "file": "mappings/ableton/HEARS Perfection (VST3).json",
       "sha1": "7a60a603161c143da3e2b522f5d8a8f35ff9fec6",
       "label": "community",
       "checkedIn": null,
@@ -16449,7 +16449,7 @@
         "at": "2026-11-04T19:34:29"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -16512,7 +16512,7 @@
         "Clip",
         "Enabled"
       ],
-      "file": "mappings/ableton/Heatwave (VST).json",
+      "file": "mappings/ableton/Heatwave (VST3).json",
       "sha1": "1ba35ea6295a520f765e7b41dc1b1ae9feb16864",
       "label": "approved",
       "checkedIn": {
@@ -16529,7 +16529,7 @@
         "at": null
       },
       "addedAt": "2026-11-20T13:33:32.926Z",
-      "updatedAt": "2026-11-20T13:33:32.926Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -16652,7 +16652,7 @@
         "Limiter Bypa",
         "Power"
       ],
-      "file": "mappings/ableton/HUM Audio Devices LAAL (VST).json",
+      "file": "mappings/ableton/HUM Audio Devices LAAL (VST3).json",
       "sha1": "c57fc8c198f1d0dd084a6a3ea6e430e927510381",
       "label": "approved",
       "checkedIn": {
@@ -16671,7 +16671,7 @@
       "params": "mappings/params/644f43781f313b0c.json",
       "paramsSha1": "7c068c561dc65a4bf4362f370bc2adaec5b27aa1",
       "addedAt": "2026-11-19T23:31:36.997Z",
-      "updatedAt": "2026-11-20T11:25:43.559Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -18907,7 +18907,7 @@
       "buttons": [
         "Enabled"
       ],
-      "file": "mappings/ableton/kHs Bitcrush (VST).json",
+      "file": "mappings/ableton/kHs Bitcrush (VST3).json",
       "sha1": "e4be62864a0debf73efc86cd7e02c8f838313810",
       "label": "approved",
       "checkedIn": {
@@ -18924,7 +18924,7 @@
         "at": null
       },
       "addedAt": "2026-11-20T14:57:41.281Z",
-      "updatedAt": "2026-11-20T14:57:41.281Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -20200,7 +20200,7 @@
         "Device On",
         "Find"
       ],
-      "file": "mappings/ableton/KickShaper (VST).json",
+      "file": "mappings/ableton/KickShaper (VST3).json",
       "sha1": "d850c3e9709a6bb94825ec4984da87b70a43fbd3",
       "label": "community",
       "checkedIn": null,
@@ -20214,7 +20214,7 @@
         "at": "2026-11-04T19:46:56"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -20286,7 +20286,7 @@
         "Band On",
         "Device On"
       ],
-      "file": "mappings/ableton/Kickstart 2 (VST).json",
+      "file": "mappings/ableton/Kickstart 2 (VST3).json",
       "sha1": "1b0e21e3eb72c574b9f0f86e6fd54beb5ef3d32d",
       "label": "approved",
       "checkedIn": {
@@ -20303,7 +20303,7 @@
         "at": null
       },
       "addedAt": "2026-11-20T15:15:17.074Z",
-      "updatedAt": "2026-11-20T15:15:17.074Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -20402,7 +20402,7 @@
       "buttons": [
         "Clip Bypass"
       ],
-      "file": "mappings/ableton/KNOCK Clipper (VST).json",
+      "file": "mappings/ableton/KNOCK Clipper (VST3).json",
       "sha1": "85aacd19d08a3f4b2d3e96967db0fa32f4362346",
       "label": "community",
       "checkedIn": null,
@@ -20416,7 +20416,7 @@
         "at": "2026-11-04T19:34:46"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -22333,7 +22333,7 @@
         "Mode",
         "Device On"
       ],
-      "file": "mappings/ableton/Little AlterBoy (VST).json",
+      "file": "mappings/ableton/Little AlterBoy (VST3).json",
       "sha1": "ce25a010c3a41dd2dde4d2d9474f4888af14e635",
       "label": "approved",
       "checkedIn": {
@@ -22350,7 +22350,7 @@
         "at": "2026-11-04T19:35:43"
       },
       "addedAt": "2026-11-20T15:15:17.074Z",
-      "updatedAt": "2026-11-20T15:15:17.074Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -22447,7 +22447,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/Little MicroShift (VST).json",
+      "file": "mappings/ableton/Little MicroShift (VST3).json",
       "sha1": "d685a5b2982c115b40bba1afa80de1878c3e8464",
       "label": "community",
       "checkedIn": null,
@@ -22461,7 +22461,7 @@
         "at": "2026-11-04T19:35:46"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -22523,7 +22523,7 @@
         "Mod Enable",
         "Device On"
       ],
-      "file": "mappings/ableton/Little Plate (VST).json",
+      "file": "mappings/ableton/Little Plate (VST3).json",
       "sha1": "1ef979568d7ab434ca4046f9dfeb86866412a196",
       "label": "approved",
       "checkedIn": {
@@ -22540,7 +22540,7 @@
         "at": "2026-11-04T19:35:49"
       },
       "addedAt": "2026-11-20T15:18:32.561Z",
-      "updatedAt": "2026-11-20T21:04:01.787Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -22601,7 +22601,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/Little PrimalTap (VST).json",
+      "file": "mappings/ableton/Little PrimalTap (VST3).json",
       "sha1": "8c26d0357fdc269298bc91e54cf622067d1e124b",
       "label": "community",
       "checkedIn": null,
@@ -22615,7 +22615,7 @@
         "at": "2026-11-04T19:35:51"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -22677,7 +22677,7 @@
         "Bias",
         "Device On"
       ],
-      "file": "mappings/ableton/Little Radiator (VST).json",
+      "file": "mappings/ableton/Little Radiator (VST3).json",
       "sha1": "5abf9cbd69e41b264dda63d2f258a40c31a17c12",
       "label": "approved",
       "checkedIn": {
@@ -22696,7 +22696,7 @@
       "params": "mappings/params/5579435a5a275520.json",
       "paramsSha1": "aff54c657720b0a2d685aab3e6e69aec817674af",
       "addedAt": "2026-11-20T15:20:38.097Z",
-      "updatedAt": "2026-11-20T21:04:01.787Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -23045,7 +23045,7 @@
         "Aspect Ratio",
         "Power"
       ],
-      "file": "mappings/ableton/LTL SILVER BULLET mk2 (VST).json",
+      "file": "mappings/ableton/LTL SILVER BULLET mk2 (VST3).json",
       "sha1": "76248011374cb7108ec3cf83995ca5ec3c006d94",
       "label": "approved",
       "checkedIn": {
@@ -23062,7 +23062,7 @@
         "at": null
       },
       "addedAt": "2026-11-20T17:12:49.402Z",
-      "updatedAt": "2026-11-20T17:12:49.402Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -23100,7 +23100,7 @@
         "High Band Mo",
         "High Cut Slo"
       ],
-      "file": "mappings/ableton/Lustrous Plates (VST).json",
+      "file": "mappings/ableton/Lustrous Plates (VST3).json",
       "sha1": "8a34d90b653101e1ba269ee073f4d1878a2cc8fc",
       "label": "approved",
       "checkedIn": {
@@ -23117,7 +23117,7 @@
         "at": null
       },
       "addedAt": "2026-11-20T17:39:51.735Z",
-      "updatedAt": "2026-11-20T17:39:51.735Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -23843,7 +23843,7 @@
         "Unity",
         "Device On"
       ],
-      "file": "mappings/ableton/Master Plan 2 (VST).json",
+      "file": "mappings/ableton/Master Plan 2 (VST3).json",
       "sha1": "2a9fcc6844d491f49ad8e99e511bf6484aaa3fdb",
       "label": "approved",
       "checkedIn": {
@@ -24006,7 +24006,7 @@
       "params": "mappings/params/367b183b03391e18.json",
       "paramsSha1": "233c47735f906c7be1f4ed16c2a8b864d3c2a421",
       "addedAt": "2026-11-21T14:29:43.562Z",
-      "updatedAt": "2026-11-21T14:29:43.562Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -24349,7 +24349,7 @@
         "True Peak",
         "BYPASS"
       ],
-      "file": "mappings/ableton/Master Plan v1.5 (VST).json",
+      "file": "mappings/ableton/Master Plan v1.5 (VST3).json",
       "sha1": "ce575c4cea2d2b3942e75534b8387eea3a54f743",
       "label": "approved",
       "checkedIn": {
@@ -24366,7 +24366,7 @@
         "at": "2026-11-04T19:33:00"
       },
       "addedAt": "2026-11-20T21:00:12.914Z",
-      "updatedAt": "2026-11-20T21:00:12.914Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -24557,7 +24557,7 @@
         "Hi Tape Spd",
         "Device On"
       ],
-      "file": "mappings/ableton/MB MixHead (VST).json",
+      "file": "mappings/ableton/MB MixHead (VST3).json",
       "sha1": "2775b15a784296a67c7031d11758ec4821719743",
       "label": "community",
       "checkedIn": null,
@@ -24571,7 +24571,7 @@
         "at": "2026-11-04T19:32:48"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -24757,7 +24757,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/Melodyne (VST).json",
+      "file": "mappings/ableton/Melodyne (VST3).json",
       "sha1": "271eedffc98a357193ac9da6d52b10e5b6779b1e",
       "label": "community",
       "checkedIn": null,
@@ -24771,7 +24771,7 @@
         "at": "2026-11-04T19:31:45"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -25096,7 +25096,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/MicroShift (VST).json",
+      "file": "mappings/ableton/MicroShift (VST3).json",
       "sha1": "69d18b4d1fee7218263cf844104f6dde520da48a",
       "label": "community",
       "checkedIn": null,
@@ -25110,7 +25110,7 @@
         "at": "2026-11-04T19:35:57"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -25628,6 +25628,62 @@
       "unchecked": true
     },
     {
+      "hash": "2415422c1a3e5526",
+      "plugin": "MixWave DW Fearn VT-5",
+      "maker": "MixWave",
+      "format": "AU",
+      "daw": "ableton",
+      "logicPlugin": null,
+      "category": "eq",
+      "knobs": [
+        "VT-5 Low Cut",
+        "VT-5 Low Cut",
+        "VT-5 Low Boo",
+        "VT-5 Low Boo",
+        "VT-5 Mid Cut",
+        "VT-5 Mid Cut",
+        "VT-5 High Bo",
+        "Mix",
+        "VT-5 High Cu",
+        "VT-5 High Cu",
+        "Input",
+        "HP Out",
+        "LP Out",
+        "VT-5 High Bo",
+        "Output"
+      ],
+      "buttons": [
+        "VT-5 On/Off",
+        "Filter On"
+      ],
+      "file": "mappings/ableton/MixWave DW Fearn VT-5 (AU).json",
+      "sha1": "4a049db390becf91c42014a526fe56898a192d92",
+      "label": "community",
+      "checkedIn": null,
+      "credit": "Manatee Audio",
+      "provenance": {
+        "how": "converted",
+        "from": {
+          "plugin": "MixWave DW Fearn VT-5",
+          "daw": "ableton",
+          "format": "VST3",
+          "hash": "6d665e100f124829",
+          "contentSha1": "2348b2c15eb02ffb31fd258ecc61e011c05ea399"
+        },
+        "converter": "twin",
+        "method": "same-controls",
+        "tool": "library-app 0.2.37",
+        "at": "2026-12-22T11:35:43.146Z"
+      },
+      "params": "mappings/params/2415422c1a3e5526.json",
+      "paramsSha1": "82b4bd5eede68e19bcae7eb53f7ebb9abf5d9beb",
+      "addedAt": "2026-12-22T11:36:40.817Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
+      "worksForMe": 0,
+      "problems": 0,
+      "unchecked": true
+    },
+    {
       "hash": "6d665e100f124829",
       "plugin": "MixWave DW Fearn VT-5",
       "maker": "MixWave",
@@ -25656,7 +25712,7 @@
         "VT-5 On/Off",
         "Filter On"
       ],
-      "file": "mappings/ableton/MixWave DW Fearn VT-5 (VST).json",
+      "file": "mappings/ableton/MixWave DW Fearn VT-5 (VST3).json",
       "sha1": "0ef8c9bc2a0b4228d8368ad36f0e1bca81d41364",
       "label": "community",
       "checkedIn": null,
@@ -25670,7 +25726,7 @@
         "at": "2026-11-04T19:32:53"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -25898,7 +25954,7 @@
         "VCA Mode",
         "Chorus M/S"
       ],
-      "file": "mappings/ableton/Model 84 Polyphonic Synthesizer (VST).json",
+      "file": "mappings/ableton/Model 84 Polyphonic Synthesizer (VST3).json",
       "sha1": "5e66e2e355df0380ca741e623a6e52d9e276523b",
       "label": "community",
       "checkedIn": null,
@@ -25912,7 +25968,7 @@
         "at": "2026-11-04T19:35:00"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -25990,7 +26046,7 @@
         "Neural Model",
         "Power"
       ],
-      "file": "mappings/ableton/MPEQ-1 (VST).json",
+      "file": "mappings/ableton/MPEQ-1 (VST3).json",
       "sha1": "a793e543f9a7da0ac963b2b6b8e94aa75ccd85e8",
       "label": "community",
       "checkedIn": null,
@@ -26004,7 +26060,7 @@
         "at": "2026-11-04T19:37:00"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -27564,7 +27620,7 @@
         "Device On",
         "Trigger"
       ],
-      "file": "mappings/ableton/PanMan (VST).json",
+      "file": "mappings/ableton/PanMan (VST3).json",
       "sha1": "1579727cb0e757a83f7e3a947075633b15d38c35",
       "label": "community",
       "checkedIn": null,
@@ -27578,7 +27634,7 @@
         "at": "2026-11-04T19:35:59"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -27668,7 +27724,7 @@
         "Analog",
         "Device On"
       ],
-      "file": "mappings/ableton/PhaseMistress (VST).json",
+      "file": "mappings/ableton/PhaseMistress (VST3).json",
       "sha1": "7bff07b2bcbf35d187ab887b831ae39c54ca42cd",
       "label": "community",
       "checkedIn": null,
@@ -27682,7 +27738,7 @@
         "at": "2026-11-04T19:36:02"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -28274,7 +28330,7 @@
         "VCO Pol A",
         "VCO Pol B"
       ],
-      "file": "mappings/ableton/PrimalTap (VST).json",
+      "file": "mappings/ableton/PrimalTap (VST3).json",
       "sha1": "ba5bdb281c4e28b44c376ff551624302c8bede98",
       "label": "community",
       "checkedIn": null,
@@ -28288,7 +28344,7 @@
         "at": "2026-11-04T19:36:05"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -29249,7 +29305,7 @@
         "Noise",
         "Device On"
       ],
-      "file": "mappings/ableton/Radiator (VST).json",
+      "file": "mappings/ableton/Radiator (VST3).json",
       "sha1": "3c196d09d2ee7d4beb286a74730244ae87b39482",
       "label": "community",
       "checkedIn": null,
@@ -29265,7 +29321,7 @@
       "params": "mappings/params/350e2a374c102e4f.json",
       "paramsSha1": "d27b76a704a4e08ed69c39f12f9e5a15e1f0a164",
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -29439,7 +29495,7 @@
         "Device On",
         "Freeze"
       ],
-      "file": "mappings/ableton/Raum (VST).json",
+      "file": "mappings/ableton/Raum (VST3).json",
       "sha1": "61f7ef23020f8aa394aac1a174ba3881810d2140",
       "label": "community",
       "checkedIn": null,
@@ -29453,7 +29509,7 @@
         "at": "2026-11-04T19:33:42"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -29601,7 +29657,7 @@
         "On / Off",
         "Device On"
       ],
-      "file": "mappings/ableton/RC-20 Retro Color (VST).json",
+      "file": "mappings/ableton/RC-20 Retro Color (VST3).json",
       "sha1": "96c6f70626206655649599be0f5d8b578f7077a8",
       "label": "approved",
       "checkedIn": {
@@ -29618,7 +29674,7 @@
         "at": null
       },
       "addedAt": "2026-11-19T00:11:59.228Z",
-      "updatedAt": "2026-11-19T00:11:59.228Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -30090,7 +30146,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/Realphones (VST).json",
+      "file": "mappings/ableton/Realphones (VST3).json",
       "sha1": "17b42253366791113d840c8ec4781355a514cd88",
       "label": "community",
       "checkedIn": null,
@@ -30104,7 +30160,7 @@
         "at": "2026-11-04T19:31:52"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -30421,7 +30477,7 @@
         "Stereo Mode",
         "Device On"
       ],
-      "file": "mappings/ableton/Replika (VST).json",
+      "file": "mappings/ableton/Replika (VST3).json",
       "sha1": "2a3aea2e1142b9730ffbe9be86d352cd249b53c6",
       "label": "community",
       "checkedIn": null,
@@ -30435,7 +30491,7 @@
         "at": "2026-11-04T19:33:57"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -30480,7 +30536,7 @@
         "Single/Dual",
         "PP Reverse"
       ],
-      "file": "mappings/ableton/Replika XT (VST).json",
+      "file": "mappings/ableton/Replika XT (VST3).json",
       "sha1": "23606945c979e41d8f605c7e0c6589459f4cec73",
       "label": "community",
       "checkedIn": null,
@@ -30494,7 +30550,7 @@
         "at": "2026-11-04T19:34:01"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -31844,7 +31900,7 @@
         "Algorithm",
         "Device On"
       ],
-      "file": "mappings/ableton/RX 11 Breath Control (VST).json",
+      "file": "mappings/ableton/RX 11 Breath Control (VST3).json",
       "sha1": "ff9909106dec6cf2e12e3fbba1a856da23b1748a",
       "label": "community",
       "checkedIn": null,
@@ -31858,7 +31914,7 @@
         "at": "2026-11-04T19:32:04"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -31916,7 +31972,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/RX 11 De-click (VST).json",
+      "file": "mappings/ableton/RX 11 De-click (VST3).json",
       "sha1": "91b398942dea999716599181364e19985b645be8",
       "label": "community",
       "checkedIn": null,
@@ -31930,7 +31986,7 @@
         "at": "2026-11-04T19:32:07"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -31957,7 +32013,7 @@
         "Post Limiter",
         "Device On"
       ],
-      "file": "mappings/ableton/RX 11 De-clip (VST).json",
+      "file": "mappings/ableton/RX 11 De-clip (VST3).json",
       "sha1": "690df5e5005e173e872ee14fefd0bffb1bd7fc6f",
       "label": "community",
       "checkedIn": null,
@@ -31971,7 +32027,7 @@
         "at": "2026-11-04T19:32:09"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -32033,7 +32089,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/RX 11 De-crackle (VST).json",
+      "file": "mappings/ableton/RX 11 De-crackle (VST3).json",
       "sha1": "0026000c4542dbec402f959269c749bdcd53252a",
       "label": "community",
       "checkedIn": null,
@@ -32047,7 +32103,7 @@
         "at": "2026-11-04T19:32:11"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -32107,7 +32163,7 @@
         "Algorithm",
         "Device On"
       ],
-      "file": "mappings/ableton/RX 11 De-ess (VST).json",
+      "file": "mappings/ableton/RX 11 De-ess (VST3).json",
       "sha1": "2c102fc9f224d479969254293c6034174ffb0aa9",
       "label": "community",
       "checkedIn": null,
@@ -32121,7 +32177,7 @@
         "at": "2026-11-04T19:32:13"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -32264,7 +32320,7 @@
         "HP On",
         "LP On"
       ],
-      "file": "mappings/ableton/RX 11 De-hum (VST).json",
+      "file": "mappings/ableton/RX 11 De-hum (VST3).json",
       "sha1": "6bf6a7736ca4f0e1dde4a84ba5f1205ac8a07e96",
       "label": "community",
       "checkedIn": null,
@@ -32278,7 +32334,7 @@
         "at": "2026-11-04T19:32:15"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -32334,7 +32390,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/RX 11 De-plosive (VST).json",
+      "file": "mappings/ableton/RX 11 De-plosive (VST3).json",
       "sha1": "8bd26027347e3ee2f6b2cedd85e93707a446ed78",
       "label": "community",
       "checkedIn": null,
@@ -32348,7 +32404,7 @@
         "at": "2026-11-04T19:32:17"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -32374,7 +32430,7 @@
         "Enhance Dry",
         "Device On"
       ],
-      "file": "mappings/ableton/RX 11 De-reverb (VST).json",
+      "file": "mappings/ableton/RX 11 De-reverb (VST3).json",
       "sha1": "1aecc9af9b0d70972a15a66365a41d787ca3d23e",
       "label": "community",
       "checkedIn": null,
@@ -32388,7 +32444,7 @@
         "at": "2026-11-04T19:32:19"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -32494,7 +32550,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/RX 11 Dialogue Isolate (VST).json",
+      "file": "mappings/ableton/RX 11 Dialogue Isolate (VST3).json",
       "sha1": "242f0d446291795df4082c47cf23d603aae71055",
       "label": "community",
       "checkedIn": null,
@@ -32508,7 +32564,7 @@
         "at": "2026-11-04T19:32:22"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -32536,7 +32592,7 @@
         "Amp Off",
         "Device On"
       ],
-      "file": "mappings/ableton/RX 11 Guitar De-noise (VST).json",
+      "file": "mappings/ableton/RX 11 Guitar De-noise (VST3).json",
       "sha1": "de2393bac1925482e7023ee7cd618d0665e97432",
       "label": "community",
       "checkedIn": null,
@@ -32550,7 +32606,7 @@
         "at": "2026-11-04T19:32:24"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -32612,7 +32668,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/RX 11 Mouth De-click (VST).json",
+      "file": "mappings/ableton/RX 11 Mouth De-click (VST3).json",
       "sha1": "5fc43160915e044d939a6fb079b4371dcb709469",
       "label": "community",
       "checkedIn": null,
@@ -32626,7 +32682,7 @@
         "at": "2026-11-04T19:32:28"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -32693,7 +32749,7 @@
         "De-ess Speed",
         "Limiter"
       ],
-      "file": "mappings/ableton/RX 11 Repair Assistant (VST).json",
+      "file": "mappings/ableton/RX 11 Repair Assistant (VST3).json",
       "sha1": "b94700eed8f0d6abac43a0d957309a986106e487",
       "label": "community",
       "checkedIn": null,
@@ -32707,7 +32763,7 @@
         "at": "2026-11-04T19:32:31"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -32850,7 +32906,7 @@
         "Learn On",
         "Multi-res"
       ],
-      "file": "mappings/ableton/RX 11 Spectral De-noise (VST).json",
+      "file": "mappings/ableton/RX 11 Spectral De-noise (VST3).json",
       "sha1": "099bfb0627670706bd77c3a13ab6fb58181191ad",
       "label": "community",
       "checkedIn": null,
@@ -32864,7 +32920,7 @@
         "at": "2026-11-04T19:32:33"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -32940,7 +32996,7 @@
         "Device On",
         "Adaptive"
       ],
-      "file": "mappings/ableton/RX 11 Voice De-noise (VST).json",
+      "file": "mappings/ableton/RX 11 Voice De-noise (VST3).json",
       "sha1": "1d85b46b66b35ef8bae7b152c3833049a59dc1fd",
       "label": "community",
       "checkedIn": null,
@@ -32954,7 +33010,7 @@
         "at": "2026-11-04T19:32:37"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -33760,7 +33816,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/Saturation Knob (VST).json",
+      "file": "mappings/ableton/Saturation Knob (VST3).json",
       "sha1": "01ea9adced69ce156d80a03a1be994515cae67f2",
       "label": "community",
       "checkedIn": null,
@@ -33774,7 +33830,7 @@
         "at": "2026-11-04T19:35:02"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -34354,7 +34410,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/Sie-Q (VST).json",
+      "file": "mappings/ableton/Sie-Q (VST3).json",
       "sha1": "4cace0cdbe32ed3a6f7111a45337296d8b250689",
       "label": "community",
       "checkedIn": null,
@@ -34368,7 +34424,7 @@
         "at": "2026-11-04T19:36:10"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -35230,7 +35286,7 @@
         "Trans Solo",
         "Limiter On"
       ],
-      "file": "mappings/ableton/Snapback (VST).json",
+      "file": "mappings/ableton/Snapback (VST3).json",
       "sha1": "2b19173db1e1fadda36d675fc1cb6db02c1e606d",
       "label": "community",
       "checkedIn": null,
@@ -35244,7 +35300,7 @@
         "at": "2026-11-04T19:31:42"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -35302,7 +35358,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/Softube Model 84 Chorus (VST).json",
+      "file": "mappings/ableton/Softube Model 84 Chorus (VST3).json",
       "sha1": "89936af014e156fdedf730a8663c74a3d1c391eb",
       "label": "community",
       "checkedIn": null,
@@ -35316,7 +35372,7 @@
         "at": "2026-11-04T19:35:04"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -35374,7 +35430,7 @@
         "Boost",
         "Device On"
       ],
-      "file": "mappings/ableton/SoulSquash (VST).json",
+      "file": "mappings/ableton/SoulSquash (VST3).json",
       "sha1": "22f3152d54cfec8144d8d026201b020f3db6df77",
       "label": "community",
       "checkedIn": null,
@@ -35388,7 +35444,7 @@
         "at": "2026-11-04T19:36:47"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -35646,7 +35702,7 @@
         "Warp",
         "Device On"
       ],
-      "file": "mappings/ableton/SpaceBlender (VST).json",
+      "file": "mappings/ableton/SpaceBlender (VST3).json",
       "sha1": "0b57f2b6f2d68c0ff8d0742f51dab2cd56a8f139",
       "label": "community",
       "checkedIn": null,
@@ -35660,7 +35716,7 @@
         "at": "2026-11-04T19:36:13"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -35953,7 +36009,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/Spectrum Thief (VST).json",
+      "file": "mappings/ableton/Spectrum Thief (VST3).json",
       "sha1": "3950b074cc102c13090f2c595e6330171a81aa11",
       "label": "community",
       "checkedIn": null,
@@ -35967,7 +36023,7 @@
         "at": "2026-11-04T19:31:59"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -35992,7 +36048,7 @@
         "Auto Gain",
         "Power"
       ],
-      "file": "mappings/ableton/SPL BiG (VST).json",
+      "file": "mappings/ableton/SPL BiG (VST3).json",
       "sha1": "22e0e8d7abafd2382eec9d4d1946acb1029fd991",
       "label": "community",
       "checkedIn": null,
@@ -36006,7 +36062,7 @@
         "at": "2026-11-04T19:34:33"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -36127,7 +36183,7 @@
         "Proces Model",
         "TMT St Mode"
       ],
-      "file": "mappings/ableton/SPL Vitalizer MK3-T (VST).json",
+      "file": "mappings/ableton/SPL Vitalizer MK3-T (VST3).json",
       "sha1": "dd5b70903ec616e9fd2da2cd8bc4bf28c708425e",
       "label": "community",
       "checkedIn": null,
@@ -36141,7 +36197,7 @@
         "at": "2026-11-04T19:34:35"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -37396,7 +37452,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/SSL Native Bus Compressor 2 (VST).json",
+      "file": "mappings/ableton/SSL Native Bus Compressor 2 (VST3).json",
       "sha1": "cb14bc9558f811adb0e9ebc9c77cd4f1ce47dce1",
       "label": "community",
       "checkedIn": null,
@@ -37410,7 +37466,7 @@
         "at": "2026-11-04T19:36:26"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -38622,7 +38678,7 @@
         "Resonance",
         "Device On"
       ],
-      "file": "mappings/ableton/Sublime (VST).json",
+      "file": "mappings/ableton/Sublime (VST3).json",
       "sha1": "a1227f3d5df2c1a0e9321828bb07e523d43810fd",
       "label": "community",
       "checkedIn": null,
@@ -38636,7 +38692,7 @@
         "at": "2026-11-04T19:32:46"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -38958,7 +39014,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/Supercharger (VST).json",
+      "file": "mappings/ableton/Supercharger (VST3).json",
       "sha1": "1ddd0124b8ecabed1b98eb462c0421e00c80da1e",
       "label": "community",
       "checkedIn": null,
@@ -38972,7 +39028,7 @@
         "at": "2026-11-04T19:34:04"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -39088,7 +39144,7 @@
         "Device On",
         "SC Mode"
       ],
-      "file": "mappings/ableton/Supercharger GT (VST).json",
+      "file": "mappings/ableton/Supercharger GT (VST3).json",
       "sha1": "78b23eb5e63e7d3b4a5e806a82cbb059aaf11a7f",
       "label": "community",
       "checkedIn": null,
@@ -39102,7 +39158,7 @@
         "at": "2026-11-04T19:34:07"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -39144,7 +39200,7 @@
         "HC Slope",
         "Device On"
       ],
-      "file": "mappings/ableton/SuperPlate (VST).json",
+      "file": "mappings/ableton/SuperPlate (VST3).json",
       "sha1": "e509b35464209c56815d409a4203fc5dcf4ac08f",
       "label": "community",
       "checkedIn": null,
@@ -39158,7 +39214,7 @@
         "at": "2026-11-04T19:36:16"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -39301,7 +39357,7 @@
         "Clip",
         "Mid/Side"
       ],
-      "file": "mappings/ableton/SweetEQ (VST).json",
+      "file": "mappings/ableton/SweetEQ (VST3).json",
       "sha1": "bad5859cb647aaa938c6eb439efaa5162e0f8347",
       "label": "community",
       "checkedIn": null,
@@ -39315,7 +39371,7 @@
         "at": "2026-11-04T19:33:02"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -39489,7 +39545,7 @@
         "Device On",
         "Echoes On"
       ],
-      "file": "mappings/ableton/Tape Echoes (VST).json",
+      "file": "mappings/ableton/Tape Echoes (VST3).json",
       "sha1": "0b4886237774c6e5b4d9430a307724b7aecc40dd",
       "label": "community",
       "checkedIn": null,
@@ -39503,7 +39559,7 @@
         "at": "2026-11-04T19:35:07"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -39800,7 +39856,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/Temperance Lite (VST).json",
+      "file": "mappings/ableton/Temperance Lite (VST3).json",
       "sha1": "1e72c24580fd920013156d459b50d298c0938aa7",
       "label": "community",
       "checkedIn": null,
@@ -39814,7 +39870,7 @@
         "at": "2026-11-04T19:31:54"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -39922,7 +39978,7 @@
         "Limit",
         "Device On"
       ],
-      "file": "mappings/ableton/Transient Master (VST).json",
+      "file": "mappings/ableton/Transient Master (VST3).json",
       "sha1": "b0eb18ff1d2ef7e5093c1d8ea4417fd29ddd4ced",
       "label": "community",
       "checkedIn": null,
@@ -39936,7 +39992,7 @@
         "at": "2026-11-04T19:34:09"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -40142,7 +40198,7 @@
         "Device On",
         "Analog"
       ],
-      "file": "mappings/ableton/Tremolator (VST).json",
+      "file": "mappings/ableton/Tremolator (VST3).json",
       "sha1": "19428b80d344e54a2461ec24e9db06e3ef531629",
       "label": "community",
       "checkedIn": null,
@@ -40156,7 +40212,7 @@
         "at": "2026-11-04T19:36:18"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -40318,7 +40374,7 @@
         "Power",
         "SC Link"
       ],
-      "file": "mappings/ableton/UAD A-Type Multiband Enhancer (VST).json",
+      "file": "mappings/ableton/UAD A-Type Multiband Enhancer (VST3).json",
       "sha1": "8a65a070ccb359c7245a6dcc634fbfbd9783c87f",
       "label": "community",
       "checkedIn": null,
@@ -40332,7 +40388,7 @@
         "at": "2026-11-04T19:37:08"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -40463,7 +40519,7 @@
         "Link",
         "Direct"
       ],
-      "file": "mappings/ableton/UAD AKG BX 20 (VST).json",
+      "file": "mappings/ableton/UAD AKG BX 20 (VST3).json",
       "sha1": "470bc03c8cb5ee9abb5e972e59d3dfedc44e5e36",
       "label": "community",
       "checkedIn": null,
@@ -40477,7 +40533,7 @@
         "at": "2026-11-04T19:37:12"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -40520,7 +40576,7 @@
         "Ch2 Ultra Hi",
         "Gate Bypass"
       ],
-      "file": "mappings/ableton/UAD Ampeg SVTVR (VST).json",
+      "file": "mappings/ableton/UAD Ampeg SVTVR (VST3).json",
       "sha1": "0aa53c01b8de62ac13971ec675f62f265653c65a",
       "label": "community",
       "checkedIn": null,
@@ -40534,7 +40590,7 @@
         "at": "2026-11-04T19:37:14"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -40659,7 +40715,7 @@
         "Ultra Hi",
         "Bypass"
       ],
-      "file": "mappings/ableton/UAD Ampeg SVTVR Classic (VST).json",
+      "file": "mappings/ableton/UAD Ampeg SVTVR Classic (VST3).json",
       "sha1": "bcf1e27c6b8ff35769216a916a55bb1dd0aebd0b",
       "label": "community",
       "checkedIn": null,
@@ -40673,7 +40729,7 @@
         "at": "2026-11-04T19:37:16"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -40799,7 +40855,7 @@
         "Link",
         "Type"
       ],
-      "file": "mappings/ableton/UAD Ampex ATR-102 (VST).json",
+      "file": "mappings/ableton/UAD Ampex ATR-102 (VST3).json",
       "sha1": "444299a167183db22ba9ef575261320f3e20a696",
       "label": "community",
       "checkedIn": null,
@@ -40813,7 +40869,7 @@
         "at": "2026-11-04T19:37:18"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -40911,7 +40967,7 @@
         "Chorus",
         "Input Config"
       ],
-      "file": "mappings/ableton/UAD AMS DMX 15-80 S (VST).json",
+      "file": "mappings/ableton/UAD AMS DMX 15-80 S (VST3).json",
       "sha1": "d04f63ecdd38d0d4e1a9561fd8b905410af8729f",
       "label": "community",
       "checkedIn": null,
@@ -40925,7 +40981,7 @@
         "at": "2026-11-04T19:37:21"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -41054,7 +41110,7 @@
         "Gain Enable",
         "Bypass"
       ],
-      "file": "mappings/ableton/UAD API 2500 (VST).json",
+      "file": "mappings/ableton/UAD API 2500 (VST3).json",
       "sha1": "8802aa1673b438441129f519857b426d288e8b47",
       "label": "community",
       "checkedIn": null,
@@ -41068,7 +41124,7 @@
         "at": "2026-11-04T19:37:27"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -41219,7 +41275,7 @@
         "Input Select",
         "Power"
       ],
-      "file": "mappings/ableton/UAD API Preamp (VST).json",
+      "file": "mappings/ableton/UAD API Preamp (VST3).json",
       "sha1": "db1a2dcaaa8134a7b8d86180c3e00dd080d68ff0",
       "label": "community",
       "checkedIn": null,
@@ -41233,7 +41289,7 @@
         "at": "2026-11-04T19:37:29"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -41383,7 +41439,7 @@
         "EQ Type",
         "EQ Pre Dyn"
       ],
-      "file": "mappings/ableton/UAD API Vision Channel Strip (VST).json",
+      "file": "mappings/ableton/UAD API Vision Channel Strip (VST3).json",
       "sha1": "f9117f097137a782681f9753375fd33b4aa1a0e4",
       "label": "community",
       "checkedIn": null,
@@ -41397,7 +41453,7 @@
         "at": "2026-11-04T19:37:32"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -41451,7 +41507,7 @@
         "225 Knee",
         "225 Type"
       ],
-      "file": "mappings/ableton/UAD API Vision Channel Strip Legacy (VST).json",
+      "file": "mappings/ableton/UAD API Vision Channel Strip Legacy (VST3).json",
       "sha1": "3865552701fff6cb56f098c581d2325c5d967b92",
       "label": "community",
       "checkedIn": null,
@@ -41465,7 +41521,7 @@
         "at": "2026-11-04T19:37:34"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -41643,7 +41699,7 @@
         "Hi Mid X10",
         "Hi Mid Q"
       ],
-      "file": "mappings/ableton/UAD Avalon VT-737sp (VST).json",
+      "file": "mappings/ableton/UAD Avalon VT-737sp (VST3).json",
       "sha1": "979cd3588fbfa6cb81326b8e3ce5ac5fa878ee05",
       "label": "community",
       "checkedIn": null,
@@ -41657,7 +41713,7 @@
         "at": "2026-11-04T19:37:36"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -41679,7 +41735,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD Bermuda Triangle (VST).json",
+      "file": "mappings/ableton/UAD Bermuda Triangle (VST3).json",
       "sha1": "cdad996640cfe7a82266fd75cfb025fb81ef6074",
       "label": "community",
       "checkedIn": null,
@@ -41693,7 +41749,7 @@
         "at": "2026-11-04T19:37:38"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -41760,7 +41816,7 @@
         "Air In",
         "Power"
       ],
-      "file": "mappings/ableton/UAD Black Box Analog Design HG-2 (VST).json",
+      "file": "mappings/ableton/UAD Black Box Analog Design HG-2 (VST3).json",
       "sha1": "00a8cdc8ef766a987f385c9704921b68e973722c",
       "label": "community",
       "checkedIn": null,
@@ -41774,7 +41830,7 @@
         "at": "2026-11-04T19:37:40"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -41844,7 +41900,7 @@
         "Enable",
         "Power"
       ],
-      "file": "mappings/ableton/UAD Brigade Chorus (VST).json",
+      "file": "mappings/ableton/UAD Brigade Chorus (VST3).json",
       "sha1": "fc5530063af0264c2af37737dbb34f82e09b085e",
       "label": "community",
       "checkedIn": null,
@@ -41858,7 +41914,7 @@
         "at": "2026-11-04T19:37:43"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -41983,7 +42039,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD bx_masterdesk (VST).json",
+      "file": "mappings/ableton/UAD bx_masterdesk (VST3).json",
       "sha1": "384c5b3377bf48dcb2da0611cf252e1556a057f6",
       "label": "community",
       "checkedIn": null,
@@ -41997,7 +42053,7 @@
         "at": "2026-11-04T19:37:45"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -42053,7 +42109,7 @@
       "buttons": [
         "Tuner On"
       ],
-      "file": "mappings/ableton/UAD bx_tuner (VST).json",
+      "file": "mappings/ableton/UAD bx_tuner (VST3).json",
       "sha1": "c265c5eb2b979536562336f35afd82e7267a4792",
       "label": "community",
       "checkedIn": null,
@@ -42067,7 +42123,7 @@
         "at": "2026-11-04T19:37:47"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -42123,7 +42179,7 @@
         "Hum Freq",
         "Bypass"
       ],
-      "file": "mappings/ableton/UAD C-Suite C-Axe (VST).json",
+      "file": "mappings/ableton/UAD C-Suite C-Axe (VST3).json",
       "sha1": "adf51fea408162ad910dbbbd017bd9c29b9e7ae4",
       "label": "community",
       "checkedIn": null,
@@ -42137,7 +42193,7 @@
         "at": "2026-11-04T19:37:49"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -42158,7 +42214,7 @@
         "Mode",
         "Bypass"
       ],
-      "file": "mappings/ableton/UAD C-Suite C-Vox (VST).json",
+      "file": "mappings/ableton/UAD C-Suite C-Vox (VST3).json",
       "sha1": "6f4b5e7129319ac4732de67d60df930f3e28905d",
       "label": "community",
       "checkedIn": null,
@@ -42172,7 +42228,7 @@
         "at": "2026-11-04T19:37:52"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -42335,7 +42391,7 @@
         "HF Shelf",
         "A/B Select"
       ],
-      "file": "mappings/ableton/UAD Cambridge (VST).json",
+      "file": "mappings/ableton/UAD Cambridge (VST3).json",
       "sha1": "18da587125a2c8b5b1ec83eae42e1c95bd72b88c",
       "label": "community",
       "checkedIn": null,
@@ -42349,7 +42405,7 @@
         "at": "2026-11-04T19:37:54"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -42379,7 +42435,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD Capitol Chambers (VST).json",
+      "file": "mappings/ableton/UAD Capitol Chambers (VST3).json",
       "sha1": "d5f75829b049a6f5da342437503cdc91eb43279a",
       "label": "community",
       "checkedIn": null,
@@ -42393,7 +42449,7 @@
         "at": "2026-11-04T19:37:58"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -42515,7 +42571,7 @@
         "Comp In",
         "Power"
       ],
-      "file": "mappings/ableton/UAD Century Tube Channel Strip (VST).json",
+      "file": "mappings/ableton/UAD Century Tube Channel Strip (VST3).json",
       "sha1": "520807f5e781c071a0f728dbbabe5fd8d6258c05",
       "label": "community",
       "checkedIn": null,
@@ -42529,7 +42585,7 @@
         "at": "2026-11-04T19:38:00"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -42655,7 +42711,7 @@
         "R Treb Shelf",
         "R/Side In"
       ],
-      "file": "mappings/ableton/UAD Chandler Limited Curve Bender (VST).json",
+      "file": "mappings/ableton/UAD Chandler Limited Curve Bender (VST3).json",
       "sha1": "d4e6c9aed512607309f6245e122c9c34730bfb0e",
       "label": "community",
       "checkedIn": null,
@@ -42669,7 +42725,7 @@
         "at": "2026-11-04T19:38:02"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -42755,7 +42811,7 @@
         "Coils",
         "Color"
       ],
-      "file": "mappings/ableton/UAD Cooper Time Cube (VST).json",
+      "file": "mappings/ableton/UAD Cooper Time Cube (VST3).json",
       "sha1": "b04b5a0e8ebaa68f12c1a35782d5bf738dd4b2f7",
       "label": "community",
       "checkedIn": null,
@@ -42769,7 +42825,7 @@
         "at": "2026-11-04T19:38:04"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -42925,7 +42981,7 @@
         "RS Enable",
         "RS Tp Sync"
       ],
-      "file": "mappings/ableton/UAD CS-1 (VST).json",
+      "file": "mappings/ableton/UAD CS-1 (VST3).json",
       "sha1": "dfdd30cf67bd3b94259a3a21e04754125da54a07",
       "label": "community",
       "checkedIn": null,
@@ -42939,7 +42995,7 @@
         "at": "2026-11-04T19:38:06"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -42961,7 +43017,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD dbx 160 (VST).json",
+      "file": "mappings/ableton/UAD dbx 160 (VST3).json",
       "sha1": "bf2e303dd8ed5bb01479ba21ff58b59d885f27d4",
       "label": "community",
       "checkedIn": null,
@@ -42975,7 +43031,7 @@
         "at": "2026-11-04T19:38:09"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -43145,7 +43201,7 @@
         "ER Enable",
         "LF Enable"
       ],
-      "file": "mappings/ableton/UAD DreamVerb (VST).json",
+      "file": "mappings/ableton/UAD DreamVerb (VST3).json",
       "sha1": "a0e53d5719cf9f06c0da101ba9f227deec850c33",
       "label": "community",
       "checkedIn": null,
@@ -43159,7 +43215,7 @@
         "at": "2026-11-04T19:38:11"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -43194,7 +43250,7 @@
         "Trb Bst 2",
         "On 2"
       ],
-      "file": "mappings/ableton/UAD elysia karacter master (VST).json",
+      "file": "mappings/ableton/UAD elysia karacter master (VST3).json",
       "sha1": "6a67f94e2e8dcb92b956e05f2cc6b51d20fa928e",
       "label": "community",
       "checkedIn": null,
@@ -43208,7 +43264,7 @@
         "at": "2026-11-04T19:38:13"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -43323,7 +43379,7 @@
         "On",
         "Power"
       ],
-      "file": "mappings/ableton/UAD elysia karacter mix (VST).json",
+      "file": "mappings/ableton/UAD elysia karacter mix (VST3).json",
       "sha1": "237e3445df75bba99f06bdb320648d1b0bcb0259",
       "label": "community",
       "checkedIn": null,
@@ -43337,7 +43393,7 @@
         "at": "2026-11-04T19:38:15"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -43405,7 +43461,7 @@
       "buttons": [
         "Bypass"
       ],
-      "file": "mappings/ableton/UAD Empirical Labs Distressor (VST).json",
+      "file": "mappings/ableton/UAD Empirical Labs Distressor (VST3).json",
       "sha1": "243db88015d739ebec867a98e0854206a1c05c1a",
       "label": "community",
       "checkedIn": null,
@@ -43419,7 +43475,7 @@
         "at": "2026-11-04T19:38:17"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -43495,7 +43551,7 @@
         "Comp Link",
         "Ctrl Link"
       ],
-      "file": "mappings/ableton/UAD Empirical Labs FATSO Jr (VST).json",
+      "file": "mappings/ableton/UAD Empirical Labs FATSO Jr (VST3).json",
       "sha1": "ae217849777529c0dca364ef9f0b579b26409973",
       "label": "community",
       "checkedIn": null,
@@ -43509,7 +43565,7 @@
         "at": "2026-11-04T19:38:19"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -43603,7 +43659,7 @@
         "Comp Link",
         "Ctrl Link"
       ],
-      "file": "mappings/ableton/UAD Empirical Labs FATSO Sr (VST).json",
+      "file": "mappings/ableton/UAD Empirical Labs FATSO Sr (VST3).json",
       "sha1": "796ffa40bfff40444163328c6d8cd008e51f0690",
       "label": "community",
       "checkedIn": null,
@@ -43617,7 +43673,7 @@
         "at": "2026-11-04T19:38:21"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -43701,7 +43757,7 @@
         "EQ",
         "Wet Solo"
       ],
-      "file": "mappings/ableton/UAD EMT 140 (VST).json",
+      "file": "mappings/ableton/UAD EMT 140 (VST3).json",
       "sha1": "679a377b2018033fd9b107647295bfac9e414ad0",
       "label": "community",
       "checkedIn": null,
@@ -43715,7 +43771,7 @@
         "at": "2026-11-04T19:38:24"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -43793,7 +43849,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD EMT 250 (VST).json",
+      "file": "mappings/ableton/UAD EMT 250 (VST3).json",
       "sha1": "ec95b6d01dd77c927fdcb7f1c162132f0597ec60",
       "label": "community",
       "checkedIn": null,
@@ -43807,7 +43863,7 @@
         "at": "2026-11-04T19:38:26"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -43837,7 +43893,7 @@
         "Input",
         "Power"
       ],
-      "file": "mappings/ableton/UAD EP-34 Tape Echo (VST).json",
+      "file": "mappings/ableton/UAD EP-34 Tape Echo (VST3).json",
       "sha1": "cf42fce2ce0b0680b5d8dda12341c0fe461fb3eb",
       "label": "community",
       "checkedIn": null,
@@ -43851,7 +43907,7 @@
         "at": "2026-11-04T19:38:28"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -43922,7 +43978,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD Fairchild 660 (VST).json",
+      "file": "mappings/ableton/UAD Fairchild 660 (VST3).json",
       "sha1": "cb3224586071aaf063bf29ae1000f143ecc708f0",
       "label": "community",
       "checkedIn": null,
@@ -43936,7 +43992,7 @@
         "at": "2026-11-04T19:38:30"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -44065,7 +44121,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD Fairchild 670 (VST).json",
+      "file": "mappings/ableton/UAD Fairchild 670 (VST3).json",
       "sha1": "1e20a6ca7cf0a39333e258ee829ea6d0e1c1882b",
       "label": "community",
       "checkedIn": null,
@@ -44079,7 +44135,7 @@
         "at": "2026-11-04T19:38:32"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -44112,7 +44168,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD Fairchild 670 Legacy (VST).json",
+      "file": "mappings/ableton/UAD Fairchild 670 Legacy (VST3).json",
       "sha1": "1c4e9e43803885d0026922b378b00ad138688618",
       "label": "community",
       "checkedIn": null,
@@ -44126,7 +44182,7 @@
         "at": "2026-11-04T19:38:34"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -44211,7 +44267,7 @@
         "Mic 2 HPF",
         "Mic 2 Mute"
       ],
-      "file": "mappings/ableton/UAD Fender 55 Tweed Deluxe (VST).json",
+      "file": "mappings/ableton/UAD Fender 55 Tweed Deluxe (VST3).json",
       "sha1": "c9a7901334d9e89c46ecf0bc79d4f60f85f41f4a",
       "label": "community",
       "checkedIn": null,
@@ -44225,7 +44281,7 @@
         "at": "2026-11-04T19:38:36"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -44311,7 +44367,7 @@
         "Input Send",
         "Loop Splice"
       ],
-      "file": "mappings/ableton/UAD Galaxy Tape Echo (VST).json",
+      "file": "mappings/ableton/UAD Galaxy Tape Echo (VST3).json",
       "sha1": "0f7917abdcf882be388aaed669c5eeb2a8fbc2fe",
       "label": "community",
       "checkedIn": null,
@@ -44325,7 +44381,7 @@
         "at": "2026-11-04T19:38:39"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -44406,7 +44462,7 @@
         "Cut Enable",
         "Phase"
       ],
-      "file": "mappings/ableton/UAD Harrison 32C (VST).json",
+      "file": "mappings/ableton/UAD Harrison 32C (VST3).json",
       "sha1": "410e5f96aedb0f58ff71be342d304f731bb4c526",
       "label": "community",
       "checkedIn": null,
@@ -44420,7 +44476,7 @@
         "at": "2026-11-04T19:38:41"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -44547,7 +44603,7 @@
         "Cut Enable",
         "Phase"
       ],
-      "file": "mappings/ableton/UAD Harrison 32C SE (VST).json",
+      "file": "mappings/ableton/UAD Harrison 32C SE (VST3).json",
       "sha1": "81487d925cf12cc1d63692c49fdf6467a1bfcd47",
       "label": "community",
       "checkedIn": null,
@@ -44561,7 +44617,7 @@
         "at": "2026-11-04T19:38:43"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -44635,7 +44691,7 @@
         "EQ In",
         "Power"
       ],
-      "file": "mappings/ableton/UAD Helios Type 69 (VST).json",
+      "file": "mappings/ableton/UAD Helios Type 69 (VST3).json",
       "sha1": "d495edf3aef961593fbd1913c53808b01e1338ce",
       "label": "community",
       "checkedIn": null,
@@ -44649,7 +44705,7 @@
         "at": "2026-11-04T19:38:45"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -44717,7 +44773,7 @@
         "EQ Cut",
         "Power"
       ],
-      "file": "mappings/ableton/UAD Helios Type 69 Legacy (VST).json",
+      "file": "mappings/ableton/UAD Helios Type 69 Legacy (VST3).json",
       "sha1": "bdc8fd9b60efe72166bd5ce2de3e1c866c30272c",
       "label": "community",
       "checkedIn": null,
@@ -44731,7 +44787,7 @@
         "at": "2026-11-04T19:38:47"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -44757,7 +44813,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD Hitsville EQ (VST).json",
+      "file": "mappings/ableton/UAD Hitsville EQ (VST3).json",
       "sha1": "46680ea3d913cf40d17faadf1664dc3a3eb0c74e",
       "label": "community",
       "checkedIn": null,
@@ -44771,7 +44827,7 @@
         "at": "2026-11-04T19:38:49"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -44880,7 +44936,7 @@
         "R6-Freq",
         "R7-Freq"
       ],
-      "file": "mappings/ableton/UAD Hitsville EQ Mastering (VST).json",
+      "file": "mappings/ableton/UAD Hitsville EQ Mastering (VST3).json",
       "sha1": "ae73842810e7eb6f83b4c97b56fb71eccaeb607c",
       "label": "community",
       "checkedIn": null,
@@ -44894,7 +44950,7 @@
         "at": "2026-11-04T19:38:52"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -45008,7 +45064,7 @@
         "Power",
         "Speakers"
       ],
-      "file": "mappings/ableton/UAD Hitsville Reverb Chambers (VST).json",
+      "file": "mappings/ableton/UAD Hitsville Reverb Chambers (VST3).json",
       "sha1": "30831969f7544c006e892f6cea150c84ec0e9e1e",
       "label": "community",
       "checkedIn": null,
@@ -45022,7 +45078,7 @@
         "at": "2026-11-04T19:38:55"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -45104,7 +45160,7 @@
         "Invert Delay",
         "Solo"
       ],
-      "file": "mappings/ableton/UAD Korg SDD-3000 (VST).json",
+      "file": "mappings/ableton/UAD Korg SDD-3000 (VST3).json",
       "sha1": "6b0f926e66038fc5b66c355980f13321edf2b374",
       "label": "community",
       "checkedIn": null,
@@ -45118,7 +45174,7 @@
         "at": "2026-11-04T19:38:58"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -45210,7 +45266,7 @@
         "LA2 A Ratio",
         "1176 SC Filt"
       ],
-      "file": "mappings/ableton/UAD LA-6176 Channel Strip (VST).json",
+      "file": "mappings/ableton/UAD LA-6176 Channel Strip (VST3).json",
       "sha1": "3dbdeaeffb7635e5bf3e072e4fbf47c71bae2cb0",
       "label": "community",
       "checkedIn": null,
@@ -45224,7 +45280,7 @@
         "at": "2026-11-04T19:39:00"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -45312,7 +45368,7 @@
         "Wet Solo",
         "Device On"
       ],
-      "file": "mappings/ableton/UAD Lexicon 224 (VST).json",
+      "file": "mappings/ableton/UAD Lexicon 224 (VST3).json",
       "sha1": "9fea62995c5e7d082bf14ae04c0fe90a605ad344",
       "label": "community",
       "checkedIn": null,
@@ -45326,7 +45382,7 @@
         "at": "2026-11-04T19:39:03"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -45452,7 +45508,7 @@
         "Mute",
         "Wet Solo"
       ],
-      "file": "mappings/ableton/UAD Lexicon 480L (VST).json",
+      "file": "mappings/ableton/UAD Lexicon 480L (VST3).json",
       "sha1": "33009e4e370952833546654fe0d3077088e8f534",
       "label": "community",
       "checkedIn": null,
@@ -45466,7 +45522,7 @@
         "at": "2026-11-04T19:39:05"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -45530,7 +45586,7 @@
         "Phs Bypass",
         "Power"
       ],
-      "file": "mappings/ableton/UAD Little Labs IBP (VST).json",
+      "file": "mappings/ableton/UAD Little Labs IBP (VST3).json",
       "sha1": "b2c3f538ec635394ce533fc9bd7c6b246a5a4022",
       "label": "community",
       "checkedIn": null,
@@ -45544,7 +45600,7 @@
         "at": "2026-11-04T19:39:08"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -45567,7 +45623,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD Little Labs VOG (VST).json",
+      "file": "mappings/ableton/UAD Little Labs VOG (VST3).json",
       "sha1": "ec723d586cdbcba2a5018d1ab4e8cbe0f191143e",
       "label": "community",
       "checkedIn": null,
@@ -45581,7 +45637,7 @@
         "at": "2026-11-04T19:39:10"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -45766,7 +45822,7 @@
         "2 Hi Shape",
         "2 Enable"
       ],
-      "file": "mappings/ableton/UAD Manley Massive Passive (VST).json",
+      "file": "mappings/ableton/UAD Manley Massive Passive (VST3).json",
       "sha1": "df352c4d8b5d2e49e4f2ab37dd09a3c4b9fc61b5",
       "label": "community",
       "checkedIn": null,
@@ -45780,7 +45836,7 @@
         "at": "2026-11-04T19:39:12"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -45847,7 +45903,7 @@
         "2 Hi Shape",
         "2 Enable"
       ],
-      "file": "mappings/ableton/UAD Manley Massive Passive MST (VST).json",
+      "file": "mappings/ableton/UAD Manley Massive Passive MST (VST3).json",
       "sha1": "06d1410ff571c299f4d6325e0b56674e94e2c73b",
       "label": "community",
       "checkedIn": null,
@@ -45861,7 +45917,7 @@
         "at": "2026-11-04T19:39:14"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -46008,7 +46064,7 @@
         "Polarity",
         "Power"
       ],
-      "file": "mappings/ableton/UAD Manley Reference Mic Preamp (VST).json",
+      "file": "mappings/ableton/UAD Manley Reference Mic Preamp (VST3).json",
       "sha1": "e060832b5faaa89ab0fc20a26c8e6b9ac1d618f6",
       "label": "community",
       "checkedIn": null,
@@ -46022,7 +46078,7 @@
         "at": "2026-11-04T19:39:16"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -46114,7 +46170,7 @@
         "R HP SC Filt",
         "In Matrix"
       ],
-      "file": "mappings/ableton/UAD Manley Variable Mu (VST).json",
+      "file": "mappings/ableton/UAD Manley Variable Mu (VST3).json",
       "sha1": "6a39fad819d2e59c03403ccffa01c123742c68cc",
       "label": "community",
       "checkedIn": null,
@@ -46128,7 +46184,7 @@
         "at": "2026-11-04T19:39:18"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -46222,7 +46278,7 @@
         "EQ Byp",
         "De Ess Byp"
       ],
-      "file": "mappings/ableton/UAD Manley VOXBOX (VST).json",
+      "file": "mappings/ableton/UAD Manley VOXBOX (VST3).json",
       "sha1": "b12449766627b70103bccaaa37fd05ce1416e697",
       "label": "community",
       "checkedIn": null,
@@ -46236,7 +46292,7 @@
         "at": "2026-11-04T19:39:21"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -46326,7 +46382,7 @@
         "B3 In/Out",
         "Ch Phase"
       ],
-      "file": "mappings/ableton/UAD MDWEQ5-3B (VST).json",
+      "file": "mappings/ableton/UAD MDWEQ5-3B (VST3).json",
       "sha1": "d3405e8b895fe7532887d3908098801f8878a45f",
       "label": "community",
       "checkedIn": null,
@@ -46340,7 +46396,7 @@
         "at": "2026-11-04T19:39:25"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -46390,7 +46446,7 @@
         "B5 In/Out",
         "Ch Phase"
       ],
-      "file": "mappings/ableton/UAD MDWEQ5-5B (VST).json",
+      "file": "mappings/ableton/UAD MDWEQ5-5B (VST3).json",
       "sha1": "4b5fb5ca844ea2fe89c67b0b6f1e7c95fdd16e85",
       "label": "community",
       "checkedIn": null,
@@ -46404,7 +46460,7 @@
         "at": "2026-11-04T19:39:27"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -46608,7 +46664,7 @@
         "LM X10 2",
         "HM X10 2"
       ],
-      "file": "mappings/ableton/UAD Millennia NSEQ-2 (VST).json",
+      "file": "mappings/ableton/UAD Millennia NSEQ-2 (VST3).json",
       "sha1": "2763f9fc3d38655c2c0cbdb84cd58fda294225f3",
       "label": "community",
       "checkedIn": null,
@@ -46622,7 +46678,7 @@
         "at": "2026-11-04T19:39:29"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -46659,7 +46715,7 @@
         "Sync",
         "LFO Reset"
       ],
-      "file": "mappings/ableton/UAD Moog Multimode Filter (VST).json",
+      "file": "mappings/ableton/UAD Moog Multimode Filter (VST3).json",
       "sha1": "4efd8854cbc9550a0153d3d2e07478644b141f40",
       "label": "community",
       "checkedIn": null,
@@ -46673,7 +46729,7 @@
         "at": "2026-11-04T19:39:32"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -46760,7 +46816,7 @@
         "Sync",
         "LFO Reset"
       ],
-      "file": "mappings/ableton/UAD Moog Multimode Filter SE (VST).json",
+      "file": "mappings/ableton/UAD Moog Multimode Filter SE (VST3).json",
       "sha1": "7108ee73298eb11b3d12c9a7a72c349ef189ee97",
       "label": "community",
       "checkedIn": null,
@@ -46774,7 +46830,7 @@
         "at": "2026-11-04T19:39:34"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -46988,7 +47044,7 @@
         "Seq Byp 3",
         "Seq Byp 4"
       ],
-      "file": "mappings/ableton/UAD Moog Multimode Filter XL (VST).json",
+      "file": "mappings/ableton/UAD Moog Multimode Filter XL (VST3).json",
       "sha1": "ad7119a441e9c46ac73ad06c0100feeeec97c88e",
       "label": "community",
       "checkedIn": null,
@@ -47002,7 +47058,7 @@
         "at": "2026-11-04T19:39:36"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -47074,7 +47130,7 @@
         "Effect",
         "Power"
       ],
-      "file": "mappings/ableton/UAD MXR Flanger-Doubler (VST).json",
+      "file": "mappings/ableton/UAD MXR Flanger-Doubler (VST3).json",
       "sha1": "3e09232dec7e4774e00930ab4253434761d9764a",
       "label": "community",
       "checkedIn": null,
@@ -47088,7 +47144,7 @@
         "at": "2026-11-04T19:39:38"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -47203,7 +47259,7 @@
         "EQL",
         "Device On"
       ],
-      "file": "mappings/ableton/UAD Neve 1073 Legacy (VST).json",
+      "file": "mappings/ableton/UAD Neve 1073 Legacy (VST3).json",
       "sha1": "46cd31f67d3f3393e8c2fabd94f3e4375a843fd3",
       "label": "community",
       "checkedIn": null,
@@ -47217,7 +47273,7 @@
         "at": "2026-11-04T19:40:58"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -47244,7 +47300,7 @@
         "EQL",
         "Device On"
       ],
-      "file": "mappings/ableton/UAD Neve 1073SE Legacy (VST).json",
+      "file": "mappings/ableton/UAD Neve 1073SE Legacy (VST3).json",
       "sha1": "cb32cb9017bcdc8507ce4aaeae126c95228c40d8",
       "label": "community",
       "checkedIn": null,
@@ -47258,7 +47314,7 @@
         "at": "2026-11-04T19:41:00"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -47361,7 +47417,7 @@
         "Comp -20dB",
         "Comp Fast"
       ],
-      "file": "mappings/ableton/UAD Neve 88RS (VST).json",
+      "file": "mappings/ableton/UAD Neve 88RS (VST3).json",
       "sha1": "b9aa7d8c284fccb040b9921043a25f37e471f295",
       "label": "community",
       "checkedIn": null,
@@ -47375,7 +47431,7 @@
         "at": "2026-11-04T19:39:41"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -47577,7 +47633,7 @@
         "Comp -20dB",
         "Comp Fast"
       ],
-      "file": "mappings/ableton/UAD Neve 88RS Legacy (VST).json",
+      "file": "mappings/ableton/UAD Neve 88RS Legacy (VST3).json",
       "sha1": "3c142ea97af53bcc6439afe16f8dc3b4ef1e1e08",
       "label": "community",
       "checkedIn": null,
@@ -47591,7 +47647,7 @@
         "at": "2026-11-04T19:39:43"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -47624,7 +47680,7 @@
         "Far Mute",
         "Bypass"
       ],
-      "file": "mappings/ableton/UAD Ocean Way Studios (VST).json",
+      "file": "mappings/ableton/UAD Ocean Way Studios (VST3).json",
       "sha1": "fa62ca8ea2079231736a2811f147e65b809093e8",
       "label": "community",
       "checkedIn": null,
@@ -47638,7 +47694,7 @@
         "at": "2026-11-04T19:41:04"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -47663,7 +47719,7 @@
         "Clip 0 dB",
         "Power Bypass"
       ],
-      "file": "mappings/ableton/UAD Oxford Inflator (VST).json",
+      "file": "mappings/ableton/UAD Oxford Inflator (VST3).json",
       "sha1": "3c8ca0300e4074d92be339e3b8aa715c021ae8fe",
       "label": "community",
       "checkedIn": null,
@@ -47677,7 +47733,7 @@
         "at": "2026-11-04T19:41:06"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -47740,7 +47796,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD Oxide Tape (VST).json",
+      "file": "mappings/ableton/UAD Oxide Tape (VST3).json",
       "sha1": "06d90921b599532ddae456c6e07a0c960437955b",
       "label": "community",
       "checkedIn": null,
@@ -47754,7 +47810,7 @@
         "at": "2026-11-04T19:41:08"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -47862,7 +47918,7 @@
         "Power",
         "Fade"
       ],
-      "file": "mappings/ableton/UAD Precision Buss Compressor (VST).json",
+      "file": "mappings/ableton/UAD Precision Buss Compressor (VST3).json",
       "sha1": "ef0492f4bc9ca1c7b25681d2e5e3a98487140a33",
       "label": "community",
       "checkedIn": null,
@@ -47876,7 +47932,7 @@
         "at": "2026-11-04T19:41:10"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -47924,7 +47980,7 @@
         "HF1 Ena",
         "HF2 Ena"
       ],
-      "file": "mappings/ableton/UAD Precision Channel Strip (VST).json",
+      "file": "mappings/ableton/UAD Precision Channel Strip (VST3).json",
       "sha1": "b675c3bc9fa16b52762b4081afcf3ecb48a15425",
       "label": "community",
       "checkedIn": null,
@@ -47938,7 +47994,7 @@
         "at": "2026-11-04T19:41:13"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -48062,7 +48118,7 @@
         "Speed",
         "Power"
       ],
-      "file": "mappings/ableton/UAD Precision De-Esser (VST).json",
+      "file": "mappings/ableton/UAD Precision De-Esser (VST3).json",
       "sha1": "7dda85de9050464896f7de2d89cee53df83ce9be",
       "label": "community",
       "checkedIn": null,
@@ -48076,7 +48132,7 @@
         "at": "2026-11-04T19:41:15"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -48113,7 +48169,7 @@
         "Wet Solo",
         "Pan Link"
       ],
-      "file": "mappings/ableton/UAD Precision Delay Mod (VST).json",
+      "file": "mappings/ableton/UAD Precision Delay Mod (VST3).json",
       "sha1": "12c1357aa667a4d7b3b072453044d1e8a835b3c5",
       "label": "community",
       "checkedIn": null,
@@ -48127,7 +48183,7 @@
         "at": "2026-11-04T19:41:17"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -48266,7 +48322,7 @@
         "Wet Solo",
         "Pan Link"
       ],
-      "file": "mappings/ableton/UAD Precision Delay Mod L (VST).json",
+      "file": "mappings/ableton/UAD Precision Delay Mod L (VST3).json",
       "sha1": "779edccb5ee0f6af4d8844fa467da2345a5b36fe",
       "label": "community",
       "checkedIn": null,
@@ -48280,7 +48336,7 @@
         "at": "2026-11-04T19:41:19"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -48344,7 +48400,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD Precision Enhancer Hz (VST).json",
+      "file": "mappings/ableton/UAD Precision Enhancer Hz (VST3).json",
       "sha1": "862d1c262dec4d80802a0b86c7d8230c1d1abbd3",
       "label": "community",
       "checkedIn": null,
@@ -48358,7 +48414,7 @@
         "at": "2026-11-04T19:41:21"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -48381,7 +48437,7 @@
         "Speed",
         "Power"
       ],
-      "file": "mappings/ableton/UAD Precision Enhancer kHz (VST).json",
+      "file": "mappings/ableton/UAD Precision Enhancer kHz (VST3).json",
       "sha1": "02f6f8ac536304fc71c52dbe31cc9acc2175da7f",
       "label": "community",
       "checkedIn": null,
@@ -48395,7 +48451,7 @@
         "at": "2026-11-04T19:41:23"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -48550,7 +48606,7 @@
         "B Hi1 On",
         "B Hi2 On"
       ],
-      "file": "mappings/ableton/UAD Precision Equalizer (VST).json",
+      "file": "mappings/ableton/UAD Precision Equalizer (VST3).json",
       "sha1": "2a061240650f3647c4fd1a50f30328d4e62ab9ed",
       "label": "community",
       "checkedIn": null,
@@ -48564,7 +48620,7 @@
         "at": "2026-11-04T19:41:25"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -48648,7 +48704,7 @@
         "Power",
         "Amb EQ En"
       ],
-      "file": "mappings/ableton/UAD Precision K-Stereo (VST).json",
+      "file": "mappings/ableton/UAD Precision K-Stereo (VST3).json",
       "sha1": "9d4b07347b48a6c7428bff73f1267977a8f74b9c",
       "label": "community",
       "checkedIn": null,
@@ -48662,7 +48718,7 @@
         "at": "2026-11-04T19:41:27"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -48726,7 +48782,7 @@
         "Mode",
         "Power"
       ],
-      "file": "mappings/ableton/UAD Precision Limiter (VST).json",
+      "file": "mappings/ableton/UAD Precision Limiter (VST3).json",
       "sha1": "379fcff27ed3506e2e1a12926ea818724c80c211",
       "label": "community",
       "checkedIn": null,
@@ -48740,7 +48796,7 @@
         "at": "2026-11-04T19:41:29"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -48802,7 +48858,7 @@
         "Bands",
         "Power"
       ],
-      "file": "mappings/ableton/UAD Precision Maximizer (VST).json",
+      "file": "mappings/ableton/UAD Precision Maximizer (VST3).json",
       "sha1": "44d8cd8a2da9579a88280b4a9d4cedf09f98ad90",
       "label": "community",
       "checkedIn": null,
@@ -48816,7 +48872,7 @@
         "at": "2026-11-04T19:41:32"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -48883,7 +48939,7 @@
         "Display",
         "Phase"
       ],
-      "file": "mappings/ableton/UAD Precision Multiband (VST).json",
+      "file": "mappings/ableton/UAD Precision Multiband (VST3).json",
       "sha1": "eeb00c4ccc7607f826f142e059e7a903772de971",
       "label": "community",
       "checkedIn": null,
@@ -48897,7 +48953,7 @@
         "at": "2026-11-04T19:41:34"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -49052,7 +49108,7 @@
         "Power",
         "Pan Link"
       ],
-      "file": "mappings/ableton/UAD Precision Reflection Engine (VST).json",
+      "file": "mappings/ableton/UAD Precision Reflection Engine (VST3).json",
       "sha1": "4dbf105ae6b512c5a88c8e0fc2e005f0e949748c",
       "label": "community",
       "checkedIn": null,
@@ -49066,7 +49122,7 @@
         "at": "2026-11-04T19:41:36"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -49093,7 +49149,7 @@
       "buttons": [
         "Enable"
       ],
-      "file": "mappings/ableton/UAD Pultec EQP-1A (VST).json",
+      "file": "mappings/ableton/UAD Pultec EQP-1A (VST3).json",
       "sha1": "b6fd3eed4b1ac263f63a8f6faf40aade34d4817f",
       "label": "community",
       "checkedIn": null,
@@ -49107,7 +49163,7 @@
         "at": "2026-11-04T19:41:38"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -49174,7 +49230,7 @@
       "buttons": [
         "Enable"
       ],
-      "file": "mappings/ableton/UAD Pultec EQP-1A Legacy (VST).json",
+      "file": "mappings/ableton/UAD Pultec EQP-1A Legacy (VST3).json",
       "sha1": "133ab4289ef9618460865615fcc0401cd2a06f2d",
       "label": "community",
       "checkedIn": null,
@@ -49188,7 +49244,7 @@
         "at": "2026-11-04T19:41:40"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -49248,7 +49304,7 @@
       "buttons": [
         "Enable"
       ],
-      "file": "mappings/ableton/UAD Pultec HLF-3C (VST).json",
+      "file": "mappings/ableton/UAD Pultec HLF-3C (VST3).json",
       "sha1": "202894af97274b4607f3693f3acd0a57698cc0ec",
       "label": "community",
       "checkedIn": null,
@@ -49262,7 +49318,7 @@
         "at": "2026-11-04T19:41:42"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -49321,7 +49377,7 @@
       "buttons": [
         "Enable"
       ],
-      "file": "mappings/ableton/UAD Pultec MEQ-5 (VST).json",
+      "file": "mappings/ableton/UAD Pultec MEQ-5 (VST3).json",
       "sha1": "e004465e577f7c64f1db80401f9a86cac534007d",
       "label": "community",
       "checkedIn": null,
@@ -49335,7 +49391,7 @@
         "at": "2026-11-04T19:41:44"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -49409,7 +49465,7 @@
         "Device On",
         "MEQ Power"
       ],
-      "file": "mappings/ableton/UAD Pultec-Pro Legacy (VST).json",
+      "file": "mappings/ableton/UAD Pultec-Pro Legacy (VST3).json",
       "sha1": "fc700fd9c4ac319e1c275e3ebaf7422283daa42a",
       "label": "community",
       "checkedIn": null,
@@ -49423,7 +49479,7 @@
         "at": "2026-11-04T19:41:47"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -49497,7 +49553,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD Pure Plate (VST).json",
+      "file": "mappings/ableton/UAD Pure Plate (VST3).json",
       "sha1": "7130df720325bf5e596acc645d32a235fa3d5c19",
       "label": "community",
       "checkedIn": null,
@@ -49511,7 +49567,7 @@
         "at": "2026-11-04T19:41:49"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -49608,7 +49664,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD Raw (VST).json",
+      "file": "mappings/ableton/UAD Raw (VST3).json",
       "sha1": "b03c0263d25fe3fb1796b635b2d25fba5a5a3262",
       "label": "community",
       "checkedIn": null,
@@ -49622,7 +49678,7 @@
         "at": "2026-11-04T19:41:51"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -49736,7 +49792,7 @@
         "Device On",
         "Morphing"
       ],
-      "file": "mappings/ableton/UAD RealVerb-Pro (VST).json",
+      "file": "mappings/ableton/UAD RealVerb-Pro (VST3).json",
       "sha1": "1ac0b934dcbd49f83b66ec73fd6fb34d9d96108f",
       "label": "community",
       "checkedIn": null,
@@ -49750,7 +49806,7 @@
         "at": "2026-11-04T19:41:53"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -49842,7 +49898,7 @@
         "O Byp 2",
         "D Byp 2"
       ],
-      "file": "mappings/ableton/UAD Shadow Hills Mastering Compressor (VST).json",
+      "file": "mappings/ableton/UAD Shadow Hills Mastering Compressor (VST3).json",
       "sha1": "e1eabf713e64444044d99b52aa263b5b19f15ee3",
       "label": "community",
       "checkedIn": null,
@@ -49856,7 +49912,7 @@
         "at": "2026-11-04T19:41:55"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -49922,7 +49978,7 @@
       "buttons": [
         "Mode"
       ],
-      "file": "mappings/ableton/UAD Softube Amp Room Half-Stack (VST).json",
+      "file": "mappings/ableton/UAD Softube Amp Room Half-Stack (VST3).json",
       "sha1": "985aee29d7aceb32284d0f028921b0b44a18f272",
       "label": "community",
       "checkedIn": null,
@@ -49936,7 +49992,7 @@
         "at": "2026-11-04T19:41:58"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -49970,7 +50026,7 @@
         "Mode",
         "Phase"
       ],
-      "file": "mappings/ableton/UAD Softube Bass Amp Room 8x10 (VST).json",
+      "file": "mappings/ableton/UAD Softube Bass Amp Room 8x10 (VST3).json",
       "sha1": "10e84828a3fe09a151c4c85296778ce048198d47",
       "label": "community",
       "checkedIn": null,
@@ -49984,7 +50040,7 @@
         "at": "2026-11-04T19:42:00"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -50082,7 +50138,7 @@
         "EQ Type",
         "HF Bell"
       ],
-      "file": "mappings/ableton/UAD SSL E Channel Strip (VST).json",
+      "file": "mappings/ableton/UAD SSL E Channel Strip (VST3).json",
       "sha1": "36190a2c7264ab9688283912e1ae031965a461ad",
       "label": "community",
       "checkedIn": null,
@@ -50096,7 +50152,7 @@
         "at": "2026-11-04T19:42:02"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -50270,7 +50326,7 @@
         "EQ Type",
         "HF Bell"
       ],
-      "file": "mappings/ableton/UAD SSL E Channel Strip Legacy (VST).json",
+      "file": "mappings/ableton/UAD SSL E Channel Strip Legacy (VST3).json",
       "sha1": "7088ea25372892a1170dc1204e4e6b49f69ef75a",
       "label": "community",
       "checkedIn": null,
@@ -50284,7 +50340,7 @@
         "at": "2026-11-04T19:42:05"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -50310,7 +50366,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD SSL G Bus Compressor (VST).json",
+      "file": "mappings/ableton/UAD SSL G Bus Compressor (VST3).json",
       "sha1": "e840dc4731b476309b9c56e4e38c1102d8bd27e2",
       "label": "community",
       "checkedIn": null,
@@ -50324,7 +50380,7 @@
         "at": "2026-11-04T19:42:07"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -50349,7 +50405,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD SSL G Bus Compressor Legacy (VST).json",
+      "file": "mappings/ableton/UAD SSL G Bus Compressor Legacy (VST3).json",
       "sha1": "807bb932c2a002fd01907f744af16ffc7da1cab7",
       "label": "community",
       "checkedIn": null,
@@ -50363,7 +50419,7 @@
         "at": "2026-11-04T19:42:09"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -50437,7 +50493,7 @@
         "Emphasis EQ",
         "Noise"
       ],
-      "file": "mappings/ableton/UAD Studer A800 (VST).json",
+      "file": "mappings/ableton/UAD Studer A800 (VST3).json",
       "sha1": "67d16f7a5766005b1181714355bf4a2b19d55bd7",
       "label": "community",
       "checkedIn": null,
@@ -50451,7 +50507,7 @@
         "at": "2026-11-04T19:42:11"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -50552,7 +50608,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD Studio D Chorus (VST).json",
+      "file": "mappings/ableton/UAD Studio D Chorus (VST3).json",
       "sha1": "b2062975c63a492381e15e8a9b6e19a5e55ec8d0",
       "label": "community",
       "checkedIn": null,
@@ -50566,7 +50622,7 @@
         "at": "2026-11-04T19:42:13"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -50624,7 +50680,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD Teletronix LA-2 (VST).json",
+      "file": "mappings/ableton/UAD Teletronix LA-2 (VST3).json",
       "sha1": "1b49a70d763349b77fa593fdbe0d8c991411064f",
       "label": "community",
       "checkedIn": null,
@@ -50638,7 +50694,7 @@
         "at": "2026-11-04T19:42:15"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -50661,7 +50717,7 @@
         "Comp/Limit",
         "Power"
       ],
-      "file": "mappings/ableton/UAD Teletronix LA-2A Gray (VST).json",
+      "file": "mappings/ableton/UAD Teletronix LA-2A Gray (VST3).json",
       "sha1": "7cb47c4945e4aa19a9cf14d612f1dc35cf14e3d6",
       "label": "community",
       "checkedIn": null,
@@ -50675,7 +50731,7 @@
         "at": "2026-11-04T19:42:17"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -50768,7 +50824,7 @@
         "Comp/Limit",
         "Power"
       ],
-      "file": "mappings/ableton/UAD Teletronix LA-2A Legacy (VST).json",
+      "file": "mappings/ableton/UAD Teletronix LA-2A Legacy (VST3).json",
       "sha1": "d47c49806025206baf19fbfb6300ee77d1fd99cb",
       "label": "community",
       "checkedIn": null,
@@ -50782,7 +50838,7 @@
         "at": "2026-11-04T19:42:19"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -50805,7 +50861,7 @@
         "Comp/Limit",
         "Power"
       ],
-      "file": "mappings/ableton/UAD Teletronix LA-2A Silver (VST).json",
+      "file": "mappings/ableton/UAD Teletronix LA-2A Silver (VST3).json",
       "sha1": "ec7b1d10a95ad2597de1fe0baf704961a078e4a1",
       "label": "community",
       "checkedIn": null,
@@ -50819,7 +50875,7 @@
         "at": "2026-11-04T19:42:22"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -50916,7 +50972,7 @@
         "Comp/Limit",
         "Power"
       ],
-      "file": "mappings/ableton/UAD Teletronix LA-3A (VST).json",
+      "file": "mappings/ableton/UAD Teletronix LA-3A (VST3).json",
       "sha1": "d0a992a3c496afbca98f1262b8343180ebc5706a",
       "label": "community",
       "checkedIn": null,
@@ -50930,7 +50986,7 @@
         "at": "2026-11-04T19:42:24"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -50964,7 +51020,7 @@
         "Ch 2 Overdrv",
         "Ch 2 Bypass"
       ],
-      "file": "mappings/ableton/UAD Thermionic Culture Vulture (VST).json",
+      "file": "mappings/ableton/UAD Thermionic Culture Vulture (VST3).json",
       "sha1": "2e775b24f1398000f768684125b9423b66783331",
       "label": "community",
       "checkedIn": null,
@@ -50978,7 +51034,7 @@
         "at": "2026-11-04T19:42:26"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -51052,7 +51108,7 @@
         "Filter In",
         "Mode"
       ],
-      "file": "mappings/ableton/UAD Tonelux Tilt (VST).json",
+      "file": "mappings/ableton/UAD Tonelux Tilt (VST3).json",
       "sha1": "991e5a79340e711c647fdeb4682204005cb2e230",
       "label": "community",
       "checkedIn": null,
@@ -51066,7 +51122,7 @@
         "at": "2026-11-04T19:42:29"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -51132,7 +51188,7 @@
         "Filt Slope",
         "Mode"
       ],
-      "file": "mappings/ableton/UAD Tonelux Tilt Live (VST).json",
+      "file": "mappings/ableton/UAD Tonelux Tilt Live (VST3).json",
       "sha1": "47f7c5367659bd4a07afbada55b91658b91ad49a",
       "label": "community",
       "checkedIn": null,
@@ -51146,7 +51202,7 @@
         "at": "2026-11-04T19:42:31"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -51221,7 +51277,7 @@
         "EQ In",
         "Device On"
       ],
-      "file": "mappings/ableton/UAD Trident A-Range (VST).json",
+      "file": "mappings/ableton/UAD Trident A-Range (VST3).json",
       "sha1": "d300e40a566a7aff16085ede467a9877c453bbef",
       "label": "community",
       "checkedIn": null,
@@ -51235,7 +51291,7 @@
         "at": "2026-11-04T19:42:33"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -51342,7 +51398,7 @@
       "buttons": [
         "Enable"
       ],
-      "file": "mappings/ableton/UAD TS Overdrive (VST).json",
+      "file": "mappings/ableton/UAD TS Overdrive (VST3).json",
       "sha1": "2e6c15c2831166f422fa50944e9524a08f8a817a",
       "label": "community",
       "checkedIn": null,
@@ -51356,7 +51412,7 @@
         "at": "2026-11-04T19:42:35"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -51418,7 +51474,7 @@
       "buttons": [
         "Mode"
       ],
-      "file": "mappings/ableton/UAD Tube-Tech CL 1B (VST).json",
+      "file": "mappings/ableton/UAD Tube-Tech CL 1B (VST3).json",
       "sha1": "e57bbc291f86e7a6df636051769a1ac2ea505981",
       "label": "community",
       "checkedIn": null,
@@ -51432,7 +51488,7 @@
         "at": "2026-11-04T19:42:37"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -51459,7 +51515,7 @@
         "In",
         "Mode"
       ],
-      "file": "mappings/ableton/UAD Tube-Tech CL 1B mk II (VST).json",
+      "file": "mappings/ableton/UAD Tube-Tech CL 1B mk II (VST3).json",
       "sha1": "61e1f6b8435e9e3fced90ca12c4c0a748e11b05b",
       "label": "community",
       "checkedIn": null,
@@ -51473,7 +51529,7 @@
         "at": "2026-11-04T19:42:40"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -51580,7 +51636,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD UA 1176 Rev A (VST).json",
+      "file": "mappings/ableton/UAD UA 1176 Rev A (VST3).json",
       "sha1": "f69896954a4603b635d334830b39a0ad79e9a788",
       "label": "community",
       "checkedIn": null,
@@ -51594,7 +51650,7 @@
         "at": "2026-11-04T19:42:51"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -51620,7 +51676,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD UA 1176AE (VST).json",
+      "file": "mappings/ableton/UAD UA 1176AE (VST3).json",
       "sha1": "c0b0464bd63d1ad789d2dde1458a2d524959a918",
       "label": "community",
       "checkedIn": null,
@@ -51634,7 +51690,7 @@
         "at": "2026-11-04T19:42:53"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -51697,7 +51753,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD UA 1176LN Legacy (VST).json",
+      "file": "mappings/ableton/UAD UA 1176LN Legacy (VST3).json",
       "sha1": "e65b859aa399e480e7ba99000fd0fc6e82517cd0",
       "label": "community",
       "checkedIn": null,
@@ -51711,7 +51767,7 @@
         "at": "2026-11-04T19:42:55"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -51814,7 +51870,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD UA 1176LN Rev E (VST).json",
+      "file": "mappings/ableton/UAD UA 1176LN Rev E (VST3).json",
       "sha1": "e85581de68e123ea2364bbdbf7d8c2f4b5dd57d7",
       "label": "community",
       "checkedIn": null,
@@ -51828,7 +51884,7 @@
         "at": "2026-11-04T19:42:57"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -51888,7 +51944,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD UA 1176SE Legacy (VST).json",
+      "file": "mappings/ableton/UAD UA 1176SE Legacy (VST3).json",
       "sha1": "fa939ba2e546aa42cb9a84a4cbe8b7b49508fc68",
       "label": "community",
       "checkedIn": null,
@@ -51902,7 +51958,7 @@
         "at": "2026-11-04T19:42:59"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -51930,7 +51986,7 @@
         "Gain",
         "Power"
       ],
-      "file": "mappings/ableton/UAD UA 175-B (VST).json",
+      "file": "mappings/ableton/UAD UA 175-B (VST3).json",
       "sha1": "73cab20dc9674210884b1fe29a344c1c29327144",
       "label": "community",
       "checkedIn": null,
@@ -51944,7 +52000,7 @@
         "at": "2026-11-04T19:42:42"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -52056,7 +52112,7 @@
         "Vernier",
         "Power"
       ],
-      "file": "mappings/ableton/UAD UA 176 (VST).json",
+      "file": "mappings/ableton/UAD UA 176 (VST3).json",
       "sha1": "fed924ad4cf498e32c1566b6eb228e170e2fdae6",
       "label": "community",
       "checkedIn": null,
@@ -52070,7 +52126,7 @@
         "at": "2026-11-04T19:42:44"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -52136,7 +52192,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD UA 610-A (VST).json",
+      "file": "mappings/ableton/UAD UA 610-A (VST3).json",
       "sha1": "3ae9bfbed9ce3e19f6bc017cb7e077dfcd51cb24",
       "label": "community",
       "checkedIn": null,
@@ -52150,7 +52206,7 @@
         "at": "2026-11-04T19:42:46"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -52178,7 +52234,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD UA 610-B (VST).json",
+      "file": "mappings/ableton/UAD UA 610-B (VST3).json",
       "sha1": "6601a20a4896c21a5247df5d4fdd34534004c1f3",
       "label": "community",
       "checkedIn": null,
@@ -52192,7 +52248,7 @@
         "at": "2026-11-04T19:42:48"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -52296,7 +52352,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UAD V76 Preamp (VST).json",
+      "file": "mappings/ableton/UAD V76 Preamp (VST3).json",
       "sha1": "951163408da4bb8105d3845071f4309d25a51897",
       "label": "community",
       "checkedIn": null,
@@ -52310,7 +52366,7 @@
         "at": "2026-11-04T19:43:01"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -52410,7 +52466,7 @@
         "THD On",
         "Link"
       ],
-      "file": "mappings/ableton/UAD Vertigo VSM-3 (VST).json",
+      "file": "mappings/ableton/UAD Vertigo VSM-3 (VST3).json",
       "sha1": "49e4c8407ef3ee63bb204d0fc35726d6e13875a2",
       "label": "community",
       "checkedIn": null,
@@ -52424,7 +52480,7 @@
         "at": "2026-11-04T19:43:03"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -52484,7 +52540,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UADx 1176 FET Compressor (VST).json",
+      "file": "mappings/ableton/UADx 1176 FET Compressor (VST3).json",
       "sha1": "0d9108723ea831be6fe40a36af327816a56f0205",
       "label": "community",
       "checkedIn": null,
@@ -52498,7 +52554,7 @@
         "at": "2026-11-04T19:43:20"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -52524,7 +52580,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UADx 1176 Rev A Compressor (VST).json",
+      "file": "mappings/ableton/UADx 1176 Rev A Compressor (VST3).json",
       "sha1": "a8d6479790da29951b432f6ee249acd6fd74489b",
       "label": "community",
       "checkedIn": null,
@@ -52538,7 +52594,7 @@
         "at": "2026-11-04T19:43:23"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -52563,7 +52619,7 @@
         "Ratio",
         "Device On"
       ],
-      "file": "mappings/ableton/UADx 1176AE Compressor (VST).json",
+      "file": "mappings/ableton/UADx 1176AE Compressor (VST3).json",
       "sha1": "d8ed5551eee83bb4e0c82e0a74a172c546edf383",
       "label": "community",
       "checkedIn": null,
@@ -52577,7 +52633,7 @@
         "at": "2026-11-04T19:43:27"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -52603,7 +52659,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UADx 1176LN Rev E Compressor (VST).json",
+      "file": "mappings/ableton/UADx 1176LN Rev E Compressor (VST3).json",
       "sha1": "3578f39d0faf82593966e1d3c74b38354a5be9bd",
       "label": "community",
       "checkedIn": null,
@@ -52617,7 +52673,7 @@
         "at": "2026-11-04T19:43:30"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -52687,7 +52743,7 @@
         "Gain",
         "Power"
       ],
-      "file": "mappings/ableton/UADx 175-B Compressor (VST).json",
+      "file": "mappings/ableton/UADx 175-B Compressor (VST3).json",
       "sha1": "322646e1a50e1b668b1d77a811c3ce2189c3b1b0",
       "label": "community",
       "checkedIn": null,
@@ -52701,7 +52757,7 @@
         "at": "2026-11-04T19:43:07"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -52728,7 +52784,7 @@
         "SC Link",
         "Power"
       ],
-      "file": "mappings/ableton/UADx 176 Compressor (VST).json",
+      "file": "mappings/ableton/UADx 176 Compressor (VST3).json",
       "sha1": "19d66e2536e8c7e69291483908a17b7c327bf0c2",
       "label": "community",
       "checkedIn": null,
@@ -52742,7 +52798,7 @@
         "at": "2026-11-04T19:43:10"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -52768,7 +52824,7 @@
         "Input Select",
         "Power"
       ],
-      "file": "mappings/ableton/UADx 610-A Preamp and EQ (VST).json",
+      "file": "mappings/ableton/UADx 610-A Preamp and EQ (VST3).json",
       "sha1": "9559edd2969376f9d3b0ee3acf2cc9668ec29235",
       "label": "community",
       "checkedIn": null,
@@ -52782,7 +52838,7 @@
         "at": "2026-11-04T19:43:13"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -52850,7 +52906,7 @@
         "Input Pad",
         "Power"
       ],
-      "file": "mappings/ableton/UADx 610-B Preamp and EQ (VST).json",
+      "file": "mappings/ableton/UADx 610-B Preamp and EQ (VST3).json",
       "sha1": "7b6af14492be037ab452998f9a0372e6ecb8309e",
       "label": "community",
       "checkedIn": null,
@@ -52864,7 +52920,7 @@
         "at": "2026-11-04T19:43:17"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -52948,7 +53004,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UADx Ampex ATR-102 Master Tape (VST).json",
+      "file": "mappings/ableton/UADx Ampex ATR-102 Master Tape (VST3).json",
       "sha1": "4c5dc79f9b9055690a913dc8d88e23a043bfba0f",
       "label": "community",
       "checkedIn": null,
@@ -52962,7 +53018,7 @@
         "at": "2026-11-04T19:43:33"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -53050,7 +53106,7 @@
         "VU Meter",
         "Bypass"
       ],
-      "file": "mappings/ableton/UADx API 2500 Bus Compressor (VST).json",
+      "file": "mappings/ableton/UADx API 2500 Bus Compressor (VST3).json",
       "sha1": "12bcb0bdea7f9c01723d48fc06b7aad64c9750d5",
       "label": "community",
       "checkedIn": null,
@@ -53064,7 +53120,7 @@
         "at": "2026-11-04T19:43:36"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -53132,7 +53188,7 @@
         "550 HF Flt",
         "550 LF Flt"
       ],
-      "file": "mappings/ableton/UADx API Vision Channel Strip (VST).json",
+      "file": "mappings/ableton/UADx API Vision Channel Strip (VST3).json",
       "sha1": "e92879ac472313d1fc7cd6a567d778373c9154c5",
       "label": "community",
       "checkedIn": null,
@@ -53146,7 +53202,7 @@
         "at": "2026-11-04T19:43:39"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -53276,7 +53332,7 @@
         "Hi Mid X10",
         "Hi Mid Q"
       ],
-      "file": "mappings/ableton/UADx Avalon VT-737 Channel Strip (VST).json",
+      "file": "mappings/ableton/UADx Avalon VT-737 Channel Strip (VST3).json",
       "sha1": "827a8369065e9c7b06fe4830d0760e2801ee06cb",
       "label": "community",
       "checkedIn": null,
@@ -53290,7 +53346,7 @@
         "at": "2026-11-04T19:43:43"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -53414,7 +53470,7 @@
         "Mod Select",
         "Enable"
       ],
-      "file": "mappings/ableton/UADx Brigade Chorus (VST).json",
+      "file": "mappings/ableton/UADx Brigade Chorus (VST3).json",
       "sha1": "7228caf3feb5c3fa3742a95f9de9c8407713e323",
       "label": "community",
       "checkedIn": null,
@@ -53428,7 +53484,7 @@
         "at": "2026-11-04T19:43:46"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -53458,7 +53514,7 @@
         "Wet Solo",
         "Power"
       ],
-      "file": "mappings/ableton/UADx Capitol Chambers (VST).json",
+      "file": "mappings/ableton/UADx Capitol Chambers (VST3).json",
       "sha1": "1bec0497d9cf760bb16b8d80255b28a404ecd59a",
       "label": "community",
       "checkedIn": null,
@@ -53472,7 +53528,7 @@
         "at": "2026-11-04T19:43:50"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -53570,7 +53626,7 @@
         "R Ch In",
         "Saturator"
       ],
-      "file": "mappings/ableton/UADx Capitol Mastering Compressor (VST).json",
+      "file": "mappings/ableton/UADx Capitol Mastering Compressor (VST3).json",
       "sha1": "19c9cc94a1e03251fe8327f02e123dd739f1133d",
       "label": "community",
       "checkedIn": null,
@@ -53584,7 +53640,7 @@
         "at": "2026-11-04T19:43:53"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -53662,7 +53718,7 @@
         "GR In",
         "Power"
       ],
-      "file": "mappings/ableton/UADx Century Tube Channel Strip (VST).json",
+      "file": "mappings/ableton/UADx Century Tube Channel Strip (VST3).json",
       "sha1": "8b6d19aaf4515d48aaa2a606cf68470e1287b428",
       "label": "community",
       "checkedIn": null,
@@ -53676,7 +53732,7 @@
         "at": "2026-11-04T19:43:56"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -53708,7 +53764,7 @@
         "Power",
         "Boost On"
       ],
-      "file": "mappings/ableton/UADx Dream 65 Reverb Amp (VST).json",
+      "file": "mappings/ableton/UADx Dream 65 Reverb Amp (VST3).json",
       "sha1": "21c6171782ca3f23221d0725e456e92800bb7a76",
       "label": "community",
       "checkedIn": null,
@@ -53722,7 +53778,7 @@
         "at": "2026-11-04T19:44:03"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -53795,7 +53851,7 @@
         "DETECTOR",
         "Bypass"
       ],
-      "file": "mappings/ableton/UADx Empirical Labs Distressor (VST).json",
+      "file": "mappings/ableton/UADx Empirical Labs Distressor (VST3).json",
       "sha1": "2a028dfb1cd47574b66a5838b17cd2ed3fcb13c1",
       "label": "community",
       "checkedIn": null,
@@ -53809,7 +53865,7 @@
         "at": "2026-11-04T19:44:11"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -53883,7 +53939,7 @@
         "Comp Link",
         "Power"
       ],
-      "file": "mappings/ableton/UADx Empirical Labs FATSO Jr (VST).json",
+      "file": "mappings/ableton/UADx Empirical Labs FATSO Jr (VST3).json",
       "sha1": "a88ea2cbf1f9649bfe218b4a9dfb70bd897dded5",
       "label": "community",
       "checkedIn": null,
@@ -53897,7 +53953,7 @@
         "at": "2026-11-04T19:44:13"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -53991,7 +54047,7 @@
         "Ctrl Link",
         "Power"
       ],
-      "file": "mappings/ableton/UADx Empirical Labs FATSO Sr (VST).json",
+      "file": "mappings/ableton/UADx Empirical Labs FATSO Sr (VST3).json",
       "sha1": "7ebbcaa701f4f3196a66f2bd7330da8e33ee87d9",
       "label": "community",
       "checkedIn": null,
@@ -54005,7 +54061,7 @@
         "at": "2026-11-04T19:44:15"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -54040,7 +54096,7 @@
         "Power",
         "EQ"
       ],
-      "file": "mappings/ableton/UADx EMT 140 Plate Reverb (VST).json",
+      "file": "mappings/ableton/UADx EMT 140 Plate Reverb (VST3).json",
       "sha1": "3ffb50fc53fef590c51b7fc22902aa04229b6957",
       "label": "community",
       "checkedIn": null,
@@ -54054,7 +54110,7 @@
         "at": "2026-11-04T19:44:17"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -54181,7 +54237,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UADx EMT 250 Electronic Reverb (VST).json",
+      "file": "mappings/ableton/UADx EMT 250 Electronic Reverb (VST3).json",
       "sha1": "8a6944454eaf1840100d6605be397762bb37e877",
       "label": "community",
       "checkedIn": null,
@@ -54195,7 +54251,7 @@
         "at": "2026-11-04T19:44:19"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -54263,7 +54319,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UADx Fairchild 660 Compressor (VST).json",
+      "file": "mappings/ableton/UADx Fairchild 660 Compressor (VST3).json",
       "sha1": "bda8480d18157e4521235d9553f3ff1f85b40350",
       "label": "community",
       "checkedIn": null,
@@ -54277,7 +54333,7 @@
         "at": "2026-11-04T19:44:23"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -54303,7 +54359,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UADx Fairchild 670 Compressor (VST).json",
+      "file": "mappings/ableton/UADx Fairchild 670 Compressor (VST3).json",
       "sha1": "d61876a85691efe97c292e0ed720e20bb83ec7c3",
       "label": "community",
       "checkedIn": null,
@@ -54317,7 +54373,7 @@
         "at": "2026-11-04T19:44:26"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -54352,7 +54408,7 @@
         "Power",
         "Loop Splice"
       ],
-      "file": "mappings/ableton/UADx Galaxy Tape Echo (VST).json",
+      "file": "mappings/ableton/UADx Galaxy Tape Echo (VST3).json",
       "sha1": "cdf4401f41e2a9fb2de39cccdfcc8f60692d8caf",
       "label": "community",
       "checkedIn": null,
@@ -54366,7 +54422,7 @@
         "at": "2026-11-04T19:44:29"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -54445,7 +54501,7 @@
         "Mid Type",
         "Power"
       ],
-      "file": "mappings/ableton/UADx Helios Type 69 Preamp and EQ (VST).json",
+      "file": "mappings/ableton/UADx Helios Type 69 Preamp and EQ (VST3).json",
       "sha1": "e226ef55ef2cd829f7fd893e40185f4a99e607a0",
       "label": "community",
       "checkedIn": null,
@@ -54459,7 +54515,7 @@
         "at": "2026-11-04T19:44:33"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -54530,7 +54586,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UADx Hitsville EQ (VST).json",
+      "file": "mappings/ableton/UADx Hitsville EQ (VST3).json",
       "sha1": "88f1ebec0b4c24ea47f4fe4ee3cf33e726fabae6",
       "label": "community",
       "checkedIn": null,
@@ -54544,7 +54600,7 @@
         "at": "2026-11-04T19:44:36"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -54737,7 +54793,7 @@
         "R6-Freq",
         "R7-Freq"
       ],
-      "file": "mappings/ableton/UADx Hitsville EQ Mastering (VST).json",
+      "file": "mappings/ableton/UADx Hitsville EQ Mastering (VST3).json",
       "sha1": "e3300fa0a4dc48e4ce2599634799f31f1de7e3ef",
       "label": "community",
       "checkedIn": null,
@@ -54751,7 +54807,7 @@
         "at": "2026-11-04T19:44:39"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -54827,7 +54883,7 @@
         "Mono",
         "Power"
       ],
-      "file": "mappings/ableton/UADx Hitsville Reverb Chambers (VST).json",
+      "file": "mappings/ableton/UADx Hitsville Reverb Chambers (VST3).json",
       "sha1": "eb02462f4b2553da3d928aba7f0c32a23b05e260",
       "label": "community",
       "checkedIn": null,
@@ -54841,7 +54897,7 @@
         "at": "2026-11-04T19:44:43"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -54864,7 +54920,7 @@
         "Meter",
         "Power"
       ],
-      "file": "mappings/ableton/UADx LA-2 Compressor (VST).json",
+      "file": "mappings/ableton/UADx LA-2 Compressor (VST3).json",
       "sha1": "021ab0e7b1c9a440e0b653680ed4efb948798140",
       "label": "community",
       "checkedIn": null,
@@ -54878,7 +54934,7 @@
         "at": "2026-11-04T19:44:47"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -54901,7 +54957,7 @@
         "Comp/Limit",
         "Power"
       ],
-      "file": "mappings/ableton/UADx LA-2A Gray Compressor (VST).json",
+      "file": "mappings/ableton/UADx LA-2A Gray Compressor (VST3).json",
       "sha1": "c8aca01465b7fb8883883230707cd2ff242dfad4",
       "label": "community",
       "checkedIn": null,
@@ -54915,7 +54971,7 @@
         "at": "2026-11-04T19:44:50"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -55012,7 +55068,7 @@
         "Comp/Limit",
         "Power"
       ],
-      "file": "mappings/ableton/UADx LA-2A Silver Compressor (VST).json",
+      "file": "mappings/ableton/UADx LA-2A Silver Compressor (VST3).json",
       "sha1": "1e8503ef488fcfc03ba2d6405925f8669720a9b1",
       "label": "community",
       "checkedIn": null,
@@ -55026,7 +55082,7 @@
         "at": "2026-11-04T19:44:54"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -55082,7 +55138,7 @@
         "Comp/Limit",
         "Power"
       ],
-      "file": "mappings/ableton/UADx LA-2A Tube Compressor (VST).json",
+      "file": "mappings/ableton/UADx LA-2A Tube Compressor (VST3).json",
       "sha1": "be4b4bef0bdf99c8736fab9238b2c311bd0afbab",
       "label": "community",
       "checkedIn": null,
@@ -55096,7 +55152,7 @@
         "at": "2026-11-04T19:44:57"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -55119,7 +55175,7 @@
         "Comp/Limit",
         "Power"
       ],
-      "file": "mappings/ableton/UADx LA-3A Compressor (VST).json",
+      "file": "mappings/ableton/UADx LA-3A Compressor (VST3).json",
       "sha1": "080b1a53ca28df1f4ab93993b5f7837d0bbf2c3c",
       "label": "community",
       "checkedIn": null,
@@ -55133,7 +55189,7 @@
         "at": "2026-11-04T19:45:00"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -55266,7 +55322,7 @@
         "EQ Bypass",
         "Input Pad"
       ],
-      "file": "mappings/ableton/UADx LA-6176 Channel Strip (VST).json",
+      "file": "mappings/ableton/UADx LA-6176 Channel Strip (VST3).json",
       "sha1": "1c6642609c34051aab5bbb39fc78855163088487",
       "label": "community",
       "checkedIn": null,
@@ -55280,7 +55336,7 @@
         "at": "2026-11-04T19:45:03"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -55312,7 +55368,7 @@
         "Decay Opt",
         "Device On"
       ],
-      "file": "mappings/ableton/UADx Lexicon 224 Digital Reverb (VST).json",
+      "file": "mappings/ableton/UADx Lexicon 224 Digital Reverb (VST3).json",
       "sha1": "e2ecda450f5294b8dff3b748f7aafc94834fb8c0",
       "label": "community",
       "checkedIn": null,
@@ -55326,7 +55382,7 @@
         "at": "2026-11-04T19:45:07"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -55418,7 +55474,7 @@
         "Boost On",
         "Gate On"
       ],
-      "file": "mappings/ableton/UADx Lion 68 Super Lead Amp (VST).json",
+      "file": "mappings/ableton/UADx Lion 68 Super Lead Amp (VST3).json",
       "sha1": "fd17f67b65727640914270952c195fe727c55895",
       "label": "community",
       "checkedIn": null,
@@ -55432,7 +55488,7 @@
         "at": "2026-11-04T19:45:10"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -55580,7 +55636,7 @@
         "Ch2 Hi Shape",
         "Ch2 Enable"
       ],
-      "file": "mappings/ableton/UADx Manley Massive Passive MST (VST).json",
+      "file": "mappings/ableton/UADx Manley Massive Passive MST (VST3).json",
       "sha1": "5995b016205c676170c69baa415b6a68f7f2b6df",
       "label": "community",
       "checkedIn": null,
@@ -55594,7 +55650,7 @@
         "at": "2026-11-04T19:45:17"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -55620,7 +55676,7 @@
         "Pad",
         "Power"
       ],
-      "file": "mappings/ableton/UADx Manley Tube Preamp (VST).json",
+      "file": "mappings/ableton/UADx Manley Tube Preamp (VST3).json",
       "sha1": "21d5e0295abff0a409f26d259bffb202245875e1",
       "label": "community",
       "checkedIn": null,
@@ -55634,7 +55690,7 @@
         "at": "2026-11-04T19:45:20"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -55699,7 +55755,7 @@
         "L Comp/Lim",
         "Power"
       ],
-      "file": "mappings/ableton/UADx Manley Variable Mu Compressor (VST).json",
+      "file": "mappings/ableton/UADx Manley Variable Mu Compressor (VST3).json",
       "sha1": "b392911bcce1b2de9f0c740c7a91eb90e8564797",
       "label": "community",
       "checkedIn": null,
@@ -55713,7 +55769,7 @@
         "at": "2026-11-04T19:45:23"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -55807,7 +55863,7 @@
         "EQ Byp",
         "De Ess Byp"
       ],
-      "file": "mappings/ableton/UADx Manley VOXBOX Channel Strip (VST).json",
+      "file": "mappings/ableton/UADx Manley VOXBOX Channel Strip (VST3).json",
       "sha1": "85f81c011d6c28a521de70c541601e4f30412e31",
       "label": "community",
       "checkedIn": null,
@@ -55821,7 +55877,7 @@
         "at": "2026-11-04T19:45:27"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -55973,7 +56029,7 @@
         "Power",
         "Input Select"
       ],
-      "file": "mappings/ableton/UADx Neve 1073 Preamp and EQ (VST).json",
+      "file": "mappings/ableton/UADx Neve 1073 Preamp and EQ (VST3).json",
       "sha1": "4b248ab5efc48cf026dd52da88c6bdc791493f2f",
       "label": "community",
       "checkedIn": null,
@@ -55987,7 +56043,7 @@
         "at": "2026-11-04T19:45:33"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -56011,7 +56067,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UADx Oxide Tape Recorder (VST).json",
+      "file": "mappings/ableton/UADx Oxide Tape Recorder (VST3).json",
       "sha1": "e54f53fa0462196a2c175f5cfd489d54142eda93",
       "label": "community",
       "checkedIn": null,
@@ -56025,7 +56081,7 @@
         "at": "2026-11-04T19:45:40"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -56151,7 +56207,7 @@
       "buttons": [
         "Enable"
       ],
-      "file": "mappings/ableton/UADx Pultec HLF-3C EQ (VST).json",
+      "file": "mappings/ableton/UADx Pultec HLF-3C EQ (VST3).json",
       "sha1": "e1428342d1168a43348d9a1ef29690bcc7271f2c",
       "label": "community",
       "checkedIn": null,
@@ -56165,7 +56221,7 @@
         "at": "2026-11-04T19:45:50"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -56229,7 +56285,7 @@
       "buttons": [
         "Enable"
       ],
-      "file": "mappings/ableton/UADx Pultec MEQ-5 EQ (VST).json",
+      "file": "mappings/ableton/UADx Pultec MEQ-5 EQ (VST3).json",
       "sha1": "6bef49d49db33510f83e34dc25059f546bed954e",
       "label": "community",
       "checkedIn": null,
@@ -56243,7 +56299,7 @@
         "at": "2026-11-04T19:45:53"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -56269,7 +56325,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UADx Pure Plate Reverb (VST).json",
+      "file": "mappings/ableton/UADx Pure Plate Reverb (VST3).json",
       "sha1": "a3d35077006aa3446ad12f9ce3f60b73af4ffe1e",
       "label": "community",
       "checkedIn": null,
@@ -56283,7 +56339,7 @@
         "at": "2026-11-04T19:45:56"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -56345,7 +56401,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/UADx Ravel Grand Piano (VST).json",
+      "file": "mappings/ableton/UADx Ravel Grand Piano (VST3).json",
       "sha1": "89a3dfc41ee53e88ad6615650e3c5512e5920e82",
       "label": "community",
       "checkedIn": null,
@@ -56359,7 +56415,7 @@
         "at": "2026-11-04T19:46:00"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -56471,7 +56527,7 @@
         "Vib Trem On",
         "Boost On"
       ],
-      "file": "mappings/ableton/UADx Ruby 63 Top Boost Amp (VST).json",
+      "file": "mappings/ableton/UADx Ruby 63 Top Boost Amp (VST3).json",
       "sha1": "9e3f3239454093170321e876b2d9f00eed99ff0e",
       "label": "community",
       "checkedIn": null,
@@ -56485,7 +56541,7 @@
         "at": "2026-11-04T19:46:04"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -56557,7 +56613,7 @@
         "Vibrato On",
         "Power"
       ],
-      "file": "mappings/ableton/UADx Showtime 64 Tube Amp (VST).json",
+      "file": "mappings/ableton/UADx Showtime 64 Tube Amp (VST3).json",
       "sha1": "45e83ce105f548db5638f5fc54b60f3fe89c55ed",
       "label": "community",
       "checkedIn": null,
@@ -56571,7 +56627,7 @@
         "at": "2026-11-04T19:46:07"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -56713,7 +56769,7 @@
         "Dyn In",
         "Chamber In"
       ],
-      "file": "mappings/ableton/UADx Sound City Studios (VST).json",
+      "file": "mappings/ableton/UADx Sound City Studios (VST3).json",
       "sha1": "410ae803c0584a8c98f082e933d71109b2d1135e",
       "label": "community",
       "checkedIn": null,
@@ -56727,7 +56783,7 @@
         "at": "2026-11-04T19:46:11"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -56826,7 +56882,7 @@
         "Fade",
         "Power"
       ],
-      "file": "mappings/ableton/UADx SSL G Bus Compressor (VST).json",
+      "file": "mappings/ableton/UADx SSL G Bus Compressor (VST3).json",
       "sha1": "84ae3a5c4c496ea949d1b53ae79a6538178c3cc5",
       "label": "community",
       "checkedIn": null,
@@ -56840,7 +56896,7 @@
         "at": "2026-11-04T19:46:18"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -56911,7 +56967,7 @@
         "Noise",
         "Power"
       ],
-      "file": "mappings/ableton/UADx Studer A800 Tape Recorder (VST).json",
+      "file": "mappings/ableton/UADx Studer A800 Tape Recorder (VST3).json",
       "sha1": "eaf7058a3828c20f85a390541a94594053962fa7",
       "label": "community",
       "checkedIn": null,
@@ -56925,7 +56981,7 @@
         "at": "2026-11-04T19:46:21"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -56945,7 +57001,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UADx Studio D Chorus (VST).json",
+      "file": "mappings/ableton/UADx Studio D Chorus (VST3).json",
       "sha1": "b25ceb946a1847e5808d8208969cce167d49f493",
       "label": "community",
       "checkedIn": null,
@@ -56959,7 +57015,7 @@
         "at": "2026-11-04T19:46:24"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -57025,7 +57081,7 @@
         "Reverb Power",
         "Duck Power"
       ],
-      "file": "mappings/ableton/UADx Topline Vocal Suite (VST).json",
+      "file": "mappings/ableton/UADx Topline Vocal Suite (VST3).json",
       "sha1": "34f8b0740ab9651ff6aa869664c32f899ed13fb6",
       "label": "community",
       "checkedIn": null,
@@ -57039,7 +57095,7 @@
         "at": "2026-11-04T19:46:31"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -57147,7 +57203,7 @@
         "Shift Enable",
         "Power"
       ],
-      "file": "mappings/ableton/UADx Topline Vocal Tune (VST).json",
+      "file": "mappings/ableton/UADx Topline Vocal Tune (VST3).json",
       "sha1": "96e77b2961f39495b71cb4046bfc6de577037c1e",
       "label": "community",
       "checkedIn": null,
@@ -57161,7 +57217,7 @@
         "at": "2026-11-04T19:46:33"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -57224,7 +57280,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UADx Vibe Analog Machines (VST).json",
+      "file": "mappings/ableton/UADx Vibe Analog Machines (VST3).json",
       "sha1": "7956a448246cf94656b8501bd0a1288ddce2b92b",
       "label": "community",
       "checkedIn": null,
@@ -57238,7 +57294,7 @@
         "at": "2026-11-04T19:46:37"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -57330,7 +57386,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/UADx Waterfall B3 Organ (VST).json",
+      "file": "mappings/ableton/UADx Waterfall B3 Organ (VST3).json",
       "sha1": "2177aac4bb517a9279a65c282f8880a5d2528d9f",
       "label": "community",
       "checkedIn": null,
@@ -57344,7 +57400,7 @@
         "at": "2026-11-04T19:46:44"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -57440,7 +57496,7 @@
       "buttons": [
         "Power"
       ],
-      "file": "mappings/ableton/UADx Waterfall Rotary Speaker (VST).json",
+      "file": "mappings/ableton/UADx Waterfall Rotary Speaker (VST3).json",
       "sha1": "37f6aa0338b89a8e2fdb008bf30b0a8f60b0df33",
       "label": "community",
       "checkedIn": null,
@@ -57454,7 +57510,7 @@
         "at": "2026-11-04T19:46:48"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -57524,7 +57580,7 @@
         "Boost On",
         "Power"
       ],
-      "file": "mappings/ableton/UADx Woodrow 55 Instrument Amp (VST).json",
+      "file": "mappings/ableton/UADx Woodrow 55 Instrument Amp (VST3).json",
       "sha1": "4fd96509a6c2c3ef3f278c7c2a2897abfb16e8f2",
       "label": "community",
       "checkedIn": null,
@@ -57538,7 +57594,7 @@
         "at": "2026-11-04T19:46:51"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -57576,7 +57632,7 @@
         "Filter On",
         "Finisher On"
       ],
-      "file": "mappings/ableton/UFX-LOFI (VST).json",
+      "file": "mappings/ableton/UFX-LOFI (VST3).json",
       "sha1": "82c644517a8fb320052537798975176946b85b9b",
       "label": "community",
       "checkedIn": null,
@@ -57590,7 +57646,7 @@
         "at": "2026-11-04T19:36:54"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -58008,7 +58064,7 @@
         "Delay On",
         "Ambience On"
       ],
-      "file": "mappings/ableton/USYNTH (VST).json",
+      "file": "mappings/ableton/USYNTH (VST3).json",
       "sha1": "46af1bf97a82401b2146796db7f226d441575a1c",
       "label": "community",
       "checkedIn": null,
@@ -58022,7 +58078,7 @@
         "at": "2026-11-04T19:36:57"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -58157,7 +58213,7 @@
         "Sync",
         "Pan"
       ],
-      "file": "mappings/ableton/V-Pan (VST).json",
+      "file": "mappings/ableton/V-Pan (VST3).json",
       "sha1": "056012d41426b18b7328c69141b28fb2fc7b01fb",
       "label": "community",
       "checkedIn": null,
@@ -58171,7 +58227,7 @@
         "at": "2026-11-04T19:34:51"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -58644,7 +58700,7 @@
         "Device On",
         "Sidechain Pu"
       ],
-      "file": "mappings/ableton/VCA Compressor (VST).json",
+      "file": "mappings/ableton/VCA Compressor (VST3).json",
       "sha1": "1379a59cf280d0c82a793da5feff04dc33bd2df1",
       "label": "community",
       "checkedIn": null,
@@ -58658,7 +58714,7 @@
         "at": "2026-11-04T19:35:09"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -58728,7 +58784,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/VEQ-MG4+ (VST).json",
+      "file": "mappings/ableton/VEQ-MG4+ (VST3).json",
       "sha1": "7520dbdedc2fac035ec8b77a62c831a13b243e1f",
       "label": "approved",
       "checkedIn": {
@@ -58745,7 +58801,7 @@
         "at": "2026-11-04T19:31:38"
       },
       "addedAt": "2026-11-18T09:41:00.108Z",
-      "updatedAt": "2026-11-21T21:45:45.087Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0
     },
@@ -58869,7 +58925,7 @@
         "Spin Down",
         "Device On"
       ],
-      "file": "mappings/ableton/Vinyl (VST).json",
+      "file": "mappings/ableton/Vinyl (VST3).json",
       "sha1": "85aafb20661978b181fd403549a6320b1c73e9e1",
       "label": "community",
       "checkedIn": null,
@@ -58883,7 +58939,7 @@
         "at": "2026-11-04T19:32:39"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -61025,7 +61081,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/Wasted Space (VST).json",
+      "file": "mappings/ableton/Wasted Space (VST3).json",
       "sha1": "cca75954293b9f114b7f089c76013764fbb362b7",
       "label": "community",
       "checkedIn": null,
@@ -61039,7 +61095,7 @@
         "at": "2026-11-04T19:35:12"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -61105,7 +61161,7 @@
         "Digital/Opto",
         "Bypass"
       ],
-      "file": "mappings/ableton/Waveform Compressor (VST).json",
+      "file": "mappings/ableton/Waveform Compressor (VST3).json",
       "sha1": "f3f4b4379f663b08710b33544cf3113defaae92e",
       "label": "community",
       "checkedIn": null,
@@ -61119,7 +61175,7 @@
         "at": "2026-11-04T19:47:00"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -61259,7 +61315,7 @@
       "buttons": [
         "Device On"
       ],
-      "file": "mappings/ableton/WideFire (VST).json",
+      "file": "mappings/ableton/WideFire (VST3).json",
       "sha1": "d0729f6874ed22199cf62e2d67e9c90948291aad",
       "label": "community",
       "checkedIn": null,
@@ -61273,7 +61329,7 @@
         "at": "2026-11-04T19:32:41"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -61873,7 +61929,7 @@
         "Global",
         "Tone"
       ],
-      "file": "mappings/ableton/Xrack Pro (VST).json",
+      "file": "mappings/ableton/Xrack Pro (VST3).json",
       "sha1": "e0f493e3391ecbfb43e5e22c49a797d6e98cbbc9",
       "label": "community",
       "checkedIn": null,
@@ -61887,7 +61943,7 @@
         "at": "2026-11-04T19:34:17"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -62017,7 +62073,7 @@
         "Delay Mode",
         "SFX"
       ],
-      "file": "mappings/ableton/Xvox Pro (VST).json",
+      "file": "mappings/ableton/Xvox Pro (VST3).json",
       "sha1": "4c837496458ea3198ff1c90c753ca99862bad73e",
       "label": "community",
       "checkedIn": null,
@@ -62031,7 +62087,7 @@
         "at": "2026-11-04T19:34:20"
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
-      "updatedAt": "2026-12-21T19:09:03.364Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -63060,6 +63116,60 @@
       "updatedAt": "2026-11-20T21:00:12.914Z",
       "worksForMe": 0,
       "problems": 0
+    },
+    {
+      "hash": "0628303c622d3413",
+      "plugin": "MixWave DW Fearn VT-5",
+      "maker": "MixWave",
+      "format": "",
+      "daw": "bitwig",
+      "logicPlugin": null,
+      "category": "eq",
+      "knobs": [
+        "VT-5 Low Cut",
+        "VT-5 Low Cut",
+        "VT-5 Low Boo",
+        "VT-5 Low Boo",
+        "VT-5 Mid Cut",
+        "VT-5 Mid Cut",
+        "VT-5 High Bo",
+        "Mix",
+        "VT-5 High Cu",
+        "VT-5 High Cu",
+        "Input",
+        "HP Out",
+        "LP Out",
+        "VT-5 High Bo",
+        "Output"
+      ],
+      "buttons": [
+        "VT-5 On/Off",
+        "Filter On"
+      ],
+      "file": "mappings/bitwig/MixWave DW Fearn VT-5 (Bitwig).json",
+      "sha1": "f50800c39697d275772c0661a9268d0d9271cb76",
+      "label": "community",
+      "checkedIn": null,
+      "credit": "Manatee Audio",
+      "provenance": {
+        "how": "converted",
+        "from": {
+          "plugin": "MixWave DW Fearn VT-5",
+          "daw": "ableton",
+          "format": "VST3",
+          "hash": "6d665e100f124829",
+          "contentSha1": "2348b2c15eb02ffb31fd258ecc61e011c05ea399"
+        },
+        "converter": "bitwig",
+        "method": "vst3-ids",
+        "tool": "library-app 0.2.37",
+        "at": "2026-12-22T11:35:43.145Z"
+      },
+      "addedAt": "2026-12-22T11:36:40.817Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
+      "worksForMe": 0,
+      "problems": 0,
+      "unchecked": true
     },
     {
       "hash": "54183a69482e2f03",
@@ -64977,6 +65087,60 @@
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
       "updatedAt": "2026-12-21T19:09:03.364Z",
+      "worksForMe": 0,
+      "problems": 0,
+      "unchecked": true
+    },
+    {
+      "hash": "1e25681d6c7a0441",
+      "plugin": "MixWave DW Fearn VT-5",
+      "maker": "MixWave",
+      "format": "",
+      "daw": "cubase",
+      "logicPlugin": null,
+      "category": "eq",
+      "knobs": [
+        "VT-5 Low Cut",
+        "VT-5 Low Cut",
+        "VT-5 Low Boo",
+        "VT-5 Low Boo",
+        "VT-5 Mid Cut",
+        "VT-5 Mid Cut",
+        "VT-5 High Bo",
+        "Mix",
+        "VT-5 High Cu",
+        "VT-5 High Cu",
+        "Input",
+        "HP Out",
+        "LP Out",
+        "VT-5 High Bo",
+        "Output"
+      ],
+      "buttons": [
+        "VT-5 On/Off",
+        "Filter On"
+      ],
+      "file": "mappings/cubase/MixWave DW Fearn VT-5 (Cubase).json",
+      "sha1": "25643dd92995adbc8447fab189455ee9db690afb",
+      "label": "community",
+      "checkedIn": null,
+      "credit": "Manatee Audio",
+      "provenance": {
+        "how": "converted",
+        "from": {
+          "plugin": "MixWave DW Fearn VT-5",
+          "daw": "ableton",
+          "format": "VST3",
+          "hash": "6d665e100f124829",
+          "contentSha1": "2348b2c15eb02ffb31fd258ecc61e011c05ea399"
+        },
+        "converter": "cubase",
+        "method": "vst3-ids",
+        "tool": "library-app 0.2.37",
+        "at": "2026-12-22T11:35:43.145Z"
+      },
+      "addedAt": "2026-12-22T11:36:40.817Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -70656,6 +70820,60 @@
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
       "updatedAt": "2026-12-21T19:09:03.364Z",
+      "worksForMe": 0,
+      "problems": 0,
+      "unchecked": true
+    },
+    {
+      "hash": "332d42734c52554b",
+      "plugin": "MixWave DW Fearn VT-5",
+      "maker": "MixWave",
+      "format": "",
+      "daw": "fl",
+      "logicPlugin": null,
+      "category": "eq",
+      "knobs": [
+        "VT-5 Low Cut",
+        "VT-5 Low Cut",
+        "VT-5 Low Boo",
+        "VT-5 Low Boo",
+        "VT-5 Mid Cut",
+        "VT-5 Mid Cut",
+        "VT-5 High Bo",
+        "Mix",
+        "VT-5 High Cu",
+        "VT-5 High Cu",
+        "Input",
+        "HP Out",
+        "LP Out",
+        "VT-5 High Bo",
+        "Output"
+      ],
+      "buttons": [
+        "VT-5 On/Off",
+        "Filter On"
+      ],
+      "file": "mappings/fl/MixWave DW Fearn VT-5 (FL Studio).json",
+      "sha1": "501b7d7e25dcb8ad3bc5fb1b93d7630a97d23c20",
+      "label": "community",
+      "checkedIn": null,
+      "credit": "Manatee Audio",
+      "provenance": {
+        "how": "converted",
+        "from": {
+          "plugin": "MixWave DW Fearn VT-5",
+          "daw": "ableton",
+          "format": "VST3",
+          "hash": "6d665e100f124829",
+          "contentSha1": "2348b2c15eb02ffb31fd258ecc61e011c05ea399"
+        },
+        "converter": "fl",
+        "method": "vst3+au-names",
+        "tool": "library-app 0.2.37",
+        "at": "2026-12-22T11:35:43.145Z"
+      },
+      "addedAt": "2026-12-22T11:36:40.817Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
@@ -79281,6 +79499,122 @@
       },
       "addedAt": "2026-12-21T19:09:03.364Z",
       "updatedAt": "2026-12-21T19:09:03.364Z",
+      "worksForMe": 0,
+      "problems": 0,
+      "unchecked": true
+    },
+    {
+      "hash": "0e3b5e723c78621c",
+      "plugin": "MixWave DW Fearn VT-5",
+      "maker": "MixWave",
+      "format": "AU",
+      "daw": "logic",
+      "logicPlugin": {
+        "name": "MixWave DW Fearn VT-5",
+        "channels": "mono",
+        "stock": false
+      },
+      "category": "eq",
+      "knobs": [
+        "VT-5 Low Cut",
+        "VT-5 Low Cut",
+        "VT-5 Low Boo",
+        "VT-5 Low Boo",
+        "VT-5 Mid Cut",
+        "VT-5 Mid Cut",
+        "VT-5 High Bo",
+        "Mix",
+        "VT-5 High Cu",
+        "VT-5 High Cu",
+        "Input",
+        "HP Out",
+        "LP Out",
+        "VT-5 High Bo",
+        "Output"
+      ],
+      "buttons": [
+        "VT-5 On/Off",
+        "Filter On"
+      ],
+      "file": "mappings/logic/MixWave DW Fearn VT-5 (Logic, mono).json",
+      "sha1": "04dae48e14f33411f58caf6ccb5e5dbf0e2f174e",
+      "label": "community",
+      "checkedIn": null,
+      "credit": "Manatee Audio",
+      "provenance": {
+        "how": "converted",
+        "from": {
+          "plugin": "MixWave DW Fearn VT-5",
+          "daw": "ableton",
+          "format": "VST3",
+          "hash": "6d665e100f124829",
+          "contentSha1": "2348b2c15eb02ffb31fd258ecc61e011c05ea399"
+        },
+        "converter": "logic",
+        "method": "au-ids",
+        "tool": "library-app 0.2.37",
+        "at": "2026-12-22T11:35:43.145Z"
+      },
+      "addedAt": "2026-12-22T11:36:40.817Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
+      "worksForMe": 0,
+      "problems": 0,
+      "unchecked": true
+    },
+    {
+      "hash": "1a005d7254382516",
+      "plugin": "MixWave DW Fearn VT-5",
+      "maker": "MixWave",
+      "format": "AU",
+      "daw": "logic",
+      "logicPlugin": {
+        "name": "MixWave DW Fearn VT-5",
+        "channels": "stereo",
+        "stock": false
+      },
+      "category": "eq",
+      "knobs": [
+        "VT-5 Low Cut",
+        "VT-5 Low Cut",
+        "VT-5 Low Boo",
+        "VT-5 Low Boo",
+        "VT-5 Mid Cut",
+        "VT-5 Mid Cut",
+        "VT-5 High Bo",
+        "Mix",
+        "VT-5 High Cu",
+        "VT-5 High Cu",
+        "Input",
+        "HP Out",
+        "LP Out",
+        "VT-5 High Bo",
+        "Output"
+      ],
+      "buttons": [
+        "VT-5 On/Off",
+        "Filter On"
+      ],
+      "file": "mappings/logic/MixWave DW Fearn VT-5 (Logic, stereo).json",
+      "sha1": "f8baa4deca624cfc4971bd8d50834556dc42df54",
+      "label": "community",
+      "checkedIn": null,
+      "credit": "Manatee Audio",
+      "provenance": {
+        "how": "converted",
+        "from": {
+          "plugin": "MixWave DW Fearn VT-5",
+          "daw": "ableton",
+          "format": "VST3",
+          "hash": "6d665e100f124829",
+          "contentSha1": "2348b2c15eb02ffb31fd258ecc61e011c05ea399"
+        },
+        "converter": "logic",
+        "method": "au-ids",
+        "tool": "library-app 0.2.37",
+        "at": "2026-12-22T11:35:43.145Z"
+      },
+      "addedAt": "2026-12-22T11:36:40.817Z",
+      "updatedAt": "2026-12-22T11:36:40.817Z",
       "worksForMe": 0,
       "problems": 0,
       "unchecked": true
