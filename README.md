@@ -18,7 +18,7 @@ Mappings by Manatee Audio are free to use with your ROTO-CONTROL. Don't sell the
 
 ## Using a mapping
 
-The easiest way is the ROTO-CONTROL Library app: open **Settings**, then **Add plugins from the online library…**. The app finds the plugins on your Mac and adds their mappings to your library, and never replaces a mapping you already have unless you ask it to.
+The easiest way is the [ROTO-CONTROL Library app](https://gum.co/u/ofbeujgz): open **Settings**, then **Add plugins from the online library…**. The app finds the plugins on your Mac and adds their mappings to your library, and never replaces a mapping you already have unless you ask it to.
 
 Without the app, download a file and import it with Melbourne Instruments' Roto-Setup.
 
