@@ -1,0 +1,98 @@
+{
+ "format": "AU",
+ "name": "INDIGOCOMP x64",
+ "shown": [
+  "Input Trim",
+  "Attack",
+  "Release",
+  "Threshold",
+  "SHMOD",
+  "Dry/Wet",
+  "Filter",
+  "SOA",
+  "Reserved",
+  "Reserved",
+  "Makeup",
+  "Mode",
+  "Ratio",
+  "Preamp",
+  "Output"
+ ],
+ "parameters": [
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SHMOD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SOA",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Preamp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

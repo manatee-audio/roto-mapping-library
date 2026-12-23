@@ -1,0 +1,249 @@
+{
+ "format": "AU",
+ "name": "CLA Guitars (m->s)",
+ "shown": [
+  "Sensitivity",
+  "Guitar Mode",
+  "ReAmp",
+  "Bass",
+  "Bass Color",
+  "Treble",
+  "Treble Color",
+  "Compress",
+  "Compress Color",
+  "Reverb",
+  "Reverb Color",
+  "Delay",
+  "Delay Color",
+  "Pitch",
+  "Pitch Color",
+  "Output"
+ ],
+ "parameters": [
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Guitar Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ReAmp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Guitar_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Guitar_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Guitar_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Guitar_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Clip Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Clip Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Clip Right",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

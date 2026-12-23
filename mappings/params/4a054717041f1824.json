@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "SSL 360 Link Bus Compressor",
+ "shown": [
+  "RATIO",
+  "CompBypass",
+  "THRESHOLD",
+  "RELEASE",
+  "MIX",
+  "MAKEUP",
+  "GroupSense",
+  "S/C HPF",
+  "ATTACK"
+ ],
+ "parameters": [
+  {
+   "title": "RATIO",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CompBypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "THRESHOLD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RELEASE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIX",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MAKEUP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GroupSense",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "S/C HPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ATTACK",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

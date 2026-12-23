@@ -1,0 +1,519 @@
+{
+ "format": "AU",
+ "name": "PuigTec EQP1A (s)",
+ "shown": [
+  "LowBoost",
+  "LowAtten",
+  "LowFrequency",
+  "HiBoost",
+  "Bandwidth",
+  "HiFrequency",
+  "HiAtten",
+  "AttenSelect",
+  "Gain",
+  "Mains",
+  "OnOff"
+ ],
+ "parameters": [
+  {
+   "title": "LowBoost",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowAtten",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowFrequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiBoost",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bandwidth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiFrequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiAtten",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AttenSelect",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mains",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OnOff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_-18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_-15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_-12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_-9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_-6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_-3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mains_Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mains_American",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mains_British",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OnOff_In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OnOffLed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ClipLed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowBoost_0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowBoost_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowBoost_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowBoost_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowBoost_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowBoost_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowBoost_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowBoost_7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowBoost_8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowBoost_9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowBoost_10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowAtten_0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowAtten_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowAtten_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowAtten_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowAtten_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowAtten_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowAtten_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowAtten_7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowAtten_8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowAtten_9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowAtten_10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiBoost_0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiBoost_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiBoost_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiBoost_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiBoost_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiBoost_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiBoost_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiBoost_7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiBoost_8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiBoost_9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiBoost_10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiAtten_0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiAtten_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiAtten_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiAtten_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiAtten_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiAtten_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiAtten_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiAtten_7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiAtten_8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiAtten_9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiAtten_10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Atten_Sel_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Atten_Sel_10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Atten_Sel_20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low_Frequency_20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low_Frequency_30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low_Frequency_60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low_Frequency_100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bandwidth_0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bandwidth_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bandwidth_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bandwidth_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bandwidth_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bandwidth_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bandwidth_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bandwidth_7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bandwidth_8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bandwidth_9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bandwidth_10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Frequency_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Frequency_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Frequency_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Frequency_8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Frequency_10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Frequency_12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Frequency_16",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

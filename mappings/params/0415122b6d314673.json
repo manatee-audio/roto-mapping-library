@@ -1,0 +1,68 @@
+{
+ "format": "AU",
+ "name": "SUNRAYEQZL x64",
+ "shown": [
+  "Mix 2",
+  "Mix 2",
+  "Mix 2",
+  "Mix 2",
+  "Mix 5",
+  "Mix 5",
+  "Mix 2",
+  "Mix 3",
+  "Gain in",
+  "Gain out"
+ ],
+ "parameters": [
+  {
+   "title": "Mix 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain in",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain out",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

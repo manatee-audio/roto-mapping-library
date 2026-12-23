@@ -1,0 +1,98 @@
+{
+ "format": "AU",
+ "name": "SAND3COMP x64",
+ "shown": [
+  "COMP_FILTER",
+  "COMP_TH",
+  "COMP_SHMOD",
+  "COMP_TRIM",
+  "COMP_MAKEUP",
+  "COMP_DRYWET",
+  "COMP_REL",
+  "COMP_ATCK",
+  "reserved",
+  "reserved",
+  "PRE_SWITCH",
+  "COMP_RATIO",
+  "COMP_SC",
+  "COMP_SEL",
+  "BUSS_ON"
+ ],
+ "parameters": [
+  {
+   "title": "COMP_FILTER",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "COMP_TH",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "COMP_SHMOD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "COMP_TRIM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "COMP_MAKEUP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "COMP_DRYWET",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "COMP_REL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "COMP_ATCK",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PRE_SWITCH",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "COMP_RATIO",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "COMP_SC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "COMP_SEL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BUSS_ON",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

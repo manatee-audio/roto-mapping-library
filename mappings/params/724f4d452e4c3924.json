@@ -1,0 +1,179 @@
+{
+ "format": "AU",
+ "name": "MannyM Tone Shaper (m)",
+ "shown": [
+  "Input",
+  "Direct",
+  "Direct In/Out",
+  "Low",
+  "Low Type",
+  "Low In/Out",
+  "Low Mid",
+  "Low Mid Type",
+  "Low Mid In/Out",
+  "High Mid",
+  "High Mid Type",
+  "High Mid In/Out",
+  "High",
+  "High Type",
+  "High In/Out",
+  "Output"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Direct",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Direct In/Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low In/Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Mid Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Mid In/Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Mid Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Mid In/Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High In/Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Type 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Type 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Type 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Mid Type 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Mid Type 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Mid Type 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Mid Type 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Mid Type 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Mid Type 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Type 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Type 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Type 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Slots Container",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

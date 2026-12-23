@@ -1,0 +1,98 @@
+{
+ "format": "AU",
+ "name": "Swivel Audio Spread",
+ "shown": [
+  "Spread",
+  "High Offset",
+  "Mid Offset",
+  "Low Offset",
+  "Side Roll Off",
+  "XOver Low-Mid",
+  "XOver Mid-High",
+  "Tilt",
+  "High Mute",
+  "Mid Mute",
+  "Low Mute",
+  "High Solo",
+  "Mid Solo",
+  "Low Solo",
+  "Out Volume"
+ ],
+ "parameters": [
+  {
+   "title": "Spread",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Side Roll Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "XOver Low-Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "XOver Mid-High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tilt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out Volume",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

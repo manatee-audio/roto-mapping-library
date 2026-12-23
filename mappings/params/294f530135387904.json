@@ -1,0 +1,386 @@
+{
+ "format": "AU",
+ "name": "Clarity Vx Pro (m)",
+ "shown": [
+  "Ambience / Voice",
+  "Reset Neural Network",
+  "Sensitivity",
+  "Reflections",
+  "Master Process On/Off",
+  "Ambience Gate Mix",
+  "Threshold Close dB",
+  "Threshold Open dB",
+  "Attack",
+  "Release",
+  "Band 1 Process",
+  "Band 1 Solo",
+  "Band 1 Bypass",
+  "Band 1 Gain",
+  "Band 1 Delta",
+  "Crossover Low",
+  "Band 2 Process",
+  "Band 2 Solo",
+  "Band 2 Bypass",
+  "Band 2 Gain",
+  "Band 2 Delta",
+  "Crossover Mid",
+  "Band 3 Process",
+  "Band 3 Solo",
+  "Band 3 Bypass",
+  "Band 3 Gain",
+  "Band 3 Delta",
+  "Crossover High",
+  "Band 4 Process",
+  "Band 4 Solo",
+  "Band 4 Bypass",
+  "Band 4 Gain",
+  "Band 4 Delta",
+  "Output Volume",
+  "Crossover High 2",
+  "Band 5 Solo",
+  "Band 5 Bypass",
+  "Band 5 Gain",
+  "Band 5 Delta",
+  "Band 5 Process",
+  "Crossover High 3",
+  "Band 6 Solo",
+  "Band 6 Bypass",
+  "Band 6 Gain",
+  "Band 6 Delta",
+  "Band 6 Process",
+  "Limiter Enable",
+  "Auto Reset"
+ ],
+ "parameters": [
+  {
+   "title": "Ambience / Voice",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reset Neural Network",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reflections",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Process On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ambience Gate Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold Close dB",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold Open dB",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Process",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Delta",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crossover Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Process",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Delta",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crossover Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Process",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Delta",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crossover High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Process",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Delta",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crossover High 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Delta",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Process",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crossover High 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Delta",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Process",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limiter Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Reset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ambience / Voice 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ambience Control Disable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Network Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dark/Light Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "NR Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU Mono",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold Meter Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Process Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Network Type Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FFT View",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reset Request Arrow Animation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Advanced Controls off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Advanced Controls",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Advanced control modified off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Advanced control modified",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Load Message Display",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attenuation L1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Eco_mark",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

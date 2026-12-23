@@ -1,0 +1,206 @@
+{
+ "format": "AU",
+ "name": "Inf Horizon",
+ "shown": [
+  "Bypass",
+  "Output Gain",
+  "Output Mix",
+  "Preserve Energy",
+  "Processing Amount",
+  "Processing Timing",
+  "Processing Sharpness",
+  "Channel Link",
+  "Mid/Side Mode",
+  "Threshold Tilt",
+  "Threshold Resolution",
+  "Threshold Offset",
+  "Makeup Gain",
+  "Balance",
+  "Band 1/2 Separator",
+  "Band 2/3 Separator",
+  "Band 3/4 Separator",
+  "Band 1 Enable",
+  "Band 1 Threshold Offset",
+  "Band 1 Makeup Gain",
+  "Band 1 Balance",
+  "Band 2 Enable",
+  "Band 2 Threshold Offset",
+  "Band 2 Makeup Gain",
+  "Band 2 Balance",
+  "Band 3 Enable",
+  "Band 3 Threshold Offset",
+  "Band 3 Makeup Gain",
+  "Band 3 Balance",
+  "Band 4 Enable",
+  "Band 4 Threshold Offset",
+  "Band 4 Makeup Gain",
+  "Band 4 Balance"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Preserve Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Processing Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Processing Timing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Processing Sharpness",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid/Side Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold Tilt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold Resolution",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1/2 Separator",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2/3 Separator",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3/4 Separator",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Threshold Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Makeup Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Threshold Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Makeup Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Threshold Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Makeup Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Threshold Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Makeup Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Balance",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

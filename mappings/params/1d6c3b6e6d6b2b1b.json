@@ -1,0 +1,86 @@
+{
+ "format": "AU",
+ "name": "LIMITER",
+ "shown": [
+  "True Peak processing",
+  "Delta",
+  "PCH",
+  "Auto Release",
+  "Ceiling",
+  "Bypass LIMITER",
+  "NRG",
+  "Oversampling",
+  "Attack",
+  "Input",
+  "Release",
+  "Gain Reduction Scale",
+  "Channel Link"
+ ],
+ "parameters": [
+  {
+   "title": "True Peak processing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delta",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PCH",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ceiling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass LIMITER",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "NRG",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oversampling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Reduction Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel Link",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

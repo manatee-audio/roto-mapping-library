@@ -1,0 +1,126 @@
+{
+ "format": "AU",
+ "name": "UAD A-Type Multiband Enhancer",
+ "shown": [
+  "Mode",
+  "Amount",
+  "Mix",
+  "SC Filt",
+  "SC Link",
+  "Ratio",
+  "Atk Knee",
+  "Release",
+  "Gain Lo",
+  "Xover Lo",
+  "Gain Lo Mid",
+  "Xover Mid",
+  "Gain Hi Mid",
+  "Xover Hi",
+  "Gain Hi",
+  "Output",
+  "Headroom",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Filt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Cal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Atk Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Lo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Xover Lo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Lo Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Xover Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Hi Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Xover Hi",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Hi",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Headroom",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

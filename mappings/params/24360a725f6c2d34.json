@@ -1,0 +1,98 @@
+{
+ "format": "AU",
+ "name": "INDIGOTSEQZL x64",
+ "shown": [
+  "Input Trim",
+  "Aggression",
+  "Low",
+  "Mid",
+  "High",
+  "Air",
+  "Pre On/Off",
+  "Stereo/M/S",
+  "Reserved",
+  "Reserved",
+  "Eq Bypass",
+  "Vintage On/off",
+  "Mid Shift",
+  "Output",
+  "Spread"
+ ],
+ "parameters": [
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Aggression",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Air",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo/M/S",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Eq Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vintage On/off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Shift",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spread",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

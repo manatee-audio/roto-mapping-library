@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "Inf Bass",
+ "shown": [
+  "Bypass",
+  "Mode",
+  "Amount",
+  "Frequency",
+  "Listen",
+  "Character",
+  "OutputGain"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Character",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OutputGain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

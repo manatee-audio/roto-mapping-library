@@ -1,0 +1,343 @@
+{
+ "format": "AU",
+ "name": "Drum Leveler",
+ "shown": [
+  "Enabled",
+  "Mode",
+  "Chan 1 Low Threshold",
+  "Chan 1 High Threshold",
+  "Chan 1 Target Level",
+  "Chan 1 Compression",
+  "Chan 1 Hold Time",
+  "Chan 1 Recovery Time",
+  "Chan 1 Min. Retrigger",
+  "Chan 1 Input Gain",
+  "Chan 1 Output Gain",
+  "Chan 1 Mute Input",
+  "Chan 1 Mute Output",
+  "Chan 1 Gain Range",
+  "Chan 1 SCF On",
+  "Chan 1 SCF Low Freq.",
+  "Chan 1 SCF High Freq.",
+  "Chan 1 SCF Band Reject",
+  "Chan 1 SCF Solo",
+  "Chan 1 S-Curve",
+  "Chan 2 Low Threshold",
+  "Chan 2 High Threshold",
+  "Chan 2 Target Level",
+  "Chan 2 Compression",
+  "Chan 2 Hold Time",
+  "Chan 2 Recovery Time",
+  "Chan 2 Min. Retrigger",
+  "Chan 2 Input Gain",
+  "Chan 2 Output Gain",
+  "Chan 2 Mute Input",
+  "Chan 2 Mute Output",
+  "Chan 2 Gain Range",
+  "Chan 2 SCF On",
+  "Chan 2 SCF Low Freq.",
+  "Chan 2 SCF High Freq.",
+  "Chan 2 SCF Band Reject",
+  "Chan 2 SCF Solo",
+  "Chan 2 S-Curve",
+  "Link Input",
+  "Link Output",
+  "Link Params",
+  "Chan 1 Gate Range",
+  "Chan 1 Sensitivity",
+  "Chan 1 Use Side-Chain",
+  "Chan 2 Gate Range",
+  "Chan 2 Sensitivity",
+  "Chan 2 Use Side-Chain",
+  "Chan 1 Recovery Tempo-Sync Mode",
+  "Chan 1 Recovery (musical beat)",
+  "Chan 1 Min. Retrigger Tempo-Sync Mode",
+  "Chan 1 Min. Retrigger (musical beat)",
+  "Chan 2 Recovery Tempo-Sync Mode",
+  "Chan 2 Recovery (musical beat)",
+  "Chan 2 Min. Retrigger Tempo-Sync Mode",
+  "Chan 2 Min. Retrigger (musical beat)"
+ ],
+ "parameters": [
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 Low Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 High Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 Target Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 Compression",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 Hold Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 Recovery Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 Min. Retrigger",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 Mute Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 Mute Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 Gain Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 SCF On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 SCF Low Freq.",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 SCF High Freq.",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 SCF Band Reject",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 SCF Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 S-Curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 Low Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 High Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 Target Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 Compression",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 Hold Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 Recovery Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 Min. Retrigger",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 Mute Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 Mute Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 Gain Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 SCF On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 SCF Low Freq.",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 SCF High Freq.",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 SCF Band Reject",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 SCF Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 S-Curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link Params",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 Gate Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 Use Side-Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 Gate Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 Use Side-Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 Recovery Tempo-Sync Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 Recovery (musical beat)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 Min. Retrigger Tempo-Sync Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 1 Min. Retrigger (musical beat)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 Recovery Tempo-Sync Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 Recovery (musical beat)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 Min. Retrigger Tempo-Sync Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chan 2 Min. Retrigger (musical beat)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Reduction",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

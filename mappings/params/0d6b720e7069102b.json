@@ -1,0 +1,140 @@
+{
+ "format": "AU",
+ "name": "UAD MDWEQ5-3B",
+ "shown": [
+  "Channel Gain",
+  "Graph Scale",
+  "Channel Phase",
+  "Power",
+  "Band 1 Freq",
+  "Band 1 Gain",
+  "Band 1 Q",
+  "Band 1 Type",
+  "Band 1 In/Out",
+  "Band 1 Solo",
+  "Band 2 Freq",
+  "Band 2 Gain",
+  "Band 2 Q",
+  "Band 2 Type",
+  "Band 2 In/Out",
+  "Band 2 Solo",
+  "Band 3 Freq",
+  "Band 3 Gain",
+  "Band 3 Q",
+  "Band 3 Type",
+  "Band 3 In/Out",
+  "Band 3 Solo"
+ ],
+ "parameters": [
+  {
+   "title": "Channel Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Graph Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 In/Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 In/Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 In/Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Solo",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

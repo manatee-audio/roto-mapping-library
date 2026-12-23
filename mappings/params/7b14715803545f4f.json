@@ -1,0 +1,145 @@
+{
+ "format": "VST",
+ "name": "SPL Vitalizer MK3-T",
+ "shown": [
+  "Bank",
+  "Power",
+  "Stereo Expander",
+  "Processing Model",
+  "Bass Split Mode",
+  "Headroom",
+  "Mono Maker",
+  "TMT Channel",
+  "TMT Stereo Mode",
+  "Auto Bypass",
+  "Auto Bypass Interval",
+  "Active",
+  "Drive",
+  "Output Gain",
+  "Bass Sound",
+  "Bass Sound Soft",
+  "Bass Sound Tight",
+  "Bass Compression",
+  "Mid-Hi Tune",
+  "Process",
+  "Intensity",
+  "LC-EQ"
+ ],
+ "parameters": [
+  {
+   "title": "Bank",
+   "stepCount": 3,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Expander",
+   "stepCount": 40,
+   "bypass": false
+  },
+  {
+   "title": "Processing Model",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Bass Split Mode",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Headroom",
+   "stepCount": 40,
+   "bypass": false
+  },
+  {
+   "title": "Mono Maker",
+   "stepCount": 40,
+   "bypass": false
+  },
+  {
+   "title": "TMT Channel",
+   "stepCount": 19,
+   "bypass": false
+  },
+  {
+   "title": "TMT Stereo Mode",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Auto Bypass",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Auto Bypass Interval",
+   "stepCount": 40,
+   "bypass": false
+  },
+  {
+   "title": "Active",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 40,
+   "bypass": false
+  },
+  {
+   "title": "Bass Sound",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Sound Soft",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Sound Tight",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Compression",
+   "stepCount": 40,
+   "bypass": false
+  },
+  {
+   "title": "Mid-Hi Tune",
+   "stepCount": 40,
+   "bypass": false
+  },
+  {
+   "title": "Process",
+   "stepCount": 40,
+   "bypass": false
+  },
+  {
+   "title": "Intensity",
+   "stepCount": 40,
+   "bypass": false
+  },
+  {
+   "title": "LC-EQ",
+   "stepCount": 40,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

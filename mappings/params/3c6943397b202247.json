@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "learnUnmask",
+ "shown": [
+  "Lower Bound",
+  "Upper Bound",
+  "Intensity",
+  "Precision",
+  "Speed",
+  "Profile",
+  "Bypass On/Off"
+ ],
+ "parameters": [
+  {
+   "title": "Lower Bound",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Upper Bound",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Intensity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Precision",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Profile",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

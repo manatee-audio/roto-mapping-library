@@ -1,0 +1,92 @@
+{
+ "format": "AU",
+ "name": "Ozone 11 Match EQ",
+ "shown": [
+  "GAIN: Input L (Locked)",
+  "GAIN: Input L (Unlocked)",
+  "GAIN: Input R (Unlocked)",
+  "GAIN: Output L (Locked)",
+  "GAIN: Output L (Unlocked)",
+  "GAIN: Output R (Unlocked)",
+  "Global Bypass",
+  "MATCH EQ: Bypass",
+  "MATCH EQ: Stereo/Main Amount",
+  "MATCH EQ: Stereo/Main Smoothing",
+  "MATCH EQ: Stereo/Main Bypass",
+  "MATCH EQ: Aux Amount",
+  "MATCH EQ: Aux Smoothing",
+  "MATCH EQ: Aux Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "GAIN: Input L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MATCH EQ: Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MATCH EQ: Stereo/Main Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MATCH EQ: Stereo/Main Smoothing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MATCH EQ: Stereo/Main Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MATCH EQ: Aux Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MATCH EQ: Aux Smoothing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MATCH EQ: Aux Bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "format": "AU",
+ "name": "UAD Black Box Analog Design HG-2",
+ "shown": [
+  "Power",
+  "SatFreq",
+  "Sat In",
+  "Sat",
+  "Alt Tube",
+  "Pentode",
+  "Triode",
+  "Air In",
+  "Air",
+  "Cal.",
+  "Density",
+  "In Gain",
+  "Output",
+  "Mix",
+  "MetrMode",
+  "Bypass",
+  "Bank"
+ ],
+ "parameters": [
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SatFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sat In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sat",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Alt Tube",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pentode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Triode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Air In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Air",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cal.",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Density",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MetrMode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Bank",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

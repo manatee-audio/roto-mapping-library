@@ -1,0 +1,137 @@
+{
+ "format": "AU",
+ "name": "JJP-Cymb-Perc (m->s)",
+ "shown": [
+  "Type",
+  "Sensitivity",
+  "Sensitivity 2",
+  "Pan",
+  "Lows",
+  "Highs",
+  "Compress",
+  "Main",
+  "Main Mute",
+  "Amb",
+  "Amb Mute",
+  "Attitude",
+  "Attitude Mute",
+  "Punch",
+  "Punch Mute",
+  "Tone",
+  "Tone Mute",
+  "Master",
+  "Meter Switch"
+ ],
+ "parameters": [
+  {
+   "title": "Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lows",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highs",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amb",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amb Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attitude",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attitude Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Switch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Clip",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

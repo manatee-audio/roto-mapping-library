@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "KNOCK Clipper",
+ "shown": [
+  "Clip",
+  "Input Gain",
+  "Clip Curve",
+  "Quality",
+  "Clip Bypass",
+  "Output Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Quality",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "Supercharger",
+ "shown": [
+  "Input Trim",
+  "Sidechain",
+  "Compress",
+  "Punch",
+  "Dirt",
+  "Mix",
+  "Output"
+ ],
+ "parameters": [
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dirt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

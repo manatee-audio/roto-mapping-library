@@ -1,0 +1,68 @@
+{
+ "format": "AU",
+ "name": "JETMIXZL x64",
+ "shown": [
+  "LF Comp Exp",
+  "HF Comp Exp",
+  "Sensitivity",
+  "LF Frequency",
+  "HF Frequency",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved"
+ ],
+ "parameters": [
+  {
+   "title": "LF Comp Exp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Comp Exp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

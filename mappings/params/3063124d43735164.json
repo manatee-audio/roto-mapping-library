@@ -1,0 +1,206 @@
+{
+ "format": "AU",
+ "name": "RX 11 De-hum",
+ "shown": [
+  "Enable learning",
+  "Enable adaptive learning",
+  "Base frequency",
+  "Notch frequency",
+  "Filter Q",
+  "Linear-phase filters",
+  "Enable highpass",
+  "Highpass freq.",
+  "Highpass Q",
+  "Enable lowpass",
+  "Lowpass freq.",
+  "Lowpass Q",
+  "Number of harmonics",
+  "Harmonic 1 gain",
+  "Harmonic 2 gain",
+  "Harmonic 3 gain",
+  "Harmonic 4 gain",
+  "Harmonic 5 gain",
+  "Harmonic 6 gain",
+  "Harmonic 7 gain",
+  "Harmonic 8 gain",
+  "Linking type",
+  "Harmonic base slope",
+  "Harmonic base odd slope",
+  "Enable DC offset",
+  "Output hum only",
+  "Global bypass",
+  "Dynamic bands",
+  "Dynamic sensitivity",
+  "Dynamic Q",
+  "Hum mode",
+  "Dynamic low cutoff",
+  "Dynamic high cutoff"
+ ],
+ "parameters": [
+  {
+   "title": "Enable learning",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable adaptive learning",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Base frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Notch frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Linear-phase filters",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable highpass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highpass freq.",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highpass Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable lowpass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lowpass freq.",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lowpass Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Number of harmonics",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harmonic 1 gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harmonic 2 gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harmonic 3 gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harmonic 4 gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harmonic 5 gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harmonic 6 gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harmonic 7 gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harmonic 8 gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Linking type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harmonic base slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harmonic base odd slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable DC offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output hum only",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamic bands",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamic sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamic Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hum mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamic low cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamic high cutoff",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

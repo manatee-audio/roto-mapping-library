@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "FEM-BASO",
+ "shown": [
+  "Glide Time",
+  "Gain",
+  "Pan",
+  "LFO Rate",
+  "LFO Depth",
+  "Reverb",
+  "Filter Cutoff Frequency"
+ ],
+ "parameters": [
+  {
+   "title": "Glide Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Cutoff Frequency",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

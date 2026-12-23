@@ -1,0 +1,32 @@
+{
+ "format": "AU",
+ "name": "ERA 6 De-Esser",
+ "shown": [
+  "Mode",
+  "On/Off",
+  "Output Gain",
+  "Processing"
+ ],
+ "parameters": [
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Processing",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

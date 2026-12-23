@@ -1,0 +1,104 @@
+{
+ "format": "AU",
+ "name": "VM FG-S",
+ "shown": [
+  "Bypass",
+  "HF Mode",
+  "HF Gain",
+  "HF Frequency",
+  "HMF Gain",
+  "HMF Frequency",
+  "HMF Q",
+  "LMF Gain",
+  "LMF Frequency",
+  "LMF Q",
+  "LF Frequency",
+  "LF Mode",
+  "LF Gain",
+  "HPF",
+  "Main Input Gain",
+  "Main Output Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "HF Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

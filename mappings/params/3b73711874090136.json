@@ -1,0 +1,123 @@
+{
+ "format": "AU",
+ "name": "L1+ Ultramaximizer (s)",
+ "shown": [
+  "Release",
+  "In Fader Left",
+  "In Fader Right",
+  "Ceiling",
+  "Threshold",
+  "Quantize",
+  "IDR Type",
+  "Noise Shaping",
+  "Domain",
+  "Auto Release"
+ ],
+ "parameters": [
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In Fader Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In Fader Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ceiling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Quantize",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IDR Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise Shaping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Domain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In VU R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attenuation VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IDR Type View",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Update Modern Classic Skin",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In Fader Link",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

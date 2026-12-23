@@ -1,0 +1,92 @@
+{
+ "format": "AU",
+ "name": "INDIGOSSPTZL x64",
+ "shown": [
+  "Input Trim",
+  "Output",
+  "Spread",
+  "SFM",
+  "HP",
+  "LP",
+  "Pre Off/A/B",
+  "HP1/HP2",
+  "Reserved",
+  "Reserved",
+  "HP ST/M/S",
+  "LP1/LP2",
+  "LP ST/M/S",
+  "SFM On/Off"
+ ],
+ "parameters": [
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spread",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SFM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre Off/A/B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP1/HP2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP ST/M/S",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP1/LP2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP ST/M/S",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SFM On/Off",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

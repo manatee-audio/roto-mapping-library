@@ -1,0 +1,260 @@
+{
+ "format": "AU",
+ "name": "UAD Lexicon 480L",
+ "shown": [
+  "Program",
+  "Bank",
+  "Mach Sel",
+  "Mute",
+  "Aux Outs",
+  "Meter",
+  "Dry/Wet Mix",
+  "Wet Solo",
+  "Disp Hold",
+  "In Gain L",
+  "In Gain R",
+  "Out Lvl L",
+  "Out Lvl R",
+  "Link",
+  "Bug Fix",
+  "Power",
+  "A Reverb Time",
+  "A Shape",
+  "A Spread",
+  "A Size",
+  "A HF Cut",
+  "A Predelay",
+  "A Bass Mult",
+  "A Crossover",
+  "A Rev HF Cut",
+  "A Diffusion",
+  "A Effect HP L",
+  "A Effect HP R",
+  "A Reverb Level",
+  "B Reverb Time",
+  "B Shape",
+  "B Spread",
+  "B Size",
+  "B HF Cut",
+  "B Predelay",
+  "B Bass Mult",
+  "B Crossover",
+  "B Rev HF Cut",
+  "B Diffusion",
+  "B Effect HP L",
+  "B Effect HP R",
+  "B Reverb Level"
+ ],
+ "parameters": [
+  {
+   "title": "Program",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bank",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mach Sel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Aux Outs",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Disp Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In Gain L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In Gain R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out Lvl L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out Lvl R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bug Fix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "A Reverb Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "A Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "A Spread",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "A Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "A HF Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "A Predelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "A Bass Mult",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "A Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "A Rev HF Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "A Diffusion",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "A Effect HP L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "A Effect HP R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "A Reverb Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "B Reverb Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "B Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "B Spread",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "B Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "B HF Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "B Predelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "B Bass Mult",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "B Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "B Rev HF Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "B Diffusion",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "B Effect HP L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "B Effect HP R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "B Reverb Level",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

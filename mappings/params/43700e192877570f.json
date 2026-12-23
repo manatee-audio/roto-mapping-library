@@ -1,0 +1,110 @@
+{
+ "format": "AU",
+ "name": "UAD Softube Bass Amp Room 8x10",
+ "shown": [
+  "Normal Volume",
+  "High Low Gain",
+  "Bass",
+  "Middle",
+  "Treble",
+  "Master Volume",
+  "Phase Invert",
+  "DI Amp Mix",
+  "Mic Position 1",
+  "DI Low Cut",
+  "DI Tone",
+  "DI High Cut",
+  "DI Limiter",
+  "DI Amp Solo",
+  "Amp Cab Bypass",
+  "Output Volume",
+  "Mode"
+ ],
+ "parameters": [
+  {
+   "title": "Normal Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Low Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Middle",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Invert",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DI Amp Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic Position 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DI Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DI Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DI High Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DI Limiter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DI Amp Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amp Cab Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

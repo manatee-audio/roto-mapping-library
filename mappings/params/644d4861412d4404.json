@@ -1,0 +1,99 @@
+{
+ "format": "AU",
+ "name": "UADx Topline Vocal Tune",
+ "shown": [
+  "Key",
+  "Scale",
+  "Speed",
+  "Sustain",
+  "Natural Mode",
+  "Natural",
+  "Shift Enable",
+  "Shift Mix",
+  "Pitch Shift",
+  "Formant Shift",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Key",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Natural Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Natural",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shift Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shift Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Shift",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Formant Shift",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Formant Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI Latch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Wheel Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Octaves",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

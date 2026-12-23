@@ -1,0 +1,128 @@
+{
+ "format": "AU",
+ "name": "UAD Precision Delay Mod",
+ "shown": [
+  "Mode",
+  "Mute A",
+  "Mute B",
+  "Delay A",
+  "Delay B",
+  "Link",
+  "Rate",
+  "Depth",
+  "LFO",
+  "Recirc",
+  "Hi Pass",
+  "Lo Pass",
+  "Mix",
+  "Wet Solo",
+  "Pan A",
+  "Pan B",
+  "Pan Link",
+  "Level",
+  "Power",
+  "Sync"
+ ],
+ "parameters": [
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mute A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mute B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Recirc",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Pass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo Pass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

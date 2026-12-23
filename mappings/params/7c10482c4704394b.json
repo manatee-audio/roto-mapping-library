@@ -1,0 +1,98 @@
+{
+ "format": "AU",
+ "name": "SSL DeEss",
+ "shown": [
+  "Blend",
+  "Brighten",
+  "Threshold",
+  "Low Frequency Cut-off",
+  "Compressor Listen",
+  "Mode",
+  "Low Frequency Bypass",
+  "Auto Listen",
+  "Lookahead",
+  "Oversampling",
+  "High Frequency Bypass",
+  "Amount",
+  "Bypass",
+  "Filters Listen",
+  "High Frequency Cut-off"
+ ],
+ "parameters": [
+  {
+   "title": "Blend",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Brighten",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Frequency Cut-off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Frequency Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lookahead",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oversampling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Frequency Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Filters Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Frequency Cut-off",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

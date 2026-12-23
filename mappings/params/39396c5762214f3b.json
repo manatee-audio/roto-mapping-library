@@ -1,0 +1,74 @@
+{
+ "format": "AU",
+ "name": "UAD Ampeg SVTVR Classic",
+ "shown": [
+  "Bypass",
+  "Preset",
+  "Input",
+  "PwrSk",
+  "RecChain",
+  "InpType",
+  "Ch2UlHi",
+  "Ch2UlLo",
+  "Ch2Vol",
+  "Ch2Tr",
+  "Ch2Bass"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PwrSk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RecChain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "InpType",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2UlHi",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2UlLo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Tr",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Bass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

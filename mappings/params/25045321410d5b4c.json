@@ -1,0 +1,80 @@
+{
+ "format": "AU",
+ "name": "SpaceBlender",
+ "shown": [
+  "Bypass",
+  "Mix",
+  "SyncMode",
+  "Time",
+  "Beats",
+  "Color",
+  "Mod",
+  "Texture",
+  "Warp",
+  "Freeze",
+  "ShapeX",
+  "ShapeY"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SyncMode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beats",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Texture",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freeze",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ShapeX",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ShapeY",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

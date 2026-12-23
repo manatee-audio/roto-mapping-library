@@ -1,0 +1,10491 @@
+{
+ "format": "VST",
+ "name": "UAD Helios Type 69",
+ "shown": [
+  "Input Select",
+  "Gain",
+  "Hi Shelf Gain",
+  "Mid Freq",
+  "Mid Gain",
+  "Mid Type",
+  "Bass",
+  "Bass Gain",
+  "EQ In",
+  "Polarity",
+  "Pad",
+  "Level",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input Select",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 5,
+   "bypass": false
+  },
+  {
+   "title": "Hi Shelf Gain",
+   "stepCount": 7,
+   "bypass": false
+  },
+  {
+   "title": "Mid Freq",
+   "stepCount": 7,
+   "bypass": false
+  },
+  {
+   "title": "Mid Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Type",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 9,
+   "bypass": false
+  },
+  {
+   "title": "Bass Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ In",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Polarity",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Pad",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Master Bypass",
+   "stepCount": 1,
+   "bypass": true
+  },
+  {
+   "title": "MIDI CC 0|0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|21",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|22",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|23",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|25",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|26",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|27",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|28",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|29",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|31",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|32",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|33",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|34",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|35",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|36",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|37",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|38",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|39",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|41",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|42",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|43",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|44",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|45",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|46",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|47",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|49",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|51",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|52",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|53",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|54",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|55",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|56",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|57",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|58",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|59",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|61",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|62",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|63",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|64",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|65",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|66",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|67",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|68",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|69",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|70",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|71",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|72",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|73",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|74",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|75",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|76",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|77",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|78",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|79",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|80",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|81",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|82",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|83",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|84",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|85",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|86",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|87",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|88",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|89",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|90",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|91",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|92",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|93",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|94",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|95",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|96",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|97",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|98",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|99",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|101",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|102",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|103",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|104",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|105",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|106",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|107",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|108",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|109",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|110",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|111",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|112",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|113",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|114",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|115",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|116",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|117",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|118",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|119",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|120",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|121",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|122",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|123",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|124",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|125",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|126",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|127",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|128",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 0|129",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|21",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|22",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|23",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|25",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|26",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|27",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|28",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|29",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|31",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|32",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|33",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|34",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|35",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|36",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|37",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|38",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|39",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|41",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|42",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|43",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|44",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|45",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|46",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|47",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|49",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|51",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|52",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|53",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|54",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|55",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|56",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|57",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|58",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|59",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|61",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|62",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|63",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|64",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|65",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|66",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|67",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|68",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|69",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|70",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|71",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|72",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|73",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|74",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|75",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|76",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|77",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|78",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|79",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|80",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|81",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|82",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|83",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|84",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|85",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|86",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|87",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|88",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|89",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|90",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|91",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|92",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|93",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|94",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|95",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|96",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|97",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|98",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|99",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|101",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|102",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|103",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|104",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|105",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|106",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|107",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|108",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|109",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|110",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|111",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|112",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|113",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|114",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|115",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|116",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|117",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|118",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|119",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|120",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|121",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|122",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|123",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|124",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|125",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|126",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|127",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|128",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 1|129",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|21",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|22",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|23",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|25",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|26",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|27",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|28",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|29",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|31",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|32",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|33",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|34",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|35",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|36",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|37",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|38",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|39",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|41",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|42",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|43",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|44",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|45",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|46",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|47",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|49",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|51",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|52",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|53",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|54",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|55",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|56",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|57",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|58",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|59",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|61",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|62",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|63",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|64",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|65",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|66",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|67",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|68",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|69",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|70",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|71",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|72",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|73",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|74",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|75",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|76",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|77",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|78",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|79",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|80",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|81",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|82",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|83",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|84",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|85",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|86",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|87",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|88",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|89",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|90",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|91",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|92",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|93",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|94",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|95",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|96",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|97",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|98",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|99",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|101",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|102",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|103",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|104",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|105",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|106",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|107",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|108",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|109",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|110",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|111",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|112",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|113",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|114",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|115",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|116",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|117",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|118",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|119",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|120",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|121",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|122",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|123",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|124",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|125",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|126",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|127",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|128",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 2|129",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|21",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|22",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|23",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|25",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|26",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|27",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|28",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|29",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|31",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|32",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|33",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|34",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|35",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|36",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|37",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|38",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|39",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|41",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|42",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|43",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|44",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|45",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|46",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|47",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|49",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|51",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|52",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|53",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|54",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|55",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|56",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|57",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|58",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|59",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|61",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|62",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|63",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|64",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|65",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|66",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|67",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|68",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|69",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|70",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|71",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|72",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|73",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|74",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|75",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|76",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|77",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|78",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|79",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|80",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|81",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|82",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|83",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|84",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|85",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|86",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|87",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|88",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|89",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|90",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|91",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|92",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|93",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|94",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|95",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|96",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|97",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|98",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|99",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|101",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|102",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|103",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|104",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|105",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|106",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|107",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|108",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|109",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|110",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|111",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|112",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|113",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|114",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|115",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|116",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|117",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|118",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|119",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|120",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|121",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|122",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|123",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|124",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|125",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|126",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|127",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|128",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 3|129",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|21",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|22",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|23",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|25",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|26",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|27",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|28",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|29",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|31",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|32",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|33",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|34",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|35",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|36",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|37",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|38",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|39",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|41",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|42",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|43",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|44",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|45",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|46",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|47",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|49",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|51",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|52",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|53",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|54",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|55",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|56",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|57",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|58",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|59",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|61",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|62",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|63",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|64",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|65",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|66",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|67",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|68",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|69",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|70",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|71",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|72",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|73",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|74",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|75",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|76",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|77",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|78",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|79",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|80",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|81",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|82",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|83",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|84",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|85",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|86",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|87",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|88",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|89",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|90",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|91",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|92",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|93",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|94",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|95",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|96",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|97",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|98",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|99",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|101",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|102",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|103",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|104",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|105",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|106",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|107",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|108",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|109",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|110",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|111",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|112",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|113",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|114",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|115",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|116",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|117",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|118",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|119",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|120",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|121",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|122",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|123",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|124",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|125",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|126",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|127",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|128",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 4|129",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|21",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|22",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|23",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|25",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|26",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|27",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|28",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|29",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|31",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|32",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|33",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|34",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|35",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|36",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|37",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|38",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|39",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|41",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|42",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|43",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|44",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|45",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|46",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|47",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|49",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|51",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|52",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|53",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|54",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|55",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|56",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|57",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|58",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|59",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|61",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|62",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|63",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|64",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|65",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|66",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|67",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|68",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|69",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|70",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|71",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|72",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|73",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|74",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|75",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|76",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|77",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|78",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|79",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|80",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|81",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|82",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|83",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|84",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|85",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|86",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|87",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|88",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|89",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|90",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|91",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|92",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|93",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|94",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|95",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|96",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|97",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|98",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|99",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|101",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|102",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|103",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|104",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|105",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|106",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|107",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|108",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|109",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|110",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|111",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|112",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|113",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|114",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|115",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|116",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|117",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|118",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|119",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|120",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|121",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|122",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|123",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|124",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|125",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|126",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|127",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|128",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 5|129",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|21",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|22",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|23",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|25",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|26",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|27",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|28",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|29",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|31",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|32",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|33",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|34",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|35",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|36",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|37",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|38",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|39",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|41",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|42",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|43",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|44",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|45",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|46",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|47",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|49",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|51",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|52",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|53",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|54",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|55",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|56",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|57",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|58",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|59",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|61",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|62",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|63",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|64",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|65",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|66",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|67",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|68",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|69",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|70",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|71",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|72",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|73",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|74",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|75",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|76",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|77",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|78",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|79",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|80",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|81",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|82",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|83",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|84",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|85",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|86",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|87",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|88",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|89",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|90",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|91",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|92",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|93",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|94",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|95",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|96",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|97",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|98",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|99",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|101",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|102",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|103",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|104",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|105",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|106",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|107",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|108",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|109",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|110",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|111",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|112",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|113",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|114",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|115",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|116",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|117",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|118",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|119",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|120",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|121",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|122",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|123",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|124",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|125",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|126",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|127",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|128",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 6|129",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|21",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|22",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|23",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|25",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|26",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|27",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|28",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|29",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|31",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|32",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|33",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|34",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|35",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|36",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|37",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|38",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|39",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|41",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|42",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|43",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|44",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|45",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|46",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|47",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|49",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|51",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|52",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|53",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|54",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|55",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|56",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|57",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|58",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|59",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|61",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|62",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|63",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|64",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|65",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|66",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|67",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|68",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|69",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|70",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|71",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|72",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|73",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|74",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|75",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|76",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|77",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|78",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|79",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|80",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|81",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|82",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|83",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|84",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|85",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|86",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|87",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|88",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|89",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|90",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|91",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|92",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|93",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|94",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|95",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|96",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|97",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|98",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|99",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|101",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|102",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|103",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|104",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|105",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|106",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|107",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|108",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|109",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|110",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|111",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|112",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|113",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|114",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|115",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|116",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|117",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|118",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|119",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|120",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|121",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|122",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|123",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|124",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|125",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|126",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|127",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|128",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 7|129",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|21",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|22",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|23",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|25",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|26",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|27",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|28",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|29",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|31",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|32",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|33",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|34",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|35",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|36",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|37",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|38",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|39",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|41",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|42",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|43",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|44",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|45",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|46",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|47",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|49",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|51",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|52",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|53",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|54",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|55",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|56",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|57",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|58",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|59",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|61",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|62",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|63",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|64",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|65",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|66",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|67",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|68",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|69",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|70",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|71",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|72",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|73",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|74",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|75",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|76",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|77",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|78",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|79",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|80",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|81",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|82",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|83",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|84",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|85",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|86",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|87",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|88",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|89",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|90",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|91",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|92",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|93",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|94",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|95",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|96",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|97",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|98",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|99",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|101",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|102",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|103",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|104",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|105",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|106",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|107",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|108",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|109",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|110",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|111",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|112",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|113",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|114",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|115",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|116",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|117",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|118",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|119",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|120",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|121",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|122",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|123",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|124",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|125",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|126",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|127",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|128",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 8|129",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|21",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|22",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|23",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|25",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|26",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|27",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|28",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|29",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|31",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|32",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|33",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|34",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|35",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|36",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|37",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|38",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|39",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|41",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|42",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|43",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|44",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|45",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|46",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|47",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|49",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|51",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|52",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|53",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|54",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|55",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|56",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|57",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|58",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|59",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|61",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|62",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|63",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|64",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|65",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|66",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|67",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|68",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|69",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|70",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|71",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|72",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|73",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|74",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|75",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|76",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|77",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|78",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|79",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|80",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|81",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|82",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|83",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|84",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|85",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|86",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|87",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|88",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|89",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|90",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|91",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|92",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|93",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|94",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|95",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|96",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|97",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|98",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|99",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|101",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|102",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|103",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|104",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|105",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|106",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|107",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|108",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|109",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|110",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|111",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|112",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|113",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|114",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|115",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|116",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|117",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|118",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|119",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|120",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|121",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|122",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|123",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|124",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|125",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|126",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|127",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|128",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 9|129",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|21",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|22",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|23",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|25",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|26",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|27",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|28",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|29",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|31",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|32",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|33",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|34",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|35",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|36",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|37",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|38",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|39",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|41",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|42",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|43",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|44",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|45",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|46",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|47",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|49",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|51",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|52",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|53",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|54",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|55",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|56",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|57",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|58",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|59",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|61",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|62",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|63",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|64",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|65",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|66",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|67",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|68",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|69",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|70",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|71",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|72",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|73",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|74",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|75",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|76",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|77",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|78",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|79",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|80",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|81",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|82",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|83",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|84",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|85",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|86",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|87",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|88",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|89",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|90",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|91",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|92",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|93",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|94",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|95",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|96",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|97",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|98",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|99",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|101",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|102",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|103",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|104",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|105",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|106",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|107",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|108",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|109",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|110",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|111",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|112",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|113",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|114",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|115",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|116",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|117",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|118",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|119",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|120",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|121",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|122",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|123",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|124",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|125",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|126",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|127",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|128",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 10|129",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|21",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|22",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|23",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|25",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|26",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|27",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|28",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|29",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|31",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|32",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|33",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|34",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|35",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|36",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|37",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|38",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|39",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|41",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|42",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|43",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|44",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|45",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|46",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|47",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|49",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|51",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|52",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|53",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|54",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|55",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|56",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|57",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|58",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|59",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|61",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|62",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|63",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|64",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|65",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|66",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|67",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|68",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|69",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|70",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|71",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|72",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|73",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|74",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|75",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|76",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|77",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|78",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|79",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|80",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|81",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|82",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|83",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|84",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|85",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|86",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|87",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|88",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|89",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|90",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|91",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|92",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|93",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|94",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|95",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|96",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|97",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|98",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|99",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|101",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|102",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|103",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|104",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|105",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|106",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|107",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|108",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|109",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|110",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|111",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|112",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|113",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|114",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|115",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|116",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|117",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|118",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|119",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|120",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|121",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|122",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|123",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|124",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|125",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|126",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|127",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|128",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 11|129",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|21",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|22",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|23",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|25",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|26",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|27",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|28",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|29",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|31",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|32",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|33",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|34",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|35",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|36",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|37",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|38",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|39",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|41",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|42",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|43",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|44",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|45",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|46",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|47",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|49",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|51",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|52",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|53",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|54",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|55",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|56",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|57",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|58",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|59",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|61",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|62",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|63",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|64",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|65",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|66",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|67",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|68",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|69",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|70",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|71",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|72",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|73",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|74",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|75",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|76",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|77",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|78",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|79",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|80",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|81",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|82",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|83",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|84",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|85",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|86",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|87",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|88",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|89",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|90",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|91",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|92",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|93",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|94",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|95",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|96",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|97",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|98",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|99",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|101",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|102",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|103",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|104",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|105",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|106",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|107",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|108",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|109",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|110",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|111",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|112",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|113",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|114",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|115",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|116",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|117",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|118",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|119",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|120",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|121",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|122",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|123",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|124",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|125",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|126",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|127",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|128",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 12|129",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|21",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|22",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|23",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|25",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|26",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|27",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|28",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|29",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|31",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|32",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|33",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|34",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|35",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|36",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|37",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|38",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|39",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|41",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|42",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|43",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|44",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|45",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|46",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|47",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|49",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|51",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|52",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|53",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|54",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|55",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|56",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|57",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|58",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|59",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|61",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|62",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|63",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|64",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|65",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|66",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|67",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|68",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|69",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|70",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|71",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|72",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|73",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|74",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|75",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|76",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|77",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|78",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|79",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|80",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|81",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|82",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|83",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|84",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|85",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|86",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|87",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|88",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|89",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|90",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|91",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|92",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|93",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|94",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|95",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|96",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|97",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|98",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|99",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|101",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|102",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|103",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|104",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|105",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|106",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|107",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|108",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|109",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|110",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|111",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|112",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|113",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|114",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|115",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|116",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|117",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|118",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|119",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|120",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|121",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|122",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|123",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|124",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|125",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|126",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|127",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|128",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 13|129",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|21",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|22",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|23",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|25",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|26",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|27",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|28",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|29",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|31",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|32",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|33",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|34",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|35",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|36",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|37",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|38",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|39",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|41",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|42",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|43",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|44",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|45",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|46",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|47",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|49",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|51",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|52",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|53",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|54",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|55",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|56",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|57",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|58",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|59",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|61",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|62",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|63",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|64",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|65",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|66",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|67",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|68",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|69",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|70",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|71",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|72",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|73",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|74",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|75",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|76",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|77",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|78",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|79",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|80",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|81",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|82",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|83",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|84",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|85",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|86",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|87",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|88",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|89",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|90",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|91",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|92",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|93",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|94",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|95",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|96",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|97",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|98",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|99",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|101",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|102",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|103",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|104",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|105",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|106",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|107",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|108",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|109",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|110",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|111",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|112",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|113",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|114",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|115",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|116",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|117",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|118",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|119",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|120",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|121",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|122",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|123",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|124",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|125",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|126",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|127",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|128",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 14|129",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|21",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|22",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|23",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|25",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|26",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|27",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|28",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|29",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|31",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|32",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|33",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|34",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|35",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|36",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|37",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|38",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|39",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|41",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|42",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|43",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|44",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|45",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|46",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|47",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|49",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|51",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|52",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|53",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|54",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|55",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|56",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|57",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|58",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|59",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|61",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|62",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|63",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|64",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|65",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|66",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|67",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|68",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|69",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|70",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|71",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|72",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|73",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|74",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|75",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|76",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|77",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|78",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|79",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|80",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|81",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|82",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|83",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|84",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|85",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|86",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|87",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|88",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|89",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|90",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|91",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|92",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|93",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|94",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|95",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|96",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|97",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|98",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|99",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|101",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|102",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|103",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|104",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|105",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|106",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|107",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|108",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|109",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|110",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|111",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|112",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|113",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|114",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|115",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|116",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|117",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|118",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|119",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|120",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|121",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|122",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|123",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|124",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|125",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|126",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|127",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|128",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI CC 15|129",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

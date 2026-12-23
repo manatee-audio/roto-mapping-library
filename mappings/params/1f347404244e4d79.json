@@ -1,0 +1,32 @@
+{
+ "format": "AU",
+ "name": "DJMFilter",
+ "shown": [
+  "knob",
+  "drive",
+  "reso",
+  "Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "knob",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reso",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  }
+ ]
+}

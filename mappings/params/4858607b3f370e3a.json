@@ -1,0 +1,92 @@
+{
+ "format": "AU",
+ "name": "VM Custom D Chorus",
+ "shown": [
+  "Bypass",
+  "HighPass Cutoff",
+  "Depth",
+  "Delay",
+  "LFO Frequency",
+  "LFO Rate",
+  "LFO Sync",
+  "LFO Random",
+  "Enhance Level",
+  "LFO Bias",
+  "LFO Smoothing",
+  "Mix",
+  "Main Input Gain",
+  "Main Output Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "HighPass Cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Random",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enhance Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Bias",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Smoothing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "format": "AU",
+ "name": "SSL Native X-Phase v6",
+ "shown": [
+  "Q L",
+  "Q R",
+  "Link",
+  "Frequency L",
+  "Frequency R",
+  "Delay Time L",
+  "Delay Time R",
+  "Bypass",
+  "Delay On L",
+  "Delay On R",
+  "Output Gain",
+  "Phase Invert L",
+  "Phase Invert R",
+  "Filter Order L",
+  "Filter Order R",
+  "Delay Units",
+  "Input Gain",
+  "Allpass L",
+  "Allpass R"
+ ],
+ "parameters": [
+  {
+   "title": "Q L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Q R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frequency L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frequency R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Delay On L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay On R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Invert L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Invert R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Order L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Order R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Units",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Allpass L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Allpass R",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

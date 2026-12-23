@@ -1,0 +1,248 @@
+{
+ "format": "AU",
+ "name": "UAD Cambridge",
+ "shown": [
+  "LC Type",
+  "LC Freq",
+  "LC Enable",
+  "LF Gain",
+  "LF Freq",
+  "LF Q",
+  "LF Shelf Enable",
+  "LF Shelf Type",
+  "LF Enable",
+  "LMF Gain",
+  "LMF Freq",
+  "LMF Q",
+  "LMF Shelf Enable",
+  "LMF ShelfType",
+  "LMF Enable",
+  "MF Gain",
+  "MF Freq",
+  "MF Q",
+  "MF Shelf Enable",
+  "MF ShelfType",
+  "MF Enable",
+  "HMF Gain",
+  "HMF Freq",
+  "HMF Q",
+  "HMF Shelf Enable",
+  "HMF ShelfType",
+  "HMF Enable",
+  "HF Gain",
+  "HF Freq",
+  "HF Q",
+  "HF Shelf Enable",
+  "HF ShelfType",
+  "HF Enable",
+  "HC Type",
+  "HC Freq",
+  "HC Enable",
+  "Type",
+  "A/B Select",
+  "Master Enable",
+  "Master Level"
+ ],
+ "parameters": [
+  {
+   "title": "LC Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LC Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LC Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Shelf Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Shelf Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Shelf Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF ShelfType",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF Shelf Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF ShelfType",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Shelf Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF ShelfType",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Shelf Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF ShelfType",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HC Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HC Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HC Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "A/B Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Level",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "format": "AU",
+ "name": "Vocal Menace",
+ "shown": [
+  "Output Gain",
+  "Drive",
+  "Power",
+  "Amb Call",
+  "Amb Pain",
+  "Amb Wash",
+  "EQ Cup",
+  "Heat",
+  "Host Bypass",
+  "Input Gain",
+  "EQ Girth",
+  "EQ Sheen"
+ ],
+ "parameters": [
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amb Call",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amb Pain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amb Wash",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Cup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Heat",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Host Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Girth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Sheen",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

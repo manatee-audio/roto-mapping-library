@@ -1,0 +1,92 @@
+{
+ "format": "AU",
+ "name": "GW ToneCentric (m)",
+ "shown": [
+  "Input",
+  "Tone",
+  "Output",
+  "Link IO"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link IO",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input -18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input 18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input VU Left clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output -18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output 18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU Left clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link IO Output",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

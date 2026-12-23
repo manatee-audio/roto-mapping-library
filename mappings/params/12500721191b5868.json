@@ -1,0 +1,68 @@
+{
+ "format": "AU",
+ "name": "DIAMONDMSZL x64",
+ "shown": [
+  "Saturation 2",
+  "Reserved",
+  "Saturation 1",
+  "Reserved",
+  "Mix",
+  "MS",
+  "Output",
+  "Reserved",
+  "Reserved",
+  "Reserved"
+ ],
+ "parameters": [
+  {
+   "title": "Saturation 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturation 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

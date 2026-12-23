@@ -1,0 +1,211 @@
+{
+ "format": "VST",
+ "name": "Realphones",
+ "shown": [
+  "Volume",
+  "Bal",
+  "Program"
+ ],
+ "parameters": [
+  {
+   "title": "Correction Enabled",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Response",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Response Enabled",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Density",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Density Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warmth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warmth Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Correction",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phones Enabled",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Phones Lock",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Ambience",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ambi Enabled",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Econ Enabled",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "TC Enabled",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Hi",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pressure",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pressure Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space Enabled",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Angle",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HRTF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HRTF Enabled",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Listen Type",
+   "stepCount": 4,
+   "bypass": false
+  },
+  {
+   "title": "Listen Regm",
+   "stepCount": 3,
+   "bypass": false
+  },
+  {
+   "title": "Listen Filter Band",
+   "stepCount": 3,
+   "bypass": false
+  },
+  {
+   "title": "Listen Filter Mode",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable Limiter",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Indicator",
+   "stepCount": 2,
+   "bypass": false
+  },
+  {
+   "title": "ProEasy",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Correction",
+   "stepCount": 100,
+   "bypass": false
+  },
+  {
+   "title": "Environment",
+   "stepCount": 100,
+   "bypass": false
+  },
+  {
+   "title": "Brightness",
+   "stepCount": 140,
+   "bypass": false
+  },
+  {
+   "title": "EasyRoomEnabled",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  },
+  {
+   "title": "Program",
+   "stepCount": 83,
+   "bypass": false
+  }
+ ]
+}

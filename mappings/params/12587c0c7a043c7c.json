@@ -1,0 +1,68 @@
+{
+ "format": "AU",
+ "name": "kHs Flanger",
+ "shown": [
+  "Delay",
+  "Depth",
+  "Rate",
+  "Offset",
+  "Motion",
+  "Feedback",
+  "Spread",
+  "Mix",
+  "Scroll",
+  "Enabled"
+ ],
+ "parameters": [
+  {
+   "title": "Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Motion",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spread",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Scroll",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

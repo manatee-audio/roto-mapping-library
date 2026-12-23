@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "ValhallaSpaceModulator",
+ "shown": [
+  "wetDry",
+  "rate",
+  "depth",
+  "feedback",
+  "manual",
+  "Mode"
+ ],
+ "parameters": [
+  {
+   "title": "wetDry",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "manual",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

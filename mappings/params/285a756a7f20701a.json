@@ -1,0 +1,200 @@
+{
+ "format": "AU",
+ "name": "UAD Precision Channel Strip",
+ "shown": [
+  "LF1 Gain",
+  "LF1 Freq",
+  "LF1 Flt/Q",
+  "LF1 Ena",
+  "LF2 Gain",
+  "LF2 Freq",
+  "LF2 Flt/Q",
+  "LF2 Ena",
+  "MF Gain",
+  "MF Freq",
+  "MF Q",
+  "MF Ena",
+  "HF1 Gain",
+  "HF1 Freq",
+  "HF1 Flt/Q",
+  "HF1 Ena",
+  "HF2 Gain",
+  "HF2 Freq",
+  "HF2 Flt/Q",
+  "HF2 Ena",
+  "EQ Ena",
+  "EQ Lvl",
+  "Dyn PreEQ",
+  "AutoGain",
+  "Attack",
+  "Release",
+  "Ratio",
+  "Thresh",
+  "Meter",
+  "Dyn Ena",
+  "Dyn Lvl",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "LF1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF1 Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF1 Flt/Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF1 Ena",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF2 Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF2 Flt/Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF2 Ena",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF Ena",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF1 Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF1 Flt/Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF1 Ena",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF2 Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF2 Flt/Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF2 Ena",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Ena",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Lvl",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dyn PreEQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AutoGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dyn Ena",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dyn Lvl",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

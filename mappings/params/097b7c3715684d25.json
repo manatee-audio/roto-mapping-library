@@ -1,0 +1,194 @@
+{
+ "format": "AU",
+ "name": "SSL Native Drumstrip v6",
+ "shown": [
+  "HF On",
+  "LF On",
+  "Output Dry/Wet Mix",
+  "LF Drive",
+  "Input Gain",
+  "LMC On",
+  "LMC Comp",
+  "Transient Shaper Speed",
+  "Gate Hold",
+  "Gate Open",
+  "Transient Shaper On",
+  "LMC Narrow Band",
+  "Gate Close",
+  "Gate Range",
+  "Bypass",
+  "HF Drive",
+  "Gate On",
+  "HF Frequency",
+  "HF Amount",
+  "LF Frequency",
+  "LMC Dry/Wet Mix",
+  "Transient Shaper Gain",
+  "Output Gain",
+  "LMC Makeup Gain",
+  "Gate Release",
+  "Transient Shaper Amount",
+  "Transient Shaper Invert",
+  "LF Amount",
+  "Transient Shaper Listen",
+  "Gate Attack",
+  "Process Order"
+ ],
+ "parameters": [
+  {
+   "title": "HF On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Dry/Wet Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMC On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMC Comp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Shaper Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Open",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Shaper On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMC Narrow Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Close",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "HF Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMC Dry/Wet Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Shaper Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMC Makeup Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Shaper Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Shaper Invert",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Shaper Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Process Order",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

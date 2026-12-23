@@ -1,0 +1,37 @@
+{
+ "format": "AU",
+ "name": "Harrison Micro Glide",
+ "shown": [
+  "Mix",
+  "Delay",
+  "Bypass",
+  "Detune"
+ ],
+ "parameters": [
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Momentary Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Detune",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "format": "AU",
+ "name": "AIR Tape Double Track",
+ "shown": [
+  "Input Gain",
+  "Output Gain",
+  "Input Source",
+  "Head Position",
+  "Monitor",
+  "Varispeed",
+  "Tracking Mode",
+  "Bass Mono",
+  "Solo Bass",
+  "Bass Frequency",
+  "Tracking Range",
+  "Tracking Speed",
+  "Tracking Speed Sync",
+  "Randomize Heads",
+  "Recalibrate",
+  "Mod Shape",
+  "Mod Shape Warp",
+  "SRC Pan",
+  "SRC Drive",
+  "SRC Mute",
+  "SRC Phase",
+  "SRC Level",
+  "DT Pan",
+  "DT Drive",
+  "DT Mute",
+  "DT Phase",
+  "DT Level"
+ ],
+ "parameters": [
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head Position",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Varispeed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tracking Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Mono",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Solo Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tracking Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tracking Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tracking Speed Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Randomize Heads",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Recalibrate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod Shape Warp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SRC Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SRC Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SRC Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SRC Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SRC Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DT Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DT Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DT Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DT Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DT Level",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

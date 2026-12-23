@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "Trackspacer 2.5",
+ "shown": [
+  "Attack",
+  "High-cut",
+  "Low-cut",
+  "Release",
+  "Pan",
+  "Stereo Mode",
+  "Ratio",
+  "Sidechain",
+  "Freeze"
+ ],
+ "parameters": [
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High-cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low-cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freeze",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

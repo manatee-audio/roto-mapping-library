@@ -1,0 +1,266 @@
+{
+ "format": "AU",
+ "name": "UAD DreamVerb",
+ "shown": [
+  "Shape A",
+  "Shape B",
+  "Shape Mix",
+  "Material A",
+  "Material B",
+  "Matrl Mix",
+  "Medium Mix",
+  "Medium",
+  "EQ Enable",
+  "EQ Gain 1",
+  "EQ Freq 1",
+  "EQ Gain 2",
+  "EQ Freq 2",
+  "EQ Gain 3",
+  "EQ Freq 3",
+  "EQ Gain 4",
+  "EQ Freq 4",
+  "EQ Gain 5",
+  "ER Enable",
+  "ER Level1",
+  "ER Begin",
+  "ER Level2",
+  "ER End",
+  "ER Filter",
+  "LF Enable",
+  "LF Onset",
+  "LF Level",
+  "LF Pre-Dly",
+  "LF T60",
+  "Diffusion",
+  "Input Mute",
+  "In Gain",
+  "Out Gain",
+  "Dry Solo",
+  "Wet Solo",
+  "Wet/Dry",
+  "Direct L",
+  "Direct R",
+  "ER L",
+  "ER R",
+  "LF L",
+  "LF R",
+  "Distance"
+ ],
+ "parameters": [
+  {
+   "title": "Shape A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Material A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Material B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Matrl Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Medium Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Medium",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Gain 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Freq 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Gain 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Freq 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Gain 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Freq 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Gain 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Freq 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Gain 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ER Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ER Level1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ER Begin",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ER Level2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ER End",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ER Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Onset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Pre-Dly",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF T60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Diffusion",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet/Dry",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Direct L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Direct R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ER L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ER R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distance",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

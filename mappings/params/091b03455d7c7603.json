@@ -1,0 +1,79 @@
+{
+ "format": "AU",
+ "name": "UADx Woodrow 55 Instrument Amp",
+ "shown": [
+  "Input",
+  "Inst Volume",
+  "Mic Volume",
+  "Tone",
+  "Input Routing",
+  "Boost Enable",
+  "Boost Type",
+  "Boost Amount",
+  "Room",
+  "Output",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Inst Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Routing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Boost Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Boost Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Boost Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cab and Mic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Room",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

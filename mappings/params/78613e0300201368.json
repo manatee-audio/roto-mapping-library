@@ -1,0 +1,114 @@
+{
+ "format": "AU",
+ "name": "Smack Attack (s)",
+ "shown": [
+  "Attack",
+  "AttackSensitivity",
+  "AttackDuration",
+  "AttackShape",
+  "Sustain",
+  "SustainSensitivity",
+  "SustainDuration",
+  "SustainShape",
+  "Mix",
+  "Output",
+  "Guard"
+ ],
+ "parameters": [
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AttackSensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AttackDuration",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AttackShape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SustainSensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SustainDuration",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SustainShape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Guard",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AttackDuration Fill",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SustainDuration Fill",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AttenGraph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ClipOn Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ClipOn Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ClipOn Limit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Over",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OutVUL Clip",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

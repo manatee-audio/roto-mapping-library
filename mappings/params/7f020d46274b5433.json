@@ -1,0 +1,254 @@
+{
+ "format": "AU",
+ "name": "CLA Drums (m->s)",
+ "shown": [
+  "Drum Mode",
+  "Sensitivity",
+  "Phase Reverse",
+  "Bass",
+  "Bass Color",
+  "Treble",
+  "Treble Color",
+  "Compress",
+  "Compress Color",
+  "Reverb",
+  "Reverb Color",
+  "Gate",
+  "Gate Color",
+  "Delay",
+  "Delay Color",
+  "Output"
+ ],
+ "parameters": [
+  {
+   "title": "Drum Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Reverse",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drum_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drum_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drum_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drum_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drum_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drum_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Clip Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Clip Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Clip Right",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

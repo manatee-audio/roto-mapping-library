@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "Little PrimalTap",
+ "shown": [
+  "Bypass",
+  "Time",
+  "Adjust",
+  "Multiply",
+  "InputGain",
+  "Feedback",
+  "Mix"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Adjust",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Multiply",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "InputGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "UAD Oxide Tape",
+ "shown": [
+  "Input Level",
+  "Output Level",
+  "Path Select",
+  "IPS",
+  "Emphasis EQ",
+  "Noise Reduct",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Path Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IPS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Emphasis EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise Reduct",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

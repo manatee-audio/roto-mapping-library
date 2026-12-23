@@ -1,0 +1,790 @@
+{
+ "format": "AU",
+ "name": "X-FDBK (s)",
+ "shown": [
+  "Gain Out",
+  "Setup"
+ ],
+ "parameters": [
+  {
+   "title": "Gain Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Setup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RESET",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delete Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input L Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input R Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out L Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out R Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "WetDry",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "WetDryQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "H Filter Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analyzer Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LineMarker19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "NotchesFiltSelDec",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "NotchesFiltSelInc",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cut_Dec",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cut_Inc",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freq_Dec",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freq_Inc",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Q_Dec",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Q_Inc",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Q_Factor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Freq_19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Gain_19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_Q_19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_FILTER_ONOFF_19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sense",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Show Progress Bar",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Add",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter0State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter1State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter2State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter3State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter4State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter5State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter6State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter7State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter8State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter9State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter10State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter11State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter12State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter13State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter14State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter15State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter16tate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter17State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter18State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter19State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "NotchesFiltSel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Add_Filter_New",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gloss",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet Dry Q Warning Indicator",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet Dry Gain Warning Indicator",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "format": "AU",
+ "name": "Stellar Echo SD-201",
+ "shown": [
+  "Bypass",
+  "FX Input Mute",
+  "Input Level",
+  "Output Level",
+  "Dry Thru",
+  "Input Noise",
+  "Reverb Type",
+  "Reverb Source",
+  "Reverb Decay",
+  "Reverb Level",
+  "Custom Mode",
+  "Mode Selector",
+  "Tempo Sync",
+  "Repeat Rate Unsynced",
+  "Repeat Rate Synced",
+  "Repeat Offset Synced",
+  "Feedback",
+  "Echo Level",
+  "Echo HP Isolator",
+  "Echo LP Isolator",
+  "Echo Bass",
+  "Echo Treble",
+  "Echo Width",
+  "Echo Routing",
+  "Wow & Flutter",
+  "Head 1 Enable",
+  "Head 1 Gain",
+  "Head 1 Balance",
+  "Head 1 Position Unsynced",
+  "Head 1 Position Synced",
+  "Head 2 Enable",
+  "Head 2 Gain",
+  "Head 2 Balance",
+  "Head 2 Position Unsynced",
+  "Head 2 Position Synced",
+  "Head 3 Enable",
+  "Head 3 Gain",
+  "Head 3 Balance",
+  "Head 3 Position Unsynced",
+  "Head 3 Position Synced",
+  "Head 4 Enable",
+  "Head 4 Gain",
+  "Head 4 Balance",
+  "Head 4 Position Unsynced",
+  "Head 4 Position Synced"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "FX Input Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry Thru",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Noise",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Custom Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode Selector",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tempo Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Repeat Rate Unsynced",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Repeat Rate Synced",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Repeat Offset Synced",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo HP Isolator",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo LP Isolator",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Routing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow & Flutter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 1 Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 1 Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 1 Position Unsynced",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 1 Position Synced",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 2 Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 2 Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 2 Position Unsynced",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 2 Position Synced",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 3 Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 3 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 3 Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 3 Position Unsynced",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 3 Position Synced",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 4 Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 4 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 4 Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 4 Position Unsynced",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head 4 Position Synced",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

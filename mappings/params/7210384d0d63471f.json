@@ -1,0 +1,26 @@
+{
+ "format": "AU",
+ "name": "Space In-Your-Face",
+ "shown": [
+  "Time",
+  "Wetness",
+  "Brightness"
+ ],
+ "parameters": [
+  {
+   "title": "Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wetness",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Brightness",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

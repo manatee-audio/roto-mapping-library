@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "HEADPHONE LAB",
+ "shown": [
+  "Room",
+  "Loudspeaker Angle",
+  "Loudspeaker Emulation",
+  "Calibration",
+  "Safe Mode",
+  "Factory Calibration",
+  "Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Room",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loudspeaker Angle",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loudspeaker Emulation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Calibration",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Safe Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Factory Calibration",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  }
+ ]
+}

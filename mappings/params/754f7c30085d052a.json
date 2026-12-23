@@ -1,0 +1,86 @@
+{
+ "format": "AU",
+ "name": "SSL X-Limit",
+ "shown": [
+  "Mix",
+  "Gain",
+  "Style",
+  "Listen",
+  "Ceiling",
+  "Threshold",
+  "Release",
+  "Lookahead",
+  "Auto Release",
+  "Channel Link",
+  "Gain Match",
+  "Bypass",
+  "True Peak Mode"
+ ],
+ "parameters": [
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Style",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ceiling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lookahead",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Match",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "True Peak Mode",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

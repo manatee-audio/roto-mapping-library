@@ -1,0 +1,56 @@
+{
+ "format": "AU",
+ "name": "UAD SSL G Bus Compressor Legacy",
+ "shown": [
+  "Thresh",
+  "Make Up",
+  "Attack",
+  "Release",
+  "Ratio",
+  "FadeRate",
+  "Fade",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Make Up",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FadeRate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Fade",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

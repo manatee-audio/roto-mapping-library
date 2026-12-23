@@ -1,0 +1,243 @@
+{
+ "format": "AU",
+ "name": "Tape MELLO-FI",
+ "shown": [
+  "Output",
+  "Filter",
+  "Stereo Width",
+  "Drive",
+  "Boost",
+  "Tone",
+  "Tone Enable",
+  "Noise",
+  "Flutter",
+  "Wow",
+  "Wear",
+  "Mechanical Noise",
+  "Tape Stop",
+  "Stop Speed",
+  "Tape Catch-up"
+ ],
+ "parameters": [
+  {
+   "title": "Select Preset Timeout",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Navigate through presets",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Navigate through filters",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Add/Remove selected filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select Multi Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clear Filters",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Active Filter Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Active Filter Category",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Browse Back",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SendValuesToMIDIController",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Previous Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Next Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HW Controller Shift",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select KeylabMk2 Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oct Minus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oct Plus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saves the current preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Undo the last action",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Redo the last action",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareBackControl",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Boost",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flutter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wear",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mechanical Noise",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tape Stop",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stop Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tape Catch-up",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

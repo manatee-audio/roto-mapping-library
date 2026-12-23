@@ -1,0 +1,98 @@
+{
+ "format": "AU",
+ "name": "UAD Century Tube Channel Strip",
+ "shown": [
+  "Input Select",
+  "Low Cut",
+  "Phase",
+  "Pad",
+  "Gain",
+  "Level",
+  "High Shelf",
+  "Mid Freq",
+  "Mid Gain",
+  "Low Shelf",
+  "EQ In",
+  "Compression",
+  "GR In",
+  "Output",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pad",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compression",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GR In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

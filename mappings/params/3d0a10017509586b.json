@@ -1,0 +1,275 @@
+{
+ "format": "AU",
+ "name": "bx_masterdesk",
+ "shown": [
+  "Power",
+  "Preset Bank",
+  "Monitoring",
+  "Volume",
+  "Mono Maker",
+  "Stereo Enhance",
+  "De-Esser",
+  "Foundation",
+  "THD",
+  "Bass",
+  "Mid",
+  "Treble",
+  "Presence",
+  "Low Resonance Filter",
+  "High Resonance Filter",
+  "Limiter Turbo",
+  "TMT Compressor Mode",
+  "Resonance Filter Auto Solo",
+  "De-Esser Solo",
+  "Output Trim",
+  "Compressor Mix",
+  "Compressor Link"
+ ],
+ "parameters": [
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Preset Bank",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitoring",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mono Maker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Enhance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Foundation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "THD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Resonance Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Resonance Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limiter Turbo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TMT Compressor Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Resonance Filter Auto Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

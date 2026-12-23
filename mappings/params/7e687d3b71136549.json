@@ -1,0 +1,152 @@
+{
+ "format": "AU",
+ "name": "Ozone 11 Impact",
+ "shown": [
+  "GAIN: Input L (Locked)",
+  "GAIN: Input L (Unlocked)",
+  "GAIN: Input R (Unlocked)",
+  "GAIN: Output L (Locked)",
+  "GAIN: Output L (Unlocked)",
+  "GAIN: Output R (Unlocked)",
+  "Global Bypass",
+  "IMP: Bypass",
+  "IMP: Global Amount",
+  "IMP: Auto Gain On/Off",
+  "IMP: Stereo/Main Band 1 Amount",
+  "IMP: Stereo/Main Band 2 Amount",
+  "IMP: Stereo/Main Band 3 Amount",
+  "IMP: Stereo/Main Band 4 Amount",
+  "IMP: Stereo/Main Envelope (ms)",
+  "IMP: Stereo/Main Envelope (Tempo synced)",
+  "IMP: Stereo/Main Bypass",
+  "IMP: Aux Band 1 Amount",
+  "IMP: Aux Band 2 Amount",
+  "IMP: Aux Band 3 Amount",
+  "IMP: Aux Band 4 Amount",
+  "IMP: Aux Envelope (ms)",
+  "IMP: Aux Envelope (Tempo synced)",
+  "IMP: Aux Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "GAIN: Input L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IMP: Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IMP: Global Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IMP: Auto Gain On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IMP: Stereo/Main Band 1 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IMP: Stereo/Main Band 2 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IMP: Stereo/Main Band 3 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IMP: Stereo/Main Band 4 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IMP: Stereo/Main Envelope (ms)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IMP: Stereo/Main Envelope (Tempo synced)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IMP: Stereo/Main Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IMP: Aux Band 1 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IMP: Aux Band 2 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IMP: Aux Band 3 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IMP: Aux Band 4 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IMP: Aux Envelope (ms)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IMP: Aux Envelope (Tempo synced)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IMP: Aux Bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

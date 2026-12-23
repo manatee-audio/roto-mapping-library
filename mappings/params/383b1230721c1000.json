@@ -1,0 +1,48 @@
+{
+ "format": "AU",
+ "name": "Harrison Lookahead Compressor",
+ "shown": [
+  "Knee",
+  "Ratio",
+  "Threshold",
+  "Bypass",
+  "Makeup Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Momentary Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Makeup Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reduction Meter",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "format": "VST",
+ "name": "Supercharger",
+ "shown": [
+  "Input Trim",
+  "Sidechain",
+  "Compress",
+  "Punch",
+  "Dirt",
+  "Mix",
+  "Output"
+ ],
+ "parameters": [
+  {
+   "title": "Default",
+   "stepCount": 128,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Compress",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Dirt",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

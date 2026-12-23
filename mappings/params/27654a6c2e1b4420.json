@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "UAD Raw",
+ "shown": [
+  "Distortion",
+  "Filter",
+  "Volume",
+  "Output",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Distortion",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

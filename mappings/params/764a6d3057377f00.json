@@ -1,0 +1,46 @@
+{
+ "format": "AU",
+ "name": "X-Click (s)",
+ "shown": [
+  "Thresh",
+  "Shape",
+  "Monitor"
+ ],
+ "parameters": [
+  {
+   "title": "Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attenuation VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU R",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

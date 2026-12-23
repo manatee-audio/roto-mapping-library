@@ -1,0 +1,259 @@
+{
+ "format": "VST",
+ "name": "Xvox Pro",
+ "shown": [
+  "Global Enable",
+  "Solo Module",
+  "Input Gain",
+  "Output Gain",
+  "Dynamics Enable",
+  "Dynamics mode",
+  "Gate",
+  "Comp",
+  "Comp color",
+  "Dynamics trim",
+  "Tone enable",
+  "Tone mode",
+  "Tone Low",
+  "Tone Mid",
+  "Tone High",
+  "Tone Low Freq",
+  "Tone Mid Freq",
+  "Tone High Freq",
+  "LPF Freq",
+  "HPF Freq",
+  "Filter Routing",
+  "Tone trim",
+  "Air Amount",
+  "De-Esser Amount",
+  "De-Esser Frequency",
+  "Space enable",
+  "Space mode",
+  "Reverb decay time",
+  "Space Tone",
+  "Reverb Duck Amount",
+  "Space Reverb Level",
+  "Delay Rate",
+  "Delay Mode",
+  "Delay Duck Amount",
+  "Space Delay Level",
+  "Space trim",
+  "Space Post",
+  "SFX enable",
+  "SFX mode",
+  "SFX Knob",
+  "SFX trim"
+ ],
+ "parameters": [
+  {
+   "title": "Global Enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Solo Module",
+   "stepCount": 4,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics Enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics mode",
+   "stepCount": 4,
+   "bypass": false
+  },
+  {
+   "title": "Gate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Tone mode",
+   "stepCount": 4,
+   "bypass": false
+  },
+  {
+   "title": "Tone Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Low Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Mid Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone High Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Routing",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Tone trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Air Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Space mode",
+   "stepCount": 9,
+   "bypass": false
+  },
+  {
+   "title": "Reverb decay time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Duck Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space Reverb Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Rate",
+   "stepCount": 12,
+   "bypass": false
+  },
+  {
+   "title": "Delay Mode",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Delay Duck Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space Delay Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space Post",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "SFX enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "SFX mode",
+   "stepCount": 7,
+   "bypass": false
+  },
+  {
+   "title": "SFX Knob",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SFX trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

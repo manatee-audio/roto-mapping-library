@@ -1,0 +1,110 @@
+{
+ "format": "AU",
+ "name": "UAD Thermionic Culture Vulture",
+ "shown": [
+  "Ch1 OvDrv",
+  "Ch1 Drive",
+  "Ch1 Bias",
+  "Ch1 Type",
+  "Ch1 Filt",
+  "Ch1 Output",
+  "Ch1 Byp",
+  "Ch2 OvDrv",
+  "Ch2 Drive",
+  "Ch2 Bias",
+  "Ch2 Type",
+  "Ch2 Filt",
+  "Ch2 Output",
+  "Ch2 Byp",
+  "Ctrl Link",
+  "Mix",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Ch1 OvDrv",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1 Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1 Bias",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1 Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1 Filt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1 Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1 Byp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2 OvDrv",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2 Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2 Bias",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2 Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2 Filt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2 Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2 Byp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ctrl Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

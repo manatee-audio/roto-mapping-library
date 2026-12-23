@@ -1,0 +1,230 @@
+{
+ "format": "AU",
+ "name": "UAD API Vision Channel Strip Legacy",
+ "shown": [
+  "212 Gain",
+  "212 Pad",
+  "212 Phase",
+  "215 LP",
+  "215 HP",
+  "215 SC",
+  "215 On",
+  "235 Thr",
+  "235 Depth",
+  "235 Atk",
+  "235 Rel",
+  "235 R/H",
+  "235 G/E",
+  "235 On",
+  "225 Thr",
+  "225 Rat",
+  "225 Atk",
+  "225 Rel",
+  "225 Knee",
+  "225 Type",
+  "225 On",
+  "HF Freq",
+  "HF Gain",
+  "HMF Freq",
+  "HMF Gain",
+  "LMF Freq",
+  "LMF Gain",
+  "LF Freq",
+  "LF Gain",
+  "HF Shelf",
+  "LF Shelf",
+  "EQ PreDyn",
+  "EQ SC",
+  "550 On",
+  "SC Link",
+  "Output",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "212 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "212 Pad",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "212 Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "215 LP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "215 HP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "215 SC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "215 On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "235 Thr",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "235 Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "235 Atk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "235 Rel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "235 R/H",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "235 G/E",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "235 On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "225 Thr",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "225 Rat",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "225 Atk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "225 Rel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "225 Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "225 Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "225 On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ PreDyn",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ SC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "550 On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

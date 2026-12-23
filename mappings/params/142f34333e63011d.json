@@ -1,0 +1,519 @@
+{
+ "format": "AU",
+ "name": "C6-SideChain (s)",
+ "shown": [
+  "Output Gain",
+  "Release",
+  "Behavior",
+  "Knee",
+  "Low Crossover",
+  "Mid Crossover",
+  "High Crossover",
+  "Crossover Q",
+  "Band 1 Solo",
+  "Band 1 Bypass",
+  "Band 1 Threshold",
+  "Band 1 Gain",
+  "Band 1 Range",
+  "Band 1 Attack",
+  "Band 1 Release",
+  "Band 1 SC",
+  "Band 1 Q",
+  "Band 1 Frequency",
+  "Band 2 Solo",
+  "Band 2 Bypass",
+  "Band 2 Threshold",
+  "Band 2 Gain",
+  "Band 2 Range",
+  "Band 2 Attack",
+  "Band 2 Release",
+  "Band 2 SC",
+  "Band 3 Solo",
+  "Band 3 Bypass",
+  "Band 3 Threshold",
+  "Band 3 Gain",
+  "Band 3 Range",
+  "Band 3 Attack",
+  "Band 3 Release",
+  "Band 3 SC",
+  "Band 4 Solo",
+  "Band 4 Bypass",
+  "Band 4 Threshold",
+  "Band 4 Gain",
+  "Band 4 Range",
+  "Band 4 Attack",
+  "Band 4 Release",
+  "Band 4 SC",
+  "Band 5 Solo",
+  "Band 5 Bypass",
+  "Band 5 Threshold",
+  "Band 5 Gain",
+  "Band 5 Range",
+  "Band 5 Attack",
+  "Band 5 Release",
+  "Band 5 SC",
+  "Band 6 Solo",
+  "Band 6 Bypass",
+  "Band 6 Threshold",
+  "Band 6 Gain",
+  "Band 6 Range",
+  "Band 6 Attack",
+  "Band 6 Release",
+  "Band 6 SC",
+  "Band 6 Q",
+  "Band 6 Frequency",
+  "SC Mode"
+ ],
+ "parameters": [
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Behavior",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crossover Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 SC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 SC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 SC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 SC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 SC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 SC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low-Mid HairLineMarker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid-Prsnc HairLineMarker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Prsnc-High HairLineMarker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU R",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

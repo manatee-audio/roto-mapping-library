@@ -1,0 +1,181 @@
+{
+ "format": "AU",
+ "name": "Vitamin (m)",
+ "shown": [
+  "Band A Solo",
+  "Band B Solo",
+  "Band C Solo",
+  "Band D Solo",
+  "Band E Solo",
+  "Band A Bypass",
+  "Band B Bypass",
+  "Band C Bypass",
+  "Band D Bypass",
+  "Band E Bypass",
+  "Low Crossover",
+  "LoMid Crossover",
+  "HiMid Crossover",
+  "High Crossover",
+  "Band A Gain",
+  "Band B Gain",
+  "Band C Gain",
+  "Band D Gain",
+  "Band E Gain",
+  "Direct Gain",
+  "Input Level",
+  "Output Level",
+  "Punch"
+ ],
+ "parameters": [
+  {
+   "title": "Band A Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band B Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band C Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band D Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band E Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band A Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band B Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band C Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band D Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band E Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LoMid Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiMid Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band A Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band B Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band C Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band D Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band E Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Direct Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CEL VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trim",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

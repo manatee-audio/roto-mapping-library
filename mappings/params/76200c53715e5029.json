@@ -1,0 +1,140 @@
+{
+ "format": "AU",
+ "name": "DIAMOND3 x64",
+ "shown": [
+  "HI_GAIN",
+  "LO_GAIN",
+  "INPUT",
+  "MIDLO_GAIN",
+  "MIDHI_GAIN",
+  "FILT_HP",
+  "FILT_LP",
+  "OUT",
+  "reserved",
+  "reserved",
+  "LO_FREQ",
+  "MIDLO_FREQ",
+  "HI_FREQ",
+  "MS_SWITCH",
+  "MIDHI_FREQ",
+  "BYPASS",
+  "PRE_ONOFF",
+  "EQ_dB2X",
+  "LO_ONOFF",
+  "MIDLO_ONOFF",
+  "MIDHI_ONOFF",
+  "HI_ONOFF"
+ ],
+ "parameters": [
+  {
+   "title": "HI_GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LO_GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "INPUT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDLO_GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDHI_GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FILT_HP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FILT_LP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LO_FREQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDLO_FREQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HI_FREQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MS_SWITCH",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDHI_FREQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BYPASS",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "PRE_ONOFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_dB2X",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LO_ONOFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDLO_ONOFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDHI_ONOFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HI_ONOFF",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

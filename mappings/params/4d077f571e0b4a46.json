@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "kHs Comb Filter",
+ "shown": [
+  "Enabled",
+  "Cutoff",
+  "Mix",
+  "Polarity",
+  "Stereo"
+ ],
+ "parameters": [
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Polarity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

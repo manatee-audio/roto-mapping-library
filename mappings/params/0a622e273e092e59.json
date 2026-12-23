@@ -1,0 +1,140 @@
+{
+ "format": "AU",
+ "name": "UAD bx_masterdesk",
+ "shown": [
+  "Power",
+  "Bank",
+  "Monitor",
+  "Volume",
+  "Mono Mak",
+  "StEnh",
+  "De-Esser",
+  "Foundati",
+  "THD",
+  "Bass",
+  "Mid",
+  "Treble",
+  "Presence",
+  "LowRes",
+  "HighRes",
+  "LimTurbo",
+  "TMT",
+  "ResSolo",
+  "DeEssSol",
+  "Out Trim",
+  "Comp Mix",
+  "CLink"
+ ],
+ "parameters": [
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bank",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mono Mak",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "StEnh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Foundati",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "THD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowRes",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HighRes",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LimTurbo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TMT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ResSolo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeEssSol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CLink",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

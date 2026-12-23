@@ -1,0 +1,158 @@
+{
+ "format": "AU",
+ "name": "Repeater",
+ "shown": [
+  "Input Gain",
+  "Ping Pong Mode",
+  "Stereo Spread",
+  "Delay Left Time",
+  "Delay Right Time",
+  "Delay Left Duration",
+  "Delay Left Note Scale",
+  "Delay Right Duration",
+  "Delay Right Note Scale",
+  "Feedback Left",
+  "Feedback Right",
+  "Analog Feedback",
+  "Phase Invert Left",
+  "Phase Invert Right",
+  "HPF Left Frequency",
+  "HPF Right Frequency",
+  "LPF Left Frequency",
+  "LPF Right Frequency",
+  "Color Left",
+  "Color Right",
+  "Panning Left",
+  "Panning Right",
+  "Mix Left",
+  "Mix Right",
+  "Output Volume"
+ ],
+ "parameters": [
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ping Pong Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Spread",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Left Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Right Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Left Duration",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Left Note Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Right Duration",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Right Note Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analog Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Invert Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Invert Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPF Left Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPF Right Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF Left Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF Right Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Color Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Color Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Panning Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Panning Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Volume",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

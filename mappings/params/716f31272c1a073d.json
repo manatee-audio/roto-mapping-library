@@ -1,0 +1,218 @@
+{
+ "format": "AU",
+ "name": "dearVR PRO 2",
+ "shown": [
+  "Coordinate System",
+  "Azimuth",
+  "Elevation",
+  "Distance",
+  "X",
+  "Y",
+  "Z",
+  "Direct Gain",
+  "Azimuth Scale",
+  "Distance Scale",
+  "Occlusion",
+  "Virtual Acoustics",
+  "Room Size",
+  "Reverb",
+  "Reverb Gain",
+  "Reverb Low Pass",
+  "Reverb High Pass",
+  "Reflection",
+  "Reflection Gain",
+  "Reflection Low Pass",
+  "Reflection High Pass",
+  "Real-time Auralization",
+  "Top Wall",
+  "Bottom Wall",
+  "Front Wall",
+  "Back Wall",
+  "Left Wall",
+  "Right Wall",
+  "Bypass",
+  "Bass Boost",
+  "Performance Mode",
+  "Stereo Width",
+  "Master Gain",
+  "LFE Gain",
+  "Clarity"
+ ],
+ "parameters": [
+  {
+   "title": "Coordinate System",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Azimuth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Elevation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Y",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Z",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Direct Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Azimuth Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distance Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Occlusion",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Virtual Acoustics",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Room Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Low Pass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb High Pass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reflection",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reflection Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reflection Low Pass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reflection High Pass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Real-time Auralization",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Top Wall",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bottom Wall",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Front Wall",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Back Wall",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Wall",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Right Wall",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Bass Boost",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Performance Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFE Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clarity",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

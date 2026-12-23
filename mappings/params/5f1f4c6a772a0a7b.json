@@ -1,0 +1,51 @@
+{
+ "format": "AU",
+ "name": "Renaissance Axx (m)",
+ "shown": [
+  "Gain",
+  "Threshold",
+  "Attack"
+ ],
+ "parameters": [
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attenuation VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limiter Count (output top butt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Skin Type",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

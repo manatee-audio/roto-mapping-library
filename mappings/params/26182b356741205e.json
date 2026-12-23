@@ -1,0 +1,158 @@
+{
+ "format": "AU",
+ "name": "UADx LA-6176 Channel Strip",
+ "shown": [
+  "Input Select",
+  "Input Pad",
+  "Input Gain",
+  "Polarity",
+  "Cut Filter",
+  "EQ Bypass",
+  "EQ Lo Freq",
+  "EQ Lo Gain",
+  "EQ Hi Freq",
+  "EQ Hi Gain",
+  "Level",
+  "Dyn Bypass",
+  "Dyn Mode",
+  "1176 Atk",
+  "1176 Rel",
+  "1176 Ratio",
+  "1176 Input",
+  "1176 Output",
+  "1176 SC Filt",
+  "1176 Mix",
+  "LA2A Ratio",
+  "LA2A Pk Red",
+  "LA2A Gain",
+  "Meter",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Pad",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Polarity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cut Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Lo Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Lo Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dyn Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dyn Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1176 Atk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1176 Rel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1176 Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1176 Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1176 Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1176 SC Filt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1176 Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LA2A Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LA2A Pk Red",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LA2A Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "format": "AU",
+ "name": "Scheps 73 (m)",
+ "shown": [
+  "PreAmp",
+  "PreAmp Drive",
+  "PreAmp On/Off",
+  "High On/Off",
+  "High Gain",
+  "Mid On/Off",
+  "Mid Frequency",
+  "Mid Gain",
+  "Low On/Off",
+  "Low Frequency",
+  "Low Gain",
+  "High Pass",
+  "High Pass On/Off",
+  "EQ",
+  "Phase",
+  "Input",
+  "Output",
+  "Link I/O"
+ ],
+ "parameters": [
+  {
+   "title": "PreAmp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreAmp Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreAmp On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Pass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Pass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link I/O",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Collapse",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter I/O",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter I",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter O",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Cal",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

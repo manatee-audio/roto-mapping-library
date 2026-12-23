@@ -1,0 +1,128 @@
+{
+ "format": "AU",
+ "name": "Storch Filter",
+ "shown": [
+  "Input Gain",
+  "Output Gain",
+  "Cutoff",
+  "Resonance",
+  "FX Boost enable",
+  "Filter Type",
+  "Filter Slope",
+  "Verb",
+  "Chorus",
+  "40",
+  "Spread",
+  "Phase",
+  "Auto Filter",
+  "LFO Depth",
+  "LFO Phase",
+  "LFO Shape",
+  "LFO Rate Numerator",
+  "LFO Rate Denominator",
+  "Enabled",
+  "FX Boost value"
+ ],
+ "parameters": [
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FX Boost enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Verb",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spread",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Rate Numerator",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Rate Denominator",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FX Boost value",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

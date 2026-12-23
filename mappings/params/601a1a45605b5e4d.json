@@ -1,0 +1,80 @@
+{
+ "format": "AU",
+ "name": "ValhallaPlate",
+ "shown": [
+  "Mix",
+  "PreDelay",
+  "Decay",
+  "Size",
+  "Width",
+  "ModRate",
+  "ModDepth",
+  "LowEQFreq",
+  "LowEQGain",
+  "HighEQFreq",
+  "HighEQGain",
+  "Type"
+ ],
+ "parameters": [
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreDelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ModRate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ModDepth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowEQFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowEQGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HighEQFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HighEQGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Type",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

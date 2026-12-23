@@ -1,0 +1,74 @@
+{
+ "format": "AU",
+ "name": "UADx Fairchild 660 Compressor",
+ "shown": [
+  "Meter",
+  "Input",
+  "Thresh",
+  "Time Const",
+  "SC Filt",
+  "Bal",
+  "DC Thr",
+  "Output",
+  "Mix",
+  "Headroom",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time Const",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Filt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DC Thr",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Headroom",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

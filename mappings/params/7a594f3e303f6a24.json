@@ -1,0 +1,442 @@
+{
+ "format": "AU",
+ "name": "L316 (m)",
+ "shown": [
+  "Threshold",
+  "Ceiling",
+  "Release",
+  "Release Character",
+  "Separation",
+  "Quantize",
+  "Dither",
+  "Shaping",
+  "Band1 On/Off",
+  "Band1 Type",
+  "Band1 Gain",
+  "Band1 Priority",
+  "Band1 Frq",
+  "Band1 Q",
+  "Band2 On/Off",
+  "Band2 Type",
+  "Band2 Gain",
+  "Band2 Priority",
+  "Band2 Frq",
+  "Band2 Q",
+  "Band3 On/Off",
+  "Band3 Type",
+  "Band3 Gain",
+  "Band3 Priority",
+  "Band3 Frq",
+  "Band3 Q",
+  "Band4 On/Off",
+  "Band4 Type",
+  "Band4 Gain",
+  "Band4 Priority",
+  "Band4 Frq",
+  "Band4 Q",
+  "Band5 On/Off",
+  "Band5 Type",
+  "Band5 Gain",
+  "Band5 Priority",
+  "Band5 Frq",
+  "Band5 Q",
+  "Band6 On/Off",
+  "Band6 Type",
+  "Band6 Gain",
+  "Band6 Priority",
+  "Band6 Frq",
+  "Band6 Q"
+ ],
+ "parameters": [
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ceiling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release Character",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Separation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Quantize",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dither",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shaping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band1 On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band1 Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band1 Priority",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band1 Frq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band1 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band2 On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band2 Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band2 Priority",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band2 Frq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band2 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band3 On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band3 Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band3 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band3 Priority",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band3 Frq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band3 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band4 On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band4 Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band4 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band4 Priority",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band4 Frq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band4 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band5 On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band5 Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band5 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band5 Priority",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band5 Frq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band5 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band6 On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band6 Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band6 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band6 Priority",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band6 Frq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band6 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Atten",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release Character Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Separation Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Quantize Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dither Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shaping Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band1 Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band1 Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band2 Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band2 Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band3 Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band3 Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band4 Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band4 Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band5 Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band5 Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band6 Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band6 Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Priority Mark 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Mark 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Priority Mark 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Mark 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Priority Mark 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Mark 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Priority Mark 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Mark 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Priority Mark 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Mark 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Priority Mark 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Mark 6",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

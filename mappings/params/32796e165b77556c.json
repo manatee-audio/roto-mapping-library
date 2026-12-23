@@ -1,0 +1,204 @@
+{
+ "format": "AU",
+ "name": "Shadow Hills Mastering Compressor",
+ "shown": [
+  "Hardwire Bypass",
+  "Optical Bypass 1",
+  "Optical Threshold 1",
+  "Optical Gain 1",
+  "Discrete Bypass 1",
+  "Discrete Threshold 1",
+  "Discrete Ratio 1",
+  "Discrete Attack 1",
+  "Discrete Recover 1",
+  "Discrete Gain 1",
+  "Sidechain Filter 1",
+  "Transformer 1",
+  "Meter Select 1",
+  "Optical Bypass 2",
+  "Optical Threshold 2",
+  "Optical Gain 2",
+  "Discrete Bypass 2",
+  "Discrete Threshold 2",
+  "Discrete Ratio 2",
+  "Discrete Attack 2",
+  "Discrete Recover 2",
+  "Discrete Gain 2",
+  "Sidechain Filter 2",
+  "Transformer 2",
+  "Meter Select 2",
+  "Mode",
+  "Mix",
+  "Sidechain HP Freq",
+  "Bank",
+  "Key In",
+  "VU Reference Level"
+ ],
+ "parameters": [
+  {
+   "title": "Hardwire Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Optical Bypass 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Optical Threshold 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Optical Gain 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Discrete Bypass 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Discrete Threshold 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Discrete Ratio 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Discrete Attack 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Discrete Recover 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Discrete Gain 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Filter 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transformer 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Select 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Optical Bypass 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Optical Threshold 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Optical Gain 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Discrete Bypass 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Discrete Threshold 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Discrete Ratio 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Discrete Attack 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Discrete Recover 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Discrete Gain 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Filter 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transformer 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Select 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain HP Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bank",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Key In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Reference Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Meter 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Meter 2",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

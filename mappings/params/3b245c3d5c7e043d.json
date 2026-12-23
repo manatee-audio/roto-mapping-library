@@ -1,0 +1,122 @@
+{
+ "format": "AU",
+ "name": "KickShaper",
+ "shown": [
+  "DEBOOM (SHAPE)",
+  "CLICK (SHAPE)",
+  "THUMP (SHAPE)",
+  "FIND (SHAPE)",
+  "FREQ (SHAPE)",
+  "TAIL (SHAPE)",
+  "CUT (TONE)",
+  "LOW (TONE)",
+  "MID (TONE)",
+  "HIGH (TONE)",
+  "HEAT (ENHANCE)",
+  "DEPTH (ENHANCE)",
+  "PUNCH (ENHANCE)",
+  "CLIP (ENHANCE)",
+  "LIMIT (GLOBAL)",
+  "POLARITY (GLOBAL)",
+  "INPUT (GLOBAL)",
+  "OUTPUT (GLOBAL)",
+  "MIDI (GLOBAL)"
+ ],
+ "parameters": [
+  {
+   "title": "DEBOOM (SHAPE)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CLICK (SHAPE)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "THUMP (SHAPE)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FIND (SHAPE)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FREQ (SHAPE)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TAIL (SHAPE)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CUT (TONE)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LOW (TONE)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MID (TONE)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HIGH (TONE)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HEAT (ENHANCE)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DEPTH (ENHANCE)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PUNCH (ENHANCE)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CLIP (ENHANCE)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LIMIT (GLOBAL)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "POLARITY (GLOBAL)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "INPUT (GLOBAL)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUTPUT (GLOBAL)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI (GLOBAL)",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

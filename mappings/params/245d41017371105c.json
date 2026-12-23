@@ -1,0 +1,92 @@
+{
+ "format": "AU",
+ "name": "RX 11 Voice De-noise",
+ "shown": [
+  "Threshold 1",
+  "Threshold 2",
+  "Threshold 3",
+  "Threshold 4",
+  "Threshold 5",
+  "Threshold 6",
+  "Master threshold",
+  "Reduction",
+  "Adaptive Mode",
+  "Optimize for",
+  "Filter type",
+  "Input Gain",
+  "Output Gain",
+  "Global bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Threshold 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reduction",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Adaptive Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Optimize for",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

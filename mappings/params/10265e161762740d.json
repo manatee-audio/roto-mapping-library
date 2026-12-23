@@ -1,0 +1,32 @@
+{
+ "format": "AU",
+ "name": "Little MicroShift",
+ "shown": [
+  "Bypass",
+  "InputGain",
+  "Mix",
+  "Style"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "InputGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Style",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

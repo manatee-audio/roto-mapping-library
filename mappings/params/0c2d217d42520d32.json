@@ -1,0 +1,116 @@
+{
+ "format": "AU",
+ "name": "Ozone 11 Clarity",
+ "shown": [
+  "GAIN: Input L (Locked)",
+  "GAIN: Input L (Unlocked)",
+  "GAIN: Input R (Unlocked)",
+  "GAIN: Output L (Locked)",
+  "GAIN: Output L (Unlocked)",
+  "GAIN: Output R (Unlocked)",
+  "Global Bypass",
+  "CLA: Bypass",
+  "CLA: Stereo/Main Amount",
+  "CLA: Stereo/Main Tilt",
+  "CLA: Stereo/Main Attack",
+  "CLA: Stereo/Main Release",
+  "CLA: Stereo/Main Bypass",
+  "CLA: Aux Amount",
+  "CLA: Aux Tilt",
+  "CLA: Aux Attack",
+  "CLA: Aux Release",
+  "CLA: Aux Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "GAIN: Input L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CLA: Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CLA: Stereo/Main Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CLA: Stereo/Main Tilt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CLA: Stereo/Main Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CLA: Stereo/Main Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CLA: Stereo/Main Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CLA: Aux Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CLA: Aux Tilt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CLA: Aux Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CLA: Aux Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CLA: Aux Bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

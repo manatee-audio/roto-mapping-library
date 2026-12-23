@@ -1,0 +1,308 @@
+{
+ "format": "AU",
+ "name": "A1StereoControl",
+ "shown": [
+  "Bypass",
+  "StereoWidth",
+  "Pan",
+  "InputGain",
+  "OutputGain",
+  "SwapLR",
+  "PhaseFlip",
+  "Mono",
+  "MuteAll",
+  "MuteMid",
+  "MuteSide",
+  "PanCurve",
+  "PanLaw",
+  "MsMode",
+  "PanMode",
+  "PhaseAlignSide",
+  "SafeBassFreq",
+  "SafeBass",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved",
+  "reserved"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "StereoWidth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "InputGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OutputGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SwapLR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PhaseFlip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mono",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MuteAll",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MuteMid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MuteSide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PanCurve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PanLaw",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MsMode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PanMode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PhaseAlignSide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SafeBassFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SafeBass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

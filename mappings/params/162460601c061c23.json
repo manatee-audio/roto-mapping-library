@@ -1,0 +1,32 @@
+{
+ "format": "AU",
+ "name": "UAD bx_tuner",
+ "shown": [
+  "Tuner On",
+  "TnrMode",
+  "Referenc",
+  "Ballisti"
+ ],
+ "parameters": [
+  {
+   "title": "Tuner On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TnrMode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Referenc",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ballisti",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

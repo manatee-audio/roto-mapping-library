@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "Dirty Tape",
+ "shown": [
+  "Drive",
+  "Dirt",
+  "Stereo Mode",
+  "Low Cut",
+  "Output Volume",
+  "Reserved"
+ ],
+ "parameters": [
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dirt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

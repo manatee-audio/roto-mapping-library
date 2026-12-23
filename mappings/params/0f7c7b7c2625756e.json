@@ -1,0 +1,116 @@
+{
+ "format": "AU",
+ "name": "SSL Native X-ValveComp v6",
+ "shown": [
+  "Mix",
+  "Hold",
+  "Knee",
+  "Peak",
+  "Input Gain",
+  "Ratio",
+  "S/Chain Listen",
+  "Valve In",
+  "Threshold",
+  "Sidechain In",
+  "Attack",
+  "Bypass",
+  "High Cut",
+  "Low Cut",
+  "Release",
+  "Output Gain",
+  "Makeup Gain",
+  "Auto Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Peak",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "S/Chain Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Valve In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "High Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

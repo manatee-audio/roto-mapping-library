@@ -1,0 +1,131 @@
+{
+ "format": "AU",
+ "name": "JJP-Strings-Keys (s)",
+ "shown": [
+  "Type",
+  "Sensitivity 1",
+  "Sensitivity 2",
+  "Lows",
+  "Highs",
+  "Compress",
+  "Main",
+  "Main Mute",
+  "Space",
+  "Space Mute",
+  "Doubler",
+  "Doubler Mute",
+  "Presence",
+  "Presence Mute",
+  "Girth",
+  "Girth Mute",
+  "Master",
+  "Meter Switch"
+ ],
+ "parameters": [
+  {
+   "title": "Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lows",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highs",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Doubler",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Doubler Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Girth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Girth Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Switch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Clip",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

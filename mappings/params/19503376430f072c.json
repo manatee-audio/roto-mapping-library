@@ -1,0 +1,209 @@
+{
+ "format": "AU",
+ "name": "bx_masterdesk Classic",
+ "shown": [
+  "Power",
+  "Preset Bank",
+  "Monitoring",
+  "Volume",
+  "Stereo Enhance",
+  "Foundation",
+  "THD",
+  "Output Trim",
+  "Tone Adjust",
+  "Tone Mode",
+  "TMT Compressor Mode"
+ ],
+ "parameters": [
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Preset Bank",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitoring",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Enhance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Foundation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "THD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Adjust",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TMT Compressor Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

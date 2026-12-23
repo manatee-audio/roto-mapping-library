@@ -1,0 +1,143 @@
+{
+ "format": "AU",
+ "name": "Lofi Space (s)",
+ "shown": [
+  "Echo Bypass",
+  "Reverb Bypass",
+  "Echo Time MS",
+  "Echo Time BPM",
+  "Sync Type",
+  "BPM",
+  "Echo Feedback",
+  "Ping Pong",
+  "Echo Level",
+  "Reverb Type",
+  "Reverb Level",
+  "Space Mix",
+  "LP",
+  "HP",
+  "Mono"
+ ],
+ "parameters": [
+  {
+   "title": "Echo Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Time MS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Time BPM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BPM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ping Pong",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mono",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync Type BPM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync Type BPM Host",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync Type BPM MS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ping Pong On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ping Pong Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Length",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Type Spring",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Type Plate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space MixLock",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

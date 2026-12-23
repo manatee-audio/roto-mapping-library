@@ -1,0 +1,68 @@
+{
+ "format": "AU",
+ "name": "CORAL2COMPZL x64",
+ "shown": [
+  "Attack",
+  "Release",
+  "Threshold",
+  "Detector",
+  "SHMOD",
+  "MakeUp",
+  "Dry/Wet",
+  "Reserved",
+  "Reserved",
+  "Reserved"
+ ],
+ "parameters": [
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Detector",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SHMOD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MakeUp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

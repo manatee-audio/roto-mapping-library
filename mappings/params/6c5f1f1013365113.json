@@ -1,0 +1,319 @@
+{
+ "format": "VST",
+ "name": "MPEQ-1",
+ "shown": [
+  "HF Sat Type",
+  "HMF Sat Type",
+  "LF Sat Type",
+  "hmf sat power",
+  "Link Gains",
+  "LMF Sat Type",
+  "lmf sat power",
+  "HF Sat Drive",
+  "hf sat power",
+  "LF Sat Drive",
+  "LP In/Out",
+  "HF Freq",
+  "LPF Q",
+  "Neural Model",
+  "Power",
+  "LPF Freq",
+  "HP In/Out",
+  "HPF Q",
+  "LMF Sat Drive",
+  "HF Shape",
+  "HMF In/Out",
+  "LMF Gain",
+  "lf sat power",
+  "HF Gain",
+  "HMF Shape",
+  "HMF Freq",
+  "LMF In/Out",
+  "HF In/Out",
+  "LMF Boost Cut Notch",
+  "HMF Gain",
+  "HMF Q",
+  "LF Boost Cut Notch",
+  "Distortion Master",
+  "HF Q",
+  "Input Gain",
+  "LMF Shape",
+  "HMF Sat Drive",
+  "LMF Freq",
+  "HPF Freq",
+  "LF Shape",
+  "HF Boost Cut Notch",
+  "EQ In/Out",
+  "LF In/Out",
+  "LF Gain",
+  "Output Gain",
+  "LMF Q",
+  "LF Freq",
+  "Saturation Panel Visibility",
+  "HMF Boost Cut Notch",
+  "LF Q",
+  "Phase Invert"
+ ],
+ "parameters": [
+  {
+   "title": "HF Sat Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Sat Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Sat Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "hmf sat power",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Link Gains",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "LMF Sat Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "lmf sat power",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "HF Sat Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "hf sat power",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "LF Sat Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP In/Out",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "HF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Neural Model",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "LPF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP In/Out",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "HPF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Sat Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF In/Out",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "LMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "lf sat power",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF In/Out",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "HF In/Out",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "LMF Boost Cut Notch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Boost Cut Notch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distortion Master",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "HF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Sat Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Boost Cut Notch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ In/Out",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "LF In/Out",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "LF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturation Panel Visibility",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "HMF Boost Cut Notch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Invert",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

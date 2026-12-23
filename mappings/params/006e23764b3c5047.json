@@ -1,0 +1,140 @@
+{
+ "format": "AU",
+ "name": "MIDNIGHTZL x64",
+ "shown": [
+  "Threshold",
+  "Attack",
+  "Release",
+  "Makeup",
+  "Attack_hold",
+  "Release_hold",
+  "Stereo_link",
+  "SHMOD",
+  "reserved",
+  "reserved",
+  "HPF",
+  "Ratio",
+  "Power",
+  "Mid/Side",
+  "Morph",
+  "Input trim",
+  "Dry/Wet",
+  "Output",
+  "Compressor on/off",
+  "Preamp on/off",
+  "Ultra on/off",
+  "Preamp trim"
+ ],
+ "parameters": [
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack_hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release_hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo_link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SHMOD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid/Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Morph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor on/off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Preamp on/off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ultra on/off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Preamp trim",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "pureLevel",
+ "shown": [
+  "Bypass On/Off",
+  "Intensity",
+  "Learning On/Off",
+  "Speed",
+  "Target Level dB"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Intensity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Learning On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Target Level dB",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

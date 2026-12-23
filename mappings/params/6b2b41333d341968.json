@@ -1,0 +1,97 @@
+{
+ "format": "VST",
+ "name": "ANINA",
+ "shown": [
+  "Amount",
+  "Attack",
+  "Release",
+  "Freeze",
+  "Sidechain",
+  "Delta",
+  "Blocksize",
+  "Tilt Amount",
+  "Gain In",
+  "Gain Out",
+  "Toggle Overlay",
+  "Low Cut",
+  "High Cut",
+  "Gate Amount"
+ ],
+ "parameters": [
+  {
+   "title": "Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freeze",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delta",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Blocksize",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tilt Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Toggle Overlay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

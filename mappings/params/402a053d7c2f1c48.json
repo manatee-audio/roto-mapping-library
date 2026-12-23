@@ -1,0 +1,20 @@
+{
+ "format": "AU",
+ "name": "Magic Switch",
+ "shown": [
+  "Mix",
+  "Magic"
+ ],
+ "parameters": [
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Magic",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

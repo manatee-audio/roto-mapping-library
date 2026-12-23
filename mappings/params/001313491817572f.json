@@ -1,0 +1,110 @@
+{
+ "format": "AU",
+ "name": "UAD AKG BX 20",
+ "shown": [
+  "Input Sel",
+  "Tank Sel",
+  "Direct",
+  "Low Cut",
+  "Bass",
+  "Treble",
+  "Dry/Wet",
+  "Wet Solo",
+  "Predelay",
+  "Ch1 Dcy",
+  "Ch2 Dcy",
+  "Ch1 Vol",
+  "Ch2 Vol",
+  "Ch1 Pan",
+  "Ch2 Pan",
+  "Link",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input Sel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tank Sel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Direct",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Predelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1 Dcy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2 Dcy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1 Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2 Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1 Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2 Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

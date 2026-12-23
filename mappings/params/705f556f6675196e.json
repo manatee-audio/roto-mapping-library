@@ -1,0 +1,500 @@
+{
+ "format": "AU",
+ "name": "Abbey Road Vinyl (m)",
+ "shown": [
+  "Input",
+  "TG Desk",
+  "Generation",
+  "Turntable",
+  "Cartridge",
+  "Noise Level",
+  "Crackle Level",
+  "Clicks Gain",
+  "Clicks Density",
+  "Wow Rate",
+  "Wow Depth",
+  "Flutter Rate",
+  "Flutter Depth",
+  "Tone Arm Position",
+  "Phase Distortion On/Off",
+  "Phase Distortion Level",
+  "Phase Distortion LP",
+  "Phase Distortion HP",
+  "Length",
+  "Time Format",
+  "Stop/Play",
+  "Auto Resume",
+  "Input Drive",
+  "Output",
+  "Meter Selector",
+  "VU Cal L",
+  "VU Cal L 2"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TG Desk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Generation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Turntable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cartridge",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crackle Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clicks Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clicks Density",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flutter Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flutter Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Arm Position",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Distortion On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Distortion Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Distortion LP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Distortion HP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Length",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time Format",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stop/Play",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Resume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Selector",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Cal L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Cal L 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Turntable Mask 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Selector Patch L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Selector Patch R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input -18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input 18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise Level -Inf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise Level 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise Level 48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crackle Level -Inf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crackle Level 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crackle Level 48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clicks Gain Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clicks Gain 50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clicks Gain 100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clicks Density Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clicks Density 50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clicks Density 100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Technics Record",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Record Label",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Record Label Rotate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Arm Position Graphic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Arm Position Graphic Ligh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Turntable Mask 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow Rate Minus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow Rate Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow Rate Plus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow Depth Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow Depth 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow Depth 50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flutter Rate Minus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flutter Rate Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flutter Rate Plus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flutter Depth Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flutter Depth 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flutter Depth 50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Arm Position 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Arm Position 50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Arm Position 100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Distortion On/Off Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Distortion On/Off On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Distortion Level -48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Distortion Level 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Distortion Level 48",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Distortion LP 16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Distortion LP 20K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Distortion HP 16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Distortion HP 20K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Length Display",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time Format Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Drive 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Drive 50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Drive 100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output -18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output 18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Selector In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Selector Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Clip In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Clip In 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Clip Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Clip Out 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU L 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Load Failed Message Display",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Fog",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

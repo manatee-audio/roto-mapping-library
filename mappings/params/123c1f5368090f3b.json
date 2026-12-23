@@ -1,0 +1,387 @@
+{
+ "format": "AU",
+ "name": "Harrison 32Classic Channel Strip",
+ "shown": [
+  "Compressor Makeup",
+  "Gate Release",
+  "High-Pass Filter Freq",
+  "Gate Depth",
+  "Low-Pass Filter Freq",
+  "Compressor Release",
+  "Comp Emphasis Freq",
+  "Polarity",
+  "EQ Filters In",
+  "Compressor Threshold",
+  "Gate Hold",
+  "Gate Expander Mode",
+  "Bypass",
+  "Gate Hysteresis",
+  "Gate Threshold",
+  "Compressor Mode",
+  "Compressor Attack",
+  "Low Bell Mode",
+  "Output Trim",
+  "Routing",
+  "Input Trim",
+  "Saturator Drive",
+  "Gate SC Filter In",
+  "Gate Expander Ratio",
+  "Compressor In",
+  "Gate SC Filter Freq",
+  "Hi Freq",
+  "Hi-Mid Freq",
+  "Low-Mid Freq",
+  "Low Freq",
+  "Hi Gain",
+  "Hi-Mid Gain",
+  "Low-Mid Gain",
+  "Low Gain",
+  "Saturator In",
+  "EQ Bands In",
+  "Gate Attack",
+  "Equalizer In",
+  "Hi Bell Mode",
+  "Gate In",
+  "Gate Expander Knee",
+  "Compressor Ratio",
+  "Comp Emphasis In",
+  "Pan",
+  "Width",
+  "Compressor Mix",
+  "Fader Level",
+  "Gate SC Source",
+  "GroupSense",
+  "Compressor Auto Make-up",
+  "Dynamics In",
+  "Width Frequency",
+  "Width Mode",
+  "Comp SC Source"
+ ],
+ "parameters": [
+  {
+   "title": "Compressor Makeup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High-Pass Filter Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Unused",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low-Pass Filter Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Emphasis Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Polarity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Filters In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Expander Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Gate Hysteresis",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Bell Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Routing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturator Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Equalizer Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate SC Filter In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate SC Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Expander Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate SC Filter Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi-Mid Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low-Mid Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi-Mid Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low-Mid Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturator In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Bands In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Equalizer In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Bell Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Expander Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Emphasis In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Reduction Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Input Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Input Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Reduction Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Fader Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate SC Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GroupSense",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Auto Make-up",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp SC Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp SC Source",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "format": "AU",
+ "name": "pureEQ",
+ "shown": [
+  "Balance",
+  "Dynamic",
+  "Bypass On/Off",
+  "Learning On/Off",
+  "Profile",
+  "Lower Frequency",
+  "Style",
+  "Upper Frequency"
+ ],
+ "parameters": [
+  {
+   "title": "Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Learning On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Profile",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lower Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Style",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Upper Frequency",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

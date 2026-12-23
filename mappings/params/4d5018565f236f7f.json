@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "kHs Gate",
+ "shown": [
+  "Attack",
+  "Hold",
+  "Release",
+  "Threshold",
+  "Tolerance",
+  "Range",
+  "Look-ahead",
+  "Flip",
+  "Enabled"
+ ],
+ "parameters": [
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tolerance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Look-ahead",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

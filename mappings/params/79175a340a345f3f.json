@@ -1,0 +1,86 @@
+{
+ "format": "AU",
+ "name": "Ozone 11 Vintage Limiter",
+ "shown": [
+  "GAIN: Input L (Locked)",
+  "GAIN: Input L (Unlocked)",
+  "GAIN: Input R (Unlocked)",
+  "GAIN: Output L (Locked)",
+  "GAIN: Output L (Unlocked)",
+  "GAIN: Output R (Unlocked)",
+  "Global Bypass",
+  "VLIM: Bypass",
+  "VLIM: Tube Type",
+  "VLIM: Threshold",
+  "VLIM: Ceiling",
+  "VLIM: Link Threshold and Ceiling",
+  "VLIM: Character"
+ ],
+ "parameters": [
+  {
+   "title": "GAIN: Input L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VLIM: Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VLIM: Tube Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VLIM: Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VLIM: Ceiling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VLIM: Link Threshold and Ceiling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VLIM: Character",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

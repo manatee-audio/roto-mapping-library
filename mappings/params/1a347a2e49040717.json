@@ -1,0 +1,32 @@
+{
+ "format": "AU",
+ "name": "Pitch Drift",
+ "shown": [
+  "Power",
+  "Speed",
+  "Amount",
+  "Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "format": "AU",
+ "name": "MV2 (m)",
+ "shown": [
+  "Low Level",
+  "High Level",
+  "Output Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Low Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LLVU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HLVU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Mono",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

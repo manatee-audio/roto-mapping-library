@@ -1,0 +1,26 @@
+{
+ "format": "AU",
+ "name": "kHs Haas",
+ "shown": [
+  "Enabled",
+  "Channel",
+  "Delay"
+ ],
+ "parameters": [
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

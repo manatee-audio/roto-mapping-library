@@ -1,0 +1,386 @@
+{
+ "format": "AU",
+ "name": "MO-TT",
+ "shown": [
+  "Bypass",
+  "Amount",
+  "Timings",
+  "Input Gain",
+  "Output Gain",
+  "Timings Style",
+  "Peak / RMS Mode",
+  "Soft Knee",
+  "Clip",
+  "Low End Gain",
+  "High End Gain",
+  "Low Tone",
+  "High Tone",
+  "Slope",
+  "Low End Frequency",
+  "Low Mid Frequency",
+  "Mid High Frequency",
+  "High End Frequency",
+  "Low State",
+  "Low Solo",
+  "Low Sidechain Input",
+  "Low Sidechain Filtering",
+  "Low Amount",
+  "Low Input Gain",
+  "Low Stereo Link",
+  "Low Clip",
+  "Low Downward Threshold",
+  "Low Downward Ratio",
+  "Low Upward Threshold",
+  "Low Upward Ratio",
+  "Low Attack",
+  "Low Release",
+  "Low Output Gain",
+  "Mid State",
+  "Mid Solo",
+  "Mid Sidechain Input",
+  "Mid Sidechain Filtering",
+  "Mid Amount",
+  "Mid Input Gain",
+  "Mid Stereo Link",
+  "Mid Clip",
+  "Mid Downward Threshold",
+  "Mid Downward Ratio",
+  "Mid Upward Threshold",
+  "Mid Upward Ratio",
+  "Mid Attack",
+  "Mid Release",
+  "Mid Output Gain",
+  "High State",
+  "High Solo",
+  "High Sidechain Input",
+  "High Sidechain Filtering",
+  "High Amount",
+  "High Input Gain",
+  "High Stereo Link",
+  "High Clip",
+  "High Downward Threshold",
+  "High Downward Ratio",
+  "High Upward Threshold",
+  "High Upward Ratio",
+  "High Attack",
+  "High Release",
+  "High Output Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Timings",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Timings Style",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Peak / RMS Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Soft Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low End Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High End Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low End Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Mid Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid High Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High End Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Sidechain Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Sidechain Filtering",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Stereo Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Downward Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Downward Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Upward Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Upward Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Sidechain Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Sidechain Filtering",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Stereo Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Downward Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Downward Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Upward Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Upward Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Sidechain Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Sidechain Filtering",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Stereo Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Downward Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Downward Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Upward Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Upward Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

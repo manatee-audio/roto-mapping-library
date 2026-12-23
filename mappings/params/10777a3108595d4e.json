@@ -1,0 +1,54 @@
+{
+ "format": "AU",
+ "name": "Harrison Vocal Intensity Processor",
+ "shown": [
+  "Voice Intensity",
+  "Bypass",
+  "High-Pass Filter Bump",
+  "High-Pass Filter Frequency",
+  "Low-Pass Filter Frequency",
+  "Bright Boost"
+ ],
+ "parameters": [
+  {
+   "title": "Voice Intensity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Momentary Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "High-Pass Filter Bump",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High-Pass Filter Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Leveler Reduction Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low-Pass Filter Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bright Boost",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,497 @@
+{
+ "format": "AU",
+ "name": "Harrison Vocal Flow",
+ "shown": [
+  "Delay Output Level",
+  "Reverb In",
+  "Routing",
+  "Chorus Detune",
+  "Delay High-Pass Frequency",
+  "Equalizer In",
+  "Master Input Trim",
+  "Vocal Character In",
+  "De-Esser Attack",
+  "Polarity",
+  "Reverb Output Level",
+  "De-Esser Ess Frequency",
+  "De-Esser Hi Solo",
+  "De-Esser Ess Depth",
+  "Bypass",
+  "EQ Bands In",
+  "Vocal Character Output Trim",
+  "De-Esser Hi Frequency",
+  "Reverb Low-Pass Frequency",
+  "Chorus In",
+  "Chorus Output Trim",
+  "De-Esser Output Trim",
+  "De-Esser Threshold",
+  "Leveler Output Trim",
+  "Vocal Character Body Frequency",
+  "Vocal Character Body Gain",
+  "Vocal Character Body Q",
+  "EQ Output Trim",
+  "Delay Time",
+  "EQ Low Band Bell/Shelf Mode",
+  "De-Esser In",
+  "EQ Low-Pass Frequency",
+  "Master Output Trim",
+  "Vocal Character Body Shape",
+  "Vocal Character Clarity Shape",
+  "Vocal Character Body In",
+  "Leveler Attack",
+  "Leveler Threshold",
+  "Reverb High-Pass Frequency",
+  "Vocal Character Clarity Frequency",
+  "Vocal Character Clarity Gain",
+  "Delay In",
+  "Leveler In",
+  "Delay Low-Pass Frequency",
+  "De-Esser Ess Solo",
+  "EQ Hi Band Bell/Shelf Mode",
+  "De-Esser Hi Depth",
+  "Vocal Character Clarity In",
+  "Reverb Damping",
+  "Chorus Mix",
+  "Vocal Character Clarity Q",
+  "EQ High-Pass Frequency",
+  "EQ Low Band Frequency",
+  "EQ Low-Mid Band Frequency",
+  "EQ Hi-Mid Band Frequency",
+  "EQ Hi Band Frequency",
+  "Delay Feedback",
+  "EQ Low Band Gain",
+  "EQ Low-Mid Band Gain",
+  "EQ Hi-Mid Band Gain",
+  "EQ Hi Band Gain",
+  "Chorus Delay",
+  "EQ Filters In",
+  "Reverb Room Size"
+ ],
+ "parameters": [
+  {
+   "title": "Delay Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Router Listen 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Router Listen 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Router Listen 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Router Listen 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Router Listen 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Router Listen 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Router Listen 7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Router Listen 8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Momentary Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Routing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus Detune",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay High-Pass Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Equalizer In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vocal Character In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Polarity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Ess Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Hi Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Reduction Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Leveler Input Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Ess Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Ess Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "EQ Bands In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vocal Character Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vocal Character Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Hi Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Low-Pass Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Leveler Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Leveler Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vocal Character Body Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vocal Character Body Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vocal Character Body Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Leveler Reduction Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Equalizer Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low Band Bell/Shelf Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low-Pass Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vocal Character Body Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vocal Character Clarity Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vocal Character Body In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Leveler Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Leveler Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb High-Pass Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Input Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vocal Character Clarity Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vocal Character Clarity Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Leveler In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Low-Pass Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Ess Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi Band Bell/Shelf Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Hi Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vocal Character Clarity In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Damping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vocal Character Clarity Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ High-Pass Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low Band Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low-Mid Band Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi-Mid Band Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi Band Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low Band Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low-Mid Band Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi-Mid Band Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi Band Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Filters In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Room Size",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

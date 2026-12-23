@@ -1,0 +1,278 @@
+{
+ "format": "AU",
+ "name": "UAD Neve 88RS",
+ "shown": [
+  "Input Select",
+  "Line Gain",
+  "Mic Gain",
+  "Phase",
+  "Pad",
+  "LP Enable",
+  "LP Freq",
+  "HP Enable",
+  "HP Freq",
+  "Gate Enable",
+  "G/E Hyst",
+  "G/E THR",
+  "G/E -40dB",
+  "G/E RGE",
+  "G/E FAST",
+  "G/E REL",
+  "L/C Enable",
+  "L/C Gain",
+  "L/C HARD",
+  "L/C THR",
+  "L/C -20dB",
+  "L/C RAT",
+  "L/C FAST",
+  "L/C REL",
+  "SC-EQ",
+  "SC-Link",
+  "EQ Enable",
+  "HF Gain",
+  "HF Freq",
+  "HF Shelf",
+  "HF Hi-Q",
+  "HMF Gain",
+  "HMF Freq",
+  "HMF Q",
+  "LMF Gain",
+  "LMF Freq",
+  "LMF Q",
+  "LF Gain",
+  "LF Freq",
+  "LF Shelf",
+  "LF HI-Q",
+  "PRE-DYN",
+  "Level",
+  "Output",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Line Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pad",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "G/E Hyst",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "G/E THR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "G/E -40dB",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "G/E RGE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "G/E FAST",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "G/E REL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/C Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/C Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/C HARD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/C THR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/C -20dB",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/C RAT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/C FAST",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/C REL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC-EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC-Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Hi-Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF HI-Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PRE-DYN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

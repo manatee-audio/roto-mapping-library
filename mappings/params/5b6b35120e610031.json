@@ -1,0 +1,158 @@
+{
+ "format": "AU",
+ "name": "LIFT4-MASTZL x64",
+ "shown": [
+  "Hi shelf",
+  "Threshold",
+  "Input",
+  "Output",
+  "Saturation",
+  "Clipper",
+  "Lo shelf",
+  "Make up",
+  "Reserved",
+  "Reserved",
+  "Reserved",
+  "Reserved",
+  "Reserved",
+  "Hi Shelf Freq",
+  "Comp Mode",
+  "Lo shelf freq",
+  "Reserved",
+  "Routing",
+  "Saturation Off On",
+  "Clipper Off On",
+  "Reserved",
+  "Clipper Mode",
+  "Side Amount",
+  "HP Filter",
+  "LP Filter"
+ ],
+ "parameters": [
+  {
+   "title": "Hi shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clipper",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Make up",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Shelf Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo shelf freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Routing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturation Off On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clipper Off On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clipper Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Side Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP Filter",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

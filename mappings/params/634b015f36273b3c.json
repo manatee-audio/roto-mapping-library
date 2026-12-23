@@ -1,0 +1,79 @@
+{
+ "format": "VST",
+ "name": "SSL Native Bus Compressor 2",
+ "shown": [
+  "External S/C",
+  "Oversampling",
+  "Threshold",
+  "Makeup Gain",
+  "Attack",
+  "Release",
+  "Ratio",
+  "Sidechain HPF",
+  "Dry/Wet Mix",
+  "Mix Lock",
+  "GroupSense"
+ ],
+ "parameters": [
+  {
+   "title": "External S/C",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Oversampling",
+   "stepCount": 2,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 6,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 6,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 6,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain HPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix Lock",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Comp Bypass",
+   "stepCount": 1,
+   "bypass": true
+  },
+  {
+   "title": "GroupSense",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

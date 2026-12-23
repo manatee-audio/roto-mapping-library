@@ -1,0 +1,242 @@
+{
+ "format": "AU",
+ "name": "SSL Guitarstrip",
+ "shown": [
+  "EQ",
+  "Drive",
+  "Compressor Mode",
+  "Mid Frequency",
+  "All-Pass Order",
+  "Compressor Threshold",
+  "Low Gain",
+  "Drive Model",
+  "Mono Listen",
+  "Phase Correction",
+  "Mid Gain",
+  "Guitar Edge",
+  "Drive Mix",
+  "Guitar Pre-Amp",
+  "EQ Pre-Post",
+  "Phase Invert",
+  "Output Mix",
+  "Output Gain",
+  "All-Pass Frequency",
+  "Delay Amount",
+  "Delay In",
+  "Align Mode",
+  "Guitar Boost",
+  "Guitar Drive",
+  "Guitar Punch",
+  "All-Pass Q",
+  "Input Gain",
+  "High Gain",
+  "Low-Pass Filter",
+  "Compressor Auto Gain",
+  "Bass Drive",
+  "Bass Punch",
+  "Bass Shape",
+  "All-Pass In",
+  "Compressor",
+  "High-Pass Filter",
+  "Compressor Mix",
+  "Side-Chain Listen",
+  "Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "All-Pass Order",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive Model",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mono Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Correction",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Guitar Edge",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Guitar Pre-Amp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Pre-Post",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Invert",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "All-Pass Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Align Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Guitar Boost",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Guitar Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Guitar Punch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "All-Pass Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low-Pass Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Auto Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Punch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "All-Pass In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High-Pass Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Side-Chain Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  }
+ ]
+}

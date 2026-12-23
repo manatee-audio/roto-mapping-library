@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "UAD Teletronix LA-2",
+ "shown": [
+  "Peak Reduct",
+  "Gain",
+  "Emphasis",
+  "Meter",
+  "Mix",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Peak Reduct",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Emphasis",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

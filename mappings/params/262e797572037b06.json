@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "UAD Tube-Tech CL 1B",
+ "shown": [
+  "Gain",
+  "Ratio",
+  "Threshold",
+  "Meter",
+  "Attack",
+  "Release",
+  "Select Attack Release",
+  "Sidechain",
+  "Mode"
+ ],
+ "parameters": [
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select Attack Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

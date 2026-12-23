@@ -1,0 +1,175 @@
+{
+ "format": "AU",
+ "name": "Harrison Tremolo Panner",
+ "shown": [
+  "BPM",
+  "Mix",
+  "Sync Mode",
+  "LFO Phase",
+  "Beat Division",
+  "LFO Step 10",
+  "LFO Step 11",
+  "LFO Step 12",
+  "LFO Step 13",
+  "LFO Step 14",
+  "LFO Step 15",
+  "LFO Step 16",
+  "LFO Step 1",
+  "LFO Step 2",
+  "LFO Step 3",
+  "LFO Step 4",
+  "LFO Step 5",
+  "LFO Step 6",
+  "LFO Step 7",
+  "LFO Step 8",
+  "LFO Step 9",
+  "LFO Bias",
+  "LFO Type",
+  "Bypass",
+  "Num LFO Steps",
+  "Filter Mode",
+  "Stereo Width/Offset"
+ ],
+ "parameters": [
+  {
+   "title": "BPM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beat Division",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Momentary Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Bias",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Num LFO Steps",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Width/Offset",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

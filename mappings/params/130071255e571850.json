@@ -1,0 +1,88 @@
+{
+ "format": "AU",
+ "name": "Harrison De-Esser",
+ "shown": [
+  "Hi Frequency",
+  "Hi Solo",
+  "Ess Depth",
+  "Bypass",
+  "Hi In",
+  "Ess Threshold",
+  "Ess Solo",
+  "Hi Depth",
+  "Ess Frequency",
+  "Attack"
+ ],
+ "parameters": [
+  {
+   "title": "Hi Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Momentary Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reduction Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ess Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ess Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Hi In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ess Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ess Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ess Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

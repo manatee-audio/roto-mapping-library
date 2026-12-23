@@ -1,0 +1,284 @@
+{
+ "format": "AU",
+ "name": "Minitaur Editor",
+ "shown": [
+  "VolumeEGAttack",
+  "VolumeEGDecay",
+  "VolumeEGSustain",
+  "VolumeEGRelease",
+  "FilterEGAttack",
+  "FilterEGDecay",
+  "FilterEGSustain",
+  "FilterEGRelease",
+  "VCO1Level",
+  "VCO2Level",
+  "VCO1Waveform",
+  "VCO2Waveform",
+  "VCO2Frequency",
+  "VCO2BeatFrequency",
+  "VCO2hardSync",
+  "VCOReset",
+  "FilterCutoffFreq",
+  "FilterResonance",
+  "FilterEGAmount",
+  "FilterKBAmount",
+  "FilterVelocitySens",
+  "VolumeVelocitySens",
+  "TriggerMode",
+  "Release",
+  "KeyPriority",
+  "LfoShape",
+  "LFORate",
+  "LFOClockDivider",
+  "LFOMIDISync",
+  "LFOKBTrigger",
+  "FilterLFOAmount",
+  "PitchLFOAmount",
+  "BendUpAmount",
+  "BendDownAmount",
+  "Glide",
+  "LegatoGlide",
+  "GlideRate",
+  "GlideType",
+  "OutputLevel",
+  "ExtInputLevel",
+  "ModWheel",
+  "VCO2Only",
+  "VcaEgDelay",
+  "VcaEgHold",
+  "VcfEgDelay",
+  "VcfEgHold"
+ ],
+ "parameters": [
+  {
+   "title": "VolumeEGAttack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VolumeEGDecay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VolumeEGSustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VolumeEGRelease",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FilterEGAttack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FilterEGDecay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FilterEGSustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FilterEGRelease",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCO1Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCO2Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCO1Waveform",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCO2Waveform",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCO2Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCO2BeatFrequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCO2hardSync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOReset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FilterCutoffFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FilterResonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FilterEGAmount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FilterKBAmount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FilterVelocitySens",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VolumeVelocitySens",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TriggerMode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "KeyPriority",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LfoShape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFORate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFOClockDivider",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFOMIDISync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFOKBTrigger",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FilterLFOAmount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PitchLFOAmount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BendUpAmount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BendDownAmount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Glide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LegatoGlide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GlideRate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GlideType",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OutputLevel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ExtInputLevel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ModWheel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCO2Only",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VcaEgDelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VcaEgHold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VcfEgDelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VcfEgHold",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

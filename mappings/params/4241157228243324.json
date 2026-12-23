@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "kHs Ladder Filter",
+ "shown": [
+  "Cutoff",
+  "Resonance",
+  "Drive",
+  "Bias",
+  "Topology",
+  "Saturate",
+  "Enabled"
+ ],
+ "parameters": [
+  {
+   "title": "Cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bias",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Topology",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

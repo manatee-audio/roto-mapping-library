@@ -1,0 +1,97 @@
+{
+ "format": "AU",
+ "name": "UADx Ruby 63 Top Boost Amp",
+ "shown": [
+  "Input",
+  "Channel",
+  "Volume",
+  "Treble",
+  "Bass",
+  "Cut",
+  "Vib-Trem Enable",
+  "Speed",
+  "Vib-Trem",
+  "Boost Enable",
+  "Boost Amount",
+  "Room",
+  "Output",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vib-Trem Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vib-Trem",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Boost Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Boost Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cab and Mic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Room",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

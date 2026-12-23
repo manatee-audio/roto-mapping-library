@@ -1,0 +1,92 @@
+{
+ "format": "AU",
+ "name": "UADx Hitsville Reverb Chambers",
+ "shown": [
+  "Chamber",
+  "Dist 2648",
+  "Dist 2644",
+  "Speakers",
+  "Microphones",
+  "Width",
+  "Mono",
+  "Predelay",
+  "Low",
+  "High",
+  "Decay",
+  "Mix",
+  "Wet Solo",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Chamber",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dist 2648",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dist 2644",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Microphones",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mono",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Predelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

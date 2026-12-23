@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "Burier",
+ "shown": [
+  "Mix",
+  "Link",
+  "Low-Cut",
+  "Output",
+  "Master Bypass",
+  "Hi-Cut",
+  "Bury"
+ ],
+ "parameters": [
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low-Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi-Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bury",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "format": "AU",
+ "name": "Ozone Imager 2",
+ "shown": [
+  "Global Bypass",
+  "Enable Stereoize",
+  "Stereoize Amt",
+  "Width"
+ ],
+ "parameters": [
+  {
+   "title": "Global Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable Stereoize",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereoize Amt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "format": "AU",
+ "name": "UADx Vibe Analog Machines",
+ "shown": [
+  "Power",
+  "Output Trim",
+  "Param 1",
+  "Param 2"
+ ],
+ "parameters": [
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Machine",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Param 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Param 2",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

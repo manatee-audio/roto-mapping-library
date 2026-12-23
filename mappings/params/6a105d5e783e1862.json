@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "UAD Precision Maximizer",
+ "shown": [
+  "Input",
+  "Shape",
+  "Mix",
+  "Output",
+  "Bands",
+  "Limit",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bands",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

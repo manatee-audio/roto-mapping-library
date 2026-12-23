@@ -1,0 +1,98 @@
+{
+ "format": "AU",
+ "name": "smartLimit",
+ "shown": [
+  "Limit",
+  "Gain",
+  "Saturation",
+  "Reference Loudness",
+  "Bass Control",
+  "Release",
+  "Out Gain",
+  "Attack",
+  "Channel Link",
+  "Bypass On/Off",
+  "Learning On/Off",
+  "Style",
+  "Balance",
+  "Profile",
+  "True Peak Limiting Enabled"
+ ],
+ "parameters": [
+  {
+   "title": "Limit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reference Loudness",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Control",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Learning On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Style",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Profile",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "True Peak Limiting Enabled",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

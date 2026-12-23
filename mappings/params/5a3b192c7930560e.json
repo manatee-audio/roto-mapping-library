@@ -1,0 +1,117 @@
+{
+ "format": "AU",
+ "name": "Pro-L",
+ "shown": [
+  "Gain",
+  "Style",
+  "Lookahead",
+  "Attack",
+  "Release",
+  "Stereo Link: Transients",
+  "Stereo Link: Release",
+  "Oversampling",
+  "Dithering",
+  "Noise Shaping",
+  "Bypass",
+  "Output Level",
+  "Lock Output",
+  "Receive Midi"
+ ],
+ "parameters": [
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Style",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lookahead",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Link: Transients",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Link: Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oversampling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dithering",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise Shaping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lock Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Receive Midi",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Interface: Meter Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Interface: Show Advanced",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Interface: Show Display",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Interface: Show Meters",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Interface: Show Inter-Sample Peaks",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

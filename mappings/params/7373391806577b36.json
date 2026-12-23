@@ -1,0 +1,32 @@
+{
+ "format": "AU",
+ "name": "kHs Stereo",
+ "shown": [
+  "Enabled",
+  "Width",
+  "Pan",
+  "Mid"
+ ],
+ "parameters": [
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

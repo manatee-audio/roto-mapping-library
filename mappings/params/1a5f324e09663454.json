@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "ERA 6 Voice AutoEQ",
+ "shown": [
+  "On/Off",
+  "Tonal Blending Triangle x",
+  "Tonal Blending Triangle y",
+  "Output Gain",
+  "Intensity"
+ ],
+ "parameters": [
+  {
+   "title": "On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tonal Blending Triangle x",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tonal Blending Triangle y",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Intensity",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "format": "AU",
+ "name": "Scheps Parallel Particles (s)",
+ "shown": [
+  "Input",
+  "Bite",
+  "Bite On/Off",
+  "Thick",
+  "Thick On/Off",
+  "Air",
+  "Air On/Off",
+  "Sub",
+  "Sub On/Off",
+  "Sub Freq",
+  "Output"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bite",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bite On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Thick",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Thick On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Air",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Air On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sub",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sub On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sub Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pool Output Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Climbing Glow Output Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sub On/Off BG",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity LED",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bite Leds",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bite Leds Dimmed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bite Ladder Dull",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Thick Leds",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Thick Leds Dimmed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Thick Ladder Dull",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Air Leds",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Air Leds Dimmed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Air Ladder Dull",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sub Leds",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sub Leds Dimmed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sub Ladder Dull",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IO Link L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IO Link R",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

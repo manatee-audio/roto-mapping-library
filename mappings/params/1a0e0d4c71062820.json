@@ -1,0 +1,290 @@
+{
+ "format": "AU",
+ "name": "SSL 360 Link",
+ "shown": [
+  "EQ Type",
+  "Pan",
+  "EQ In",
+  "Linkable Fader Level",
+  "Comp Fast Attack",
+  "Gate Threshold",
+  "Width",
+  "High Pass Filter",
+  "Comp Release",
+  "Comp Mix",
+  "Saturation Amount",
+  "LF Type",
+  "LF Freq",
+  "LF Gain",
+  "Comp Ratio",
+  "Comp Threshold",
+  "Gate Range",
+  "Gate Hold",
+  "Gate Release",
+  "Output Trim",
+  "LMF Q",
+  "HMF Freq",
+  "HMF Gain",
+  "LMF Freq",
+  "LMF Gain",
+  "GroupSense",
+  "HF Type",
+  "HF Freq",
+  "HF Gain",
+  "Gate Expander",
+  "Gate Attack",
+  "HMF Q",
+  "Low Pass Filter",
+  "Listen",
+  "Input Trim",
+  "Fader Level",
+  "Comp Peak",
+  "Dynamics In",
+  "Quick Access 1",
+  "Quick Access 2",
+  "Quick Access 3",
+  "Quick Access 4",
+  "Quick Access 5",
+  "Quick Access 6",
+  "Saturation In",
+  "Bypass",
+  "Phase"
+ ],
+ "parameters": [
+  {
+   "title": "EQ Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Linkable Fader Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Fast Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Pass Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturation Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GroupSense",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Expander",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Pass Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Fader Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Peak",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Quick Access 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Quick Access 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Quick Access 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Quick Access 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Quick Access 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Quick Access 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturation In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "format": "AU",
+ "name": "Harrison DeNoiser",
+ "shown": [
+  "Band 3 Depth",
+  "Threshold",
+  "Band 1 Depth",
+  "Band 6 Depth",
+  "Band 4 Depth",
+  "DeNoise Range",
+  "Signal-to-Noise Ratio",
+  "Band 2 Depth",
+  "Band 5 Depth",
+  "Bypass",
+  "Band 1 In",
+  "Band 2 In",
+  "Band 3 In",
+  "Band 4 In",
+  "Band 5 In",
+  "Band 6 In"
+ ],
+ "parameters": [
+  {
+   "title": "Band 3 Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeNoise Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Signal-to-Noise Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Band 1 In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 In",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

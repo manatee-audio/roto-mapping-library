@@ -1,0 +1,92 @@
+{
+ "format": "AU",
+ "name": "VBC FG-MU",
+ "shown": [
+  "Release Left",
+  "Mix",
+  "Make-Up Gain Right",
+  "Input Gain Right",
+  "Input Gain Left",
+  "Threshold Left",
+  "Attack Left",
+  "Threshold Right",
+  "Release Right",
+  "Make-Up Gain Left",
+  "Bypass",
+  "Attack Right",
+  "HPF Right",
+  "HPF Left"
+ ],
+ "parameters": [
+  {
+   "title": "Release Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Make-Up Gain Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Make-Up Gain Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Attack Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPF Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPF Left",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

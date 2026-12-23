@@ -1,0 +1,70 @@
+{
+ "format": "AU",
+ "name": "bx_subfilter",
+ "shown": [
+  "Bypass",
+  "Setting",
+  "Input Gain",
+  "Output Gain",
+  "Resonance",
+  "Tight Punch Filter",
+  "Low End"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Setting",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tight Punch Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low End",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Right Input Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Right Output Level",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

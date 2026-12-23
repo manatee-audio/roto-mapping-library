@@ -1,0 +1,194 @@
+{
+ "format": "AU",
+ "name": "Cthulhu",
+ "shown": [
+  "Transpos",
+  "Swing",
+  "Gate",
+  "Pattern",
+  "Arp_No C",
+  "Arp_No C#",
+  "Arp_No D",
+  "Arp_No D#",
+  "Arp_No E",
+  "Arp_No F",
+  "Arp_No F#",
+  "Arp_No G",
+  "Arp_No G#",
+  "Arp_No A",
+  "Arp_No A#",
+  "Arp_No B",
+  "Chords ON",
+  "Arp ON",
+  "Rate P01",
+  "Rate P02",
+  "Rate P03",
+  "Rate P04",
+  "Rate P05",
+  "Rate P06",
+  "Rate P07",
+  "Rate P08",
+  "Rate P09",
+  "Rate P10",
+  "Rate P11",
+  "Rate P12",
+  "MIDILatch"
+ ],
+ "parameters": [
+  {
+   "title": "Transpos",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Swing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pattern",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Arp_No C",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Arp_No C#",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Arp_No D",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Arp_No D#",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Arp_No E",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Arp_No F",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Arp_No F#",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Arp_No G",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Arp_No G#",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Arp_No A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Arp_No A#",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Arp_No B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chords ON",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Arp ON",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate P01",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate P02",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate P03",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate P04",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate P05",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate P06",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate P07",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate P08",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate P09",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate P10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate P11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate P12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDILatch",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

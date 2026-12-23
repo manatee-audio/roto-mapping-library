@@ -1,0 +1,488 @@
+{
+ "format": "AU",
+ "name": "MIXROOM",
+ "shown": [
+  "Band 1 Q",
+  "Band 2 Q",
+  "Band 3 Q",
+  "Band 4 Q",
+  "Band 5 Q",
+  "Band 6 Q",
+  "Band 7 Q",
+  "Band 8 Q",
+  "Band 9 Q",
+  "Band 10 Q",
+  "Linear/Minimum Phase",
+  "Band 1 Mid/Side",
+  "Band 2 Mid/Side",
+  "Band 3 Mid/Side",
+  "Band 4 Mid/Side",
+  "Band 5 Mid/Side",
+  "Band 6 Mid/Side",
+  "Band 7 Mid/Side",
+  "Band 8 Mid/Side",
+  "Band 9 Mid/Side",
+  "Band 10 Mid/Side",
+  "Band 1 Gain",
+  "Band 2 Gain",
+  "Band 3 Gain",
+  "Band 4 Gain",
+  "Band 5 Gain",
+  "Band 6 Gain",
+  "Band 7 Gain",
+  "Band 8 Gain",
+  "Band 9 Gain",
+  "Band 10 Gain",
+  "MTM Bypass",
+  "Band 1 Frequency",
+  "Band 2 Frequency",
+  "Band 3 Frequency",
+  "Band 4 Frequency",
+  "Band 5 Frequency",
+  "Band 6 Frequency",
+  "Band 7 Frequency",
+  "Band 8 Frequency",
+  "Band 9 Frequency",
+  "Band 10 Frequency",
+  "Output Gain",
+  "Mix/Master Mode",
+  "Gain Scale"
+ ],
+ "parameters": [
+  {
+   "title": "Targets Ready",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Linear/Minimum Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Mid/Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Mid/Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Mid/Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Mid/Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Mid/Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Mid/Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Mid/Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Mid/Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Mid/Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Mid/Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MTM Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Active",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Active",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Active",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Active",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Active",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Active",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Active",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Active",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Active",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Active",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Current Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix/Master Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 High Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 High Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 High Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 High Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 High Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 High Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 High Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 High Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 High Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 High Shelf",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

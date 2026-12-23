@@ -1,0 +1,261 @@
+{
+ "format": "AU",
+ "name": "TDR Prism",
+ "shown": [
+  "Plot 0Offset",
+  "Plot 0Offset Active",
+  "Plot 1Offset",
+  "Plot 1Offset Active",
+  "Plot 2Offset",
+  "Plot 2Offset Active",
+  "Plot 3Offset",
+  "Plot 3Offset Active"
+ ],
+ "parameters": [
+  {
+   "title": "Analyzer Precision",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FFT Window Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analyzer Weighting",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auditory Masking",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analyzer Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 0 Visible",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 0 Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 0 Smoothing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 0 Decode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 0 Detection",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 0 Timing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 0 Style",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 0 Colour",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 0Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 0Offset Active",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 1 Visible",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 1 Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 1 Smoothing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 1 Decode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 1 Detection",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 1 Timing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 1 Style",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 1 Colour",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 1Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 1Offset Active",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 2 Visible",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 2 Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 2 Smoothing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 2 Decode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 2 Detection",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 2 Timing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 2 Style",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 2 Colour",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 2Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 2Offset Active",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 3 Visible",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 3 Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 3 Smoothing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 3 Decode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 3 Detection",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 3 Timing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 3 Style",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 3 Colour",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 3Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot 3Offset Active",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analyzer Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Generator Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analyzer Bandwidth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Invert Masking",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

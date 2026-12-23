@@ -1,0 +1,176 @@
+{
+ "format": "AU",
+ "name": "SALTZL x64",
+ "shown": [
+  "Mid/Side",
+  "Pan",
+  "HP",
+  "LF_Freq",
+  "MF_Freq",
+  "HF_Freq",
+  "LP",
+  "LS_Freq",
+  "reserved",
+  "reserved",
+  "LF_Q",
+  "MF_Q",
+  "HF_Q",
+  "HS_Freq",
+  "LS_Gain",
+  "LF_Gain",
+  "MF_Gain",
+  "HF_Gain",
+  "HS_Gain",
+  "Input_Trim",
+  "Output",
+  "HP_on/off",
+  "LP_on/off",
+  "LF_on/off",
+  "MF_on/off",
+  "HF_on/off",
+  "LS_on/off",
+  "HS_on/off"
+ ],
+ "parameters": [
+  {
+   "title": "Mid/Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF_Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF_Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF_Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LS_Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF_Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF_Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF_Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HS_Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LS_Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF_Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF_Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF_Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HS_Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input_Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP_on/off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP_on/off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF_on/off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF_on/off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF_on/off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LS_on/off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HS_on/off",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "format": "AU",
+ "name": "JJP-Vocals (m->s)",
+ "shown": [
+  "Type",
+  "Sensitivity",
+  "Lows",
+  "Highs",
+  "De-Esser",
+  "Compress",
+  "Main",
+  "Main Mute",
+  "Magic",
+  "Magic Mute",
+  "Space",
+  "Space Mute",
+  "Attack",
+  "Attack Mute",
+  "Attitude",
+  "Attitude Mute",
+  "Presence",
+  "Presence Mute",
+  "Master",
+  "Meter Switch"
+ ],
+ "parameters": [
+  {
+   "title": "Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lows",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highs",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Magic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Magic Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attitude",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attitude Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Switch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Clip",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

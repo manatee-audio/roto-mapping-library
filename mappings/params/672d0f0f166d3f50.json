@@ -1,0 +1,74 @@
+{
+ "format": "AU",
+ "name": "Waveform Compressor",
+ "shown": [
+  "Knee",
+  "Delta",
+  "Ratio",
+  "Digital/Opto",
+  "Sidechain",
+  "Bypass",
+  "Threshold",
+  "Attack",
+  "Release",
+  "High Pass",
+  "Makeup"
+ ],
+ "parameters": [
+  {
+   "title": "Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delta",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Digital/Opto",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Pass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

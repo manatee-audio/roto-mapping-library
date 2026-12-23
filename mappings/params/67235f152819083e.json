@@ -1,0 +1,74 @@
+{
+ "format": "AU",
+ "name": "UADx 610-B Preamp and EQ",
+ "shown": [
+  "Input Select",
+  "Input Pad",
+  "Input Gain",
+  "Polarity",
+  "Lo EQ Freq",
+  "Lo EQ Gain",
+  "Hi EQ Freq",
+  "Hi EQ Gain",
+  "Level",
+  "Output",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Pad",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Polarity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo EQ Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo EQ Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi EQ Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi EQ Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

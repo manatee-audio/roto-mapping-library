@@ -1,0 +1,513 @@
+{
+ "format": "AU",
+ "name": "Kramer Tape (s)",
+ "shown": [
+  "Record Level",
+  "Speed",
+  "Monitor",
+  "Bias",
+  "Flux",
+  "Wow and Flutter",
+  "Noise",
+  "Delay Time",
+  "Delay Level",
+  "Delay Type",
+  "Low Pass",
+  "Playback Level",
+  "VU Calibration",
+  "Meter",
+  "Link I/O"
+ ],
+ "parameters": [
+  {
+   "title": "Record Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bias",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flux",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow and Flutter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Pass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Playback Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Calibration",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link I/O",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reel 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reel 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Calibration 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reel Rotate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Record Level -18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Record Level -15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Record Level -12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Record Level -9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Record Level -6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Record Level -3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Record Level 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Record Level 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Record Level 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Record Level 9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Record Level 12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Record Level 15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Record Level 18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Playback Level -18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Playback Level -15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Playback Level -12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Playback Level -9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Playback Level -6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Playback Level -3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Playback Level 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Playback Level 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Playback Level 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Playback Level 9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Playback Level 12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Playback Level 15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Playback Level 18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Clip R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise 40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise 35",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise 30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise 25",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise 20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise 15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise 10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow 10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow 20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow 30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow 40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow 50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow 60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow 70",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow 80",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow 90",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow 100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SPEED_7_5Tips",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SPEED_15Tips",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BIAS_Nominal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BIAS_Overbias",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Select_Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Select_Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flux 150",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flux 185",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flux 250",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flux 370",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flux 520",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flux 640",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flux 1020",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time 15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time 7_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time 500",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Level Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Level 20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Level 40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Level 60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Level 80",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Level 100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Pass 200",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Pass 3500",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Pass 8000",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Pass 12000",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Pass 16000",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

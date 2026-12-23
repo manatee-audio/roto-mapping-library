@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "Clarity Vx (s)",
+ "shown": [
+  "Ambience / Voice",
+  "Reset Neural Network",
+  "Analysis",
+  "Output Width"
+ ],
+ "parameters": [
+  {
+   "title": "Ambience / Voice",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reset Neural Network",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analysis",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Network Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Network Type Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reset Request Arrow Animation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Load Message Display",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Eco_mark",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

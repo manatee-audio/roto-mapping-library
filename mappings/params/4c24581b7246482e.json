@@ -1,0 +1,26 @@
+{
+ "format": "AU",
+ "name": "Softube Model 84 Chorus",
+ "shown": [
+  "Chorus Mode",
+  "Mono/Stereo",
+  "Subsystem"
+ ],
+ "parameters": [
+  {
+   "title": "Chorus Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mono/Stereo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Subsystem",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

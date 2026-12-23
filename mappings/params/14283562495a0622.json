@@ -1,0 +1,74 @@
+{
+ "format": "AU",
+ "name": "SOUNDA x64",
+ "shown": [
+  "Dry/Wet",
+  "reserved",
+  "reserved",
+  "reserved",
+  "Input",
+  "Output",
+  "Force",
+  "reserved",
+  "reserved",
+  "reserved",
+  "Mix 11"
+ ],
+ "parameters": [
+  {
+   "title": "Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Force",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix 11",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

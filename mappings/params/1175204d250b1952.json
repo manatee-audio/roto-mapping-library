@@ -1,0 +1,68 @@
+{
+ "format": "AU",
+ "name": "RX 11 De-reverb",
+ "shown": [
+  "Tail length",
+  "Artifact smoothing",
+  "Reduction",
+  "Band strength low",
+  "Band strength low-mid",
+  "Band strength high-mid",
+  "Band strength high",
+  "Enhance dry signal",
+  "Output reverb only",
+  "Global bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Tail length",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Artifact smoothing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reduction",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band strength low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band strength low-mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band strength high-mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band strength high",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enhance dry signal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output reverb only",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

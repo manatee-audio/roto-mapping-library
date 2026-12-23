@@ -1,0 +1,116 @@
+{
+ "format": "AU",
+ "name": "UAD API 2500",
+ "shown": [
+  "Threshold",
+  "Attack",
+  "Ratio",
+  "Release",
+  "Release Vari",
+  "Knee",
+  "Thrust",
+  "Type",
+  "L/R Link",
+  "Link Shape",
+  "Comp In",
+  "Bypass",
+  "Gain Enable",
+  "Gain",
+  "VU Meter",
+  "Mix",
+  "Headroom",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release Vari",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Thrust",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/R Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Gain Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Headroom",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

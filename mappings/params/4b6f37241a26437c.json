@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "SSL Fusion Transformer",
+ "shown": [
+  "Mix",
+  "Shine",
+  "Output Trim",
+  "Input Trim",
+  "LF Extend",
+  "Amount",
+  "Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shine",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Extend",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  }
+ ]
+}

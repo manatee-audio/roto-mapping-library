@@ -1,0 +1,140 @@
+{
+ "format": "AU",
+ "name": "EL REY2 STEREO x64",
+ "shown": [
+  "Thresh_Left",
+  "MakeUp_Left",
+  "Input",
+  "Thresh_Right",
+  "MakeUp_Right",
+  "Filter_Left",
+  "Filter_Right",
+  "Attack_Left",
+  "reserved",
+  "reserved",
+  "Release_Left",
+  "Attack_Right",
+  "Release_Right",
+  "Dry_Wet_Left",
+  "Stereo_Link",
+  "Output",
+  "Linearize",
+  "Dry_Wet_Right",
+  "Power",
+  "LR_MS",
+  "Auto_Gain",
+  "Control_Link"
+ ],
+ "parameters": [
+  {
+   "title": "Thresh_Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MakeUp_Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Thresh_Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MakeUp_Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter_Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter_Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack_Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release_Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack_Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release_Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry_Wet_Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo_Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Linearize",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry_Wet_Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LR_MS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto_Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Control_Link",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

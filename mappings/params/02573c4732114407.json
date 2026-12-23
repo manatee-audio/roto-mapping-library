@@ -1,0 +1,303 @@
+{
+ "format": "AU",
+ "name": "Magma BB Tubes (m)",
+ "shown": [
+  "Out",
+  "Beast",
+  "Beauty",
+  "TonePre",
+  "TonePost",
+  "BassRelief",
+  "Sensitivity",
+  "Transformer On/Off",
+  "Mix",
+  "BeastType"
+ ],
+ "parameters": [
+  {
+   "title": "Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beast",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beauty",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TonePre",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TonePost",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BassRelief",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transformer On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BeastType",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out -18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out 18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beast 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beast 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beast 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beast 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beast 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beast 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beast 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beast 7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beast 8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beast 9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beast 10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beauty 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beauty 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beauty 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beauty 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beauty 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beauty 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beauty 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beauty 7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beauty 8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beauty 9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beauty 10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "UpSample",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TonePre -9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TonePre 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TonePre 9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TonePost -9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TonePost 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TonePost 9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BassRelief 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BassRelief 50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BassRelief 100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity -12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity 12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transformer On/Off_off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transformer On/Off_on",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix Dry",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BeastType_A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BeastType_B",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

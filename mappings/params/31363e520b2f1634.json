@@ -1,0 +1,86 @@
+{
+ "format": "AU",
+ "name": "UAD Helios Type 69",
+ "shown": [
+  "Input Select",
+  "Gain",
+  "Hi Shelf Gain",
+  "Mid Freq",
+  "Mid Gain",
+  "Mid Type",
+  "Bass",
+  "Bass Gain",
+  "EQ In",
+  "Polarity",
+  "Pad",
+  "Level",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Shelf Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Polarity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pad",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

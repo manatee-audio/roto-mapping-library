@@ -1,0 +1,188 @@
+{
+ "format": "AU",
+ "name": "INDIGOCOMPST x64",
+ "shown": [
+  "Input Trim",
+  "Stereo Link",
+  "Attack L",
+  "Attack R",
+  "Release L",
+  "Release R",
+  "Threshold L",
+  "Threshold R",
+  "Reserved",
+  "Reserved",
+  "SHMOD L",
+  "SHMOD R",
+  "Output L",
+  "Output R",
+  "Dry/Wet L",
+  "Dry/Wet R",
+  "Filter L",
+  "Filter R",
+  "Make-up L",
+  "Make-up R",
+  "Preamp",
+  "Mode L",
+  "Ratio L",
+  "Mode R",
+  "Ratio R",
+  "M/S",
+  "Comp Left",
+  "Comp Right",
+  "C-Link",
+  "SOA"
+ ],
+ "parameters": [
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SHMOD L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SHMOD R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Make-up L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Make-up R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Preamp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "M/S",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "C-Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SOA",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

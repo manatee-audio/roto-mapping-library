@@ -1,0 +1,158 @@
+{
+ "format": "AU",
+ "name": "smartReverb2",
+ "shown": [
+  "Auto Gain On/Off",
+  "Bypass On/Off",
+  "Output Gain",
+  "Learn On/Off",
+  "Profile",
+  "Mono below",
+  "Clarity",
+  "Color",
+  "Distance",
+  "Distance Filter On/Off",
+  "Reverb Matrix X",
+  "Reverb Matrix Y",
+  "Mode",
+  "Size",
+  "Wet Mode On/Off",
+  "Width",
+  "Source Adaption",
+  "Source Adaption On/Off",
+  "Manual Override On/Off",
+  "High Frequency Weight",
+  "Low Frequency Weight",
+  "Lower Frequency Limit",
+  "Mid Frequency Weight",
+  "Tail Cutoff",
+  "Upper Frequency Limit"
+ ],
+ "parameters": [
+  {
+   "title": "Auto Gain On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Learn On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Profile",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mono below",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clarity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distance Filter On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Matrix X",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Matrix Y",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet Mode On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Adaption",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Adaption On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Manual Override On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Frequency Weight",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Frequency Weight",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lower Frequency Limit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Frequency Weight",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tail Cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Upper Frequency Limit",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

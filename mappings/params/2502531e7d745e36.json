@@ -1,0 +1,302 @@
+{
+ "format": "AU",
+ "name": "MAGICFLOW",
+ "shown": [
+  "Input_Level",
+  "Lowcut_Freq",
+  "Hicut_Freq",
+  "PeakReduction",
+  "DynamicEq_Threshold",
+  "DynamicEq_MeterZoom",
+  "DynamicEq_A",
+  "DynamicEq_B",
+  "DynamicEq_C",
+  "DynamicEq_D",
+  "DynamicEq_Meter",
+  "DRC_A_Engage",
+  "DRC_B_Engage",
+  "DRC_C_Engage",
+  "DRC_D_Engage",
+  "DRC_AutoSolo",
+  "DRC_A_Threshold",
+  "DRC_B_Threshold",
+  "DRC_C_Threshold",
+  "DRC_D_Threshold",
+  "DRC_A_HiPass",
+  "DRC_A_LowPass",
+  "DRC_B_HiPass",
+  "DRC_B_LowPass",
+  "DRC_C_HiPass",
+  "DRC_C_LowPass",
+  "DRC_D_HiPass",
+  "DRC_D_LowPass",
+  "DynBal_A",
+  "DynBal_B",
+  "DynBal_Threshold",
+  "Eq_GainScale",
+  "Eq_A",
+  "Eq_B",
+  "Eq_C",
+  "Eq_D",
+  "Eq_ShowCurve",
+  "Output_Gain",
+  "FilterEngage",
+  "PeakLevelEngage",
+  "DynamicEqEngage",
+  "DynamicResonanceEngage",
+  "DynamicBalanceEngage",
+  "EqEngage",
+  "PreampEnage",
+  "MidBump_Engage",
+  "MagicFlow_Quality",
+  "MagicFlow_ParallelProcessing",
+  "MagicFlow_Insert"
+ ],
+ "parameters": [
+  {
+   "title": "Input_Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lowcut_Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hicut_Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PeakReduction",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DynamicEq_Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DynamicEq_MeterZoom",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DynamicEq_A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DynamicEq_B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DynamicEq_C",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DynamicEq_D",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DynamicEq_Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DRC_A_Engage",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DRC_B_Engage",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DRC_C_Engage",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DRC_D_Engage",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DRC_AutoSolo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DRC_A_Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DRC_B_Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DRC_C_Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DRC_D_Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DRC_A_HiPass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DRC_A_LowPass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DRC_B_HiPass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DRC_B_LowPass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DRC_C_HiPass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DRC_C_LowPass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DRC_D_HiPass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DRC_D_LowPass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DynBal_A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DynBal_B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DynBal_Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Eq_GainScale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Eq_A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Eq_B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Eq_C",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Eq_D",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Eq_ShowCurve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FilterEngage",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PeakLevelEngage",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DynamicEqEngage",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DynamicResonanceEngage",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DynamicBalanceEngage",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EqEngage",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreampEnage",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MidBump_Engage",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MagicFlow_Quality",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MagicFlow_ParallelProcessing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MagicFlow_Insert",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

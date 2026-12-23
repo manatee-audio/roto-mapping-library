@@ -1,0 +1,116 @@
+{
+ "format": "AU",
+ "name": "UAD elysia karacter master",
+ "shown": [
+  "Power",
+  "Bank",
+  "MS Mode",
+  "Link",
+  "Drive 1",
+  "Color 1",
+  "Gain 1",
+  "Mix 1",
+  "FETShred",
+  "TrbBst 1",
+  "On 1",
+  "Drive 2",
+  "Color 2",
+  "Gain 2",
+  "Mix 2",
+  "FETShred",
+  "TrbBst 2",
+  "On 2"
+ ],
+ "parameters": [
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bank",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MS Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FETShred",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TrbBst 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "On 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FETShred",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TrbBst 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "On 2",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

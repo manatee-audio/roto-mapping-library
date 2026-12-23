@@ -1,0 +1,182 @@
+{
+ "format": "AU",
+ "name": "COFFEEZL x64",
+ "shown": [
+  "Attack",
+  "Release",
+  "Threshold",
+  "SHMOD",
+  "Comp Trim",
+  "Make up",
+  "Filter",
+  "Input Trim",
+  "reserved",
+  "reserved",
+  "Output",
+  "Pan",
+  "Spread",
+  "LF Gain",
+  "LMF Gain",
+  "HMF Gain",
+  "HF Gain",
+  "Pre Sel",
+  "LF Model",
+  "LF Freq",
+  "LMF Model",
+  "LMF Freq",
+  "HMF Model",
+  "HMF Freq",
+  "HF Model",
+  "HF Freq",
+  "Comp On/Off",
+  "Routing",
+  "Pre On/Off"
+ ],
+ "parameters": [
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SHMOD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Make up",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spread",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre Sel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Model",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Model",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Model",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Model",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Routing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre On/Off",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

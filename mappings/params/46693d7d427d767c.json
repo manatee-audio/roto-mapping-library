@@ -1,0 +1,417 @@
+{
+ "format": "AU",
+ "name": "Rev INTENSITY",
+ "shown": [
+  "Distance",
+  "Size",
+  "Damping",
+  "Decay",
+  "Feedback Level",
+  "Dry/Wet Balance",
+  "Reverb Level",
+  "SoftClip On/Off",
+  "Size Inertia",
+  "Pre Filter Frequency",
+  "Pre Filter Resonance",
+  "Pre Filter On/Off",
+  "Predelay",
+  "PreDelay Sync",
+  "Predelay",
+  "Width",
+  "Modulation Depth",
+  "Modulation Rate",
+  "Freeze",
+  "Modulation On/Off",
+  "Post Filter Frequency",
+  "Post Filter Resonance",
+  "Post Filter Softclip Gain",
+  "Post Filter On/Off",
+  "Function Destination 1 Amount",
+  "Function Destination 2 Amount",
+  "Function Destination 3 Amount",
+  "Function Destination 4 Amount",
+  "Function Rate",
+  "Function Rate Frequency",
+  "Function Sync",
+  "Envelope Destination 1 Amount",
+  "Envelope Destination 2 Amount",
+  "Envelope Destination 3 Amount",
+  "Envelope Destination 4 Amount",
+  "Envelope Follower Attack Time",
+  "Envelope Follower Release Time",
+  "Envelope Follower Input Gain",
+  "Envelope Follower Source",
+  "Envelope Follower Source Listen",
+  "Envelope Follower Delay Time",
+  "Envelope Follower Delay Rate",
+  "Envelope Follower Delay Sync",
+  "Envelope Follower Compressor Threshold"
+ ],
+ "parameters": [
+  {
+   "title": "Select Preset Timeout",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Navigate through presets",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Navigate through filters",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Add/Remove selected filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select Multi Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clear Filters",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Active Filter Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Active Filter Category",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Browse Back",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SendValuesToMIDIController",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Previous Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Next Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HW Controller Shift",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select KeylabMk2 Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oct Minus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oct Plus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saves the current preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Undo the last action",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Redo the last action",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareBackControl",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Damping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SoftClip On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Size Inertia",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre Filter Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre Filter Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre Filter On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Predelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreDelay Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Predelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modulation Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modulation Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freeze",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modulation On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Post Filter Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Post Filter Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Post Filter Softclip Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Post Filter On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Function Destination 1 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Function Destination 2 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Function Destination 3 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Function Destination 4 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Function Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Function Rate Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Function Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope Destination 1 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope Destination 2 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope Destination 3 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope Destination 4 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope Follower Attack Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope Follower Release Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope Follower Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope Follower Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope Follower Source Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope Follower Delay Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope Follower Delay Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope Follower Delay Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope Follower Compressor Threshold",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

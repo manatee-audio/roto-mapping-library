@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "trueLevel",
+ "shown": [
+  "Bypass On/Off",
+  "Measurement Mode",
+  "Custom Dynamics Tolerance Value",
+  "Custom Dynamics Target Value",
+  "Custom Loudness Tolerance Value",
+  "Custom Loudness Target Value",
+  "Dynamics Reference Item",
+  "Loudness Reference Item",
+  "Reference Target Selector"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Measurement Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Custom Dynamics Tolerance Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Custom Dynamics Target Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Custom Loudness Tolerance Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Custom Loudness Target Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics Reference Item",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loudness Reference Item",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reference Target Selector",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

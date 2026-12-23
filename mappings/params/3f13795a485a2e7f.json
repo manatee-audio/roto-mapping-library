@@ -1,0 +1,329 @@
+{
+ "format": "AU",
+ "name": "C4 (s)",
+ "shown": [
+  "Release",
+  "Behavior",
+  "Knee",
+  "Output Gain",
+  "Low Crossover",
+  "Mid Crossover",
+  "High Crossover",
+  "Crossover Q",
+  "Band 1 Gain",
+  "Band 1 Range",
+  "Band 1 Attack",
+  "Band 1 Release",
+  "Band 1 Solo",
+  "Band 1 Bypass",
+  "Band 1 Thresh",
+  "Band 2 Gain",
+  "Band 2 Range",
+  "Band 2 Attack",
+  "Band 2 Release",
+  "Band 2 Solo",
+  "Band 2 Bypass",
+  "Band 2 Thresh",
+  "Band 3 Gain",
+  "Band 3 Range",
+  "Band 3 Attack",
+  "Band 3 Release",
+  "Band 3 Solo",
+  "Band 3 Bypass",
+  "Band 3 Thresh",
+  "Band 4 Gain",
+  "Band 4 Range",
+  "Band 4 Attack",
+  "Band 4 Release",
+  "Band 4 Solo",
+  "Band 4 Bypass",
+  "Band 4 Thresh"
+ ],
+ "parameters": [
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Behavior",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crossover Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowMark",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MidMark",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PrsncMark",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HighMark",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low-Mid HairLineMarker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid-Prsnc HairLineMarker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Prsnc-High HairLineMarker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU R",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

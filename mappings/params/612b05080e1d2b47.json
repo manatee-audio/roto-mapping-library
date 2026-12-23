@@ -1,0 +1,32 @@
+{
+ "format": "AU",
+ "name": "pufferfish",
+ "shown": [
+  "Character",
+  "Bypass On/Off",
+  "Puffiness",
+  "Deflate"
+ ],
+ "parameters": [
+  {
+   "title": "Character",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Puffiness",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Deflate",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

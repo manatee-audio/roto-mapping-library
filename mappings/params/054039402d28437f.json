@@ -1,0 +1,342 @@
+{
+ "format": "AU",
+ "name": "ANIMATE",
+ "shown": [
+  "Ignite Threshold",
+  "Expand High",
+  "Expand : Knee",
+  "Expand Sidechain",
+  "Expand Solo",
+  "Punch : Release",
+  "Expand Low",
+  "Expand Mid",
+  "Grow Threshold",
+  "Ignite Low",
+  "Ignite Mid",
+  "Sidechain",
+  "Expand Amount",
+  "Expand : Attack",
+  "Expand Bypass",
+  "Grow LR",
+  "Punch Low",
+  "Punch Mid",
+  "Output",
+  "Grow : Delay",
+  "Grow Input",
+  "Punch : Sensitivity",
+  "Ignite Input",
+  "Ignite Amount",
+  "Ignite : Attack",
+  "Ignite Bypass",
+  "Expand : Ratio Up",
+  "Expand Input",
+  "Expand : Release",
+  "Grow : Release",
+  "Punch High",
+  "Punch Side",
+  "Punch Solo",
+  "Expand Threshold",
+  "Grow Amount",
+  "Grow : Attack",
+  "Grow Bypass",
+  "Punch LR",
+  "Ignite : Release",
+  "Expand LR",
+  "Punch Input",
+  "Ignite High",
+  "Ignite Side",
+  "Ignite Solo",
+  "Grow High",
+  "Grow Side",
+  "Grow Solo",
+  "Ignite LR",
+  "Grow Low",
+  "Grow Mid",
+  "Punch Threshold",
+  "Punch Amount",
+  "Punch : Attack",
+  "Punch Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Ignite Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expand High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expand : Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expand Sidechain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expand Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch : Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expand Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expand Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grow Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ignite Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ignite Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expand Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expand : Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expand Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grow LR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grow : Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grow Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch : Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ignite Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ignite Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ignite : Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ignite Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expand : Ratio Up",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expand Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expand : Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grow : Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expand Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grow Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grow : Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grow Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch LR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ignite : Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expand LR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ignite High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ignite Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ignite Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grow High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grow Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grow Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ignite LR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grow Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grow Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Current Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Current Section",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch : Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch Bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

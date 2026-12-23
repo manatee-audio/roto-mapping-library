@@ -1,0 +1,314 @@
+{
+ "format": "AU",
+ "name": "UAD API Vision Channel Strip",
+ "shown": [
+  "Input Select",
+  "Mic Gain",
+  "Line Gain",
+  "Pad",
+  "Phase",
+  "Cut Filter",
+  "215 LP Filter",
+  "215 HP Filter",
+  "215 Dyn SC",
+  "215 On",
+  "235 Thresh",
+  "235 Depth",
+  "235 Attack",
+  "235 Release",
+  "235 R/H",
+  "235 G/E",
+  "235 On",
+  "225 Thresh",
+  "225 Ratio",
+  "225 Attack",
+  "225 Release",
+  "225 Knee",
+  "225 Type",
+  "225 On",
+  "550 HF Freq",
+  "550 HF Gain",
+  "550 HF Filter",
+  "550 HMF Freq",
+  "550 HMF Gain",
+  "550 LMF Freq",
+  "550 LMF Gain",
+  "550 LF Freq",
+  "550 LF Gain",
+  "550 LF Filter",
+  "560 16kHz",
+  "560 8kHz",
+  "560 4kHz",
+  "560 2kHz",
+  "560 1kHz",
+  "560 500Hz",
+  "560 250Hz",
+  "560 125Hz",
+  "560 63Hz",
+  "560 31Hz",
+  "EQ Predyn",
+  "EQ Dyn SC",
+  "EQ Type",
+  "EQ On",
+  "Level",
+  "SC Link",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Line Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pad",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cut Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "215 LP Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "215 HP Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "215 Dyn SC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "215 On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "235 Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "235 Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "235 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "235 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "235 R/H",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "235 G/E",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "235 On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "225 Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "225 Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "225 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "225 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "225 Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "225 Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "225 On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "550 HF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "550 HF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "550 HF Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "550 HMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "550 HMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "550 LMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "550 LMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "550 LF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "550 LF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "550 LF Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "560 16kHz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "560 8kHz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "560 4kHz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "560 2kHz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "560 1kHz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "560 500Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "560 250Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "560 125Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "560 63Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "560 31Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Predyn",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Dyn SC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

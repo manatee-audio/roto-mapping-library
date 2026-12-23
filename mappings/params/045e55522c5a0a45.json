@@ -1,0 +1,56 @@
+{
+ "format": "AU",
+ "name": "Voice Changer",
+ "shown": [
+  "Main ON/OFF",
+  "Character Processing",
+  "Output Level",
+  "Effect Processing",
+  "Character ON/OFF",
+  "Environment Processing",
+  "Environment ON/OFF",
+  "Effect ON/OFF"
+ ],
+ "parameters": [
+  {
+   "title": "Main ON/OFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Character Processing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Effect Processing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Character ON/OFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Environment Processing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Environment ON/OFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Effect ON/OFF",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

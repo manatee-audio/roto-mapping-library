@@ -1,0 +1,100 @@
+{
+ "format": "AU",
+ "name": "H-Comp (m)",
+ "shown": [
+  "Threshold",
+  "Ratio",
+  "Mix",
+  "Attack",
+  "Punch",
+  "Release",
+  "Sync",
+  "Analog",
+  "Output",
+  "Limiter",
+  "Meter Select",
+  "ReleaseBPM"
+ ],
+ "parameters": [
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analog",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limiter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ReleaseBPM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BPM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attenuation VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IO VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limiter Count (output top butt",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "format": "AU",
+ "name": "SSL SpringVerb",
+ "shown": [
+  "Mix",
+  "Kill",
+  "Time",
+  "Boing",
+  "Width",
+  "Time Sync",
+  "Ducking Threshold",
+  "Ducking Release",
+  "Tension",
+  "Pre-Delay Division",
+  "Ducking Ext S/C",
+  "Drive Level",
+  "Drive To Dry",
+  "High Damping",
+  "Output Gain",
+  "Time Division",
+  "Pre-Delay",
+  "Ducking Attack",
+  "Low Damping",
+  "Ducking",
+  "Input Gain",
+  "Springs",
+  "Pre-Delay Sync",
+  "Boing Strength",
+  "Bypass",
+  "Freeze"
+ ],
+ "parameters": [
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Kill",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Boing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducking Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducking Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tension",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre-Delay Division",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducking Ext S/C",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive To Dry",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Damping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time Division",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre-Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducking Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Damping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducking",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Springs",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre-Delay Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Boing Strength",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Freeze",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

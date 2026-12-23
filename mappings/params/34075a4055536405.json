@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "UAD Softube Amp Room Half-Stack",
+ "shown": [
+  "Presence (White)",
+  "Bass (White)",
+  "Middle (White)",
+  "Treble (White)",
+  "Master Vol (White)",
+  "Preamp Vol (White)",
+  "Microphone (White)",
+  "Amp Cab Bypass",
+  "Mode"
+ ],
+ "parameters": [
+  {
+   "title": "Presence (White)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass (White)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Middle (White)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble (White)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Vol (White)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Preamp Vol (White)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Microphone (White)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amp Cab Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

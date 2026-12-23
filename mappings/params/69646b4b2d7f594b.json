@@ -1,0 +1,194 @@
+{
+ "format": "AU",
+ "name": "Exoverb",
+ "shown": [
+  "Size",
+  "Input Level",
+  "Late EQ High Shelf Freq",
+  "Late EQ High Shelf Gain",
+  "Decay",
+  "Depth",
+  "Width",
+  "Output Level",
+  "Late EQ Bell Freq",
+  "Late EQ Bell Gain",
+  "Pre Delay",
+  "Sum EQ On",
+  "Sum EQ Low Shelf Freq",
+  "Sum EQ Low Shelf Gain",
+  "Reverb",
+  "Sum EQ Bell Freq",
+  "Sum EQ Bell Gain",
+  "Early EQ On",
+  "Late EQ Low Shelf Freq",
+  "Late EQ Low Shelf Gain",
+  "Late EQ On",
+  "Early EQ High Shelf Freq",
+  "Early EQ High Shelf Gain",
+  "Dry / Wet",
+  "Early EQ Bell Freq",
+  "Early EQ Bell Gain",
+  "Sum EQ High Shelf Freq",
+  "Sum EQ High Shelf Gain",
+  "Early / Late",
+  "Early EQ Low Shelf Freq",
+  "Early EQ Low Shelf Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Late EQ High Shelf Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Late EQ High Shelf Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Late EQ Bell Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Late EQ Bell Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sum EQ On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sum EQ Low Shelf Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sum EQ Low Shelf Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sum EQ Bell Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sum EQ Bell Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Early EQ On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Late EQ Low Shelf Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Late EQ Low Shelf Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Late EQ On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Early EQ High Shelf Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Early EQ High Shelf Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry / Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Early EQ Bell Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Early EQ Bell Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sum EQ High Shelf Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sum EQ High Shelf Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Early / Late",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Early EQ Low Shelf Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Early EQ Low Shelf Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

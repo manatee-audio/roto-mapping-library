@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "UAD Precision Enhancer kHz",
+ "shown": [
+  "Sensitivity",
+  "Mode",
+  "Speed",
+  "Frequency",
+  "Output",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

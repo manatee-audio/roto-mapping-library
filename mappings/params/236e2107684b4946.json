@@ -1,0 +1,308 @@
+{
+ "format": "AU",
+ "name": "UAD Manley Massive Passive MST",
+ "shown": [
+  "Ch1LoEnable",
+  "Ch1LoShape",
+  "Ch1LoGain",
+  "Ch1LoBW",
+  "Ch1LoFreq",
+  "Ch1LoMidEnable",
+  "Ch1LoMidShape",
+  "Ch1LoMidGain",
+  "Ch1LoMidBW",
+  "Ch1LoMidFreq",
+  "Ch1HiMidEnable",
+  "Ch1HiMidShape",
+  "Ch1HiMidGain",
+  "Ch1HiMidBW",
+  "Ch1HiMidFreq",
+  "Ch1HiEnable",
+  "Ch1HiShape",
+  "Ch1HiGain",
+  "Ch1HiBW",
+  "Ch1HiFreq",
+  "Ch1LoPass",
+  "Ch1HiPass",
+  "Ch1GAIN",
+  "Ch1ENABLE",
+  "Ch2LoEnable",
+  "Ch2LoShape",
+  "Ch2LoGain",
+  "Ch2LoBW",
+  "Ch2LoFreq",
+  "Ch2LoMidEnable",
+  "Ch2LoMidShape",
+  "Ch2LoMidGain",
+  "Ch2LoMidBW",
+  "Ch2LoMidFreq",
+  "Ch2HiMidEnable",
+  "Ch2HiMidShape",
+  "Ch2HiMidGain",
+  "Ch2HiMidBW",
+  "Ch2HiMidFreq",
+  "Ch2HiEnable",
+  "Ch2HiShape",
+  "Ch2HiGain",
+  "Ch2HiBW",
+  "Ch2HiFreq",
+  "Ch2LoPass",
+  "Ch2HiPass",
+  "Ch2GAIN",
+  "Ch2ENABLE",
+  "CtrlLink",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Ch1LoEnable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1LoShape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1LoGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1LoBW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1LoFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1LoMidEnable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1LoMidShape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1LoMidGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1LoMidBW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1LoMidFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1HiMidEnable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1HiMidShape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1HiMidGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1HiMidBW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1HiMidFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1HiEnable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1HiShape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1HiGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1HiBW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1HiFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1LoPass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1HiPass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1ENABLE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2LoEnable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2LoShape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2LoGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2LoBW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2LoFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2LoMidEnable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2LoMidShape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2LoMidGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2LoMidBW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2LoMidFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2HiMidEnable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2HiMidShape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2HiMidGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2HiMidBW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2HiMidFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2HiEnable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2HiShape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2HiGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2HiBW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2HiFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2LoPass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2HiPass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2ENABLE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CtrlLink",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

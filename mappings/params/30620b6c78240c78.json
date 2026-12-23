@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "pureDeess",
+ "shown": [
+  "Bypass On/Off",
+  "Learning On/Off",
+  "Sibilant Solo On/Off",
+  "Color",
+  "Shaping",
+  "Suppression"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Learning On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sibilant Solo On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shaping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Suppression",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

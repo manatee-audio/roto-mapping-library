@@ -1,0 +1,26 @@
+{
+ "format": "AU",
+ "name": "Squash",
+ "shown": [
+  "Depth",
+  "Tone",
+  "Mix"
+ ],
+ "parameters": [
+  {
+   "title": "Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

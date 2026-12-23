@@ -1,0 +1,104 @@
+{
+ "format": "AU",
+ "name": "UAD Neve 1073",
+ "shown": [
+  "Input Select",
+  "Impedance",
+  "Pad",
+  "Line Gain",
+  "Mic Gain",
+  "HF Gain",
+  "MF Freq",
+  "MF Gain",
+  "LF Freq",
+  "LF Gain",
+  "HP Filt",
+  "EQL",
+  "Phase",
+  "Level",
+  "Output",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Impedance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pad",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Line Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP Filt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

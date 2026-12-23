@@ -1,0 +1,248 @@
+{
+ "format": "AU",
+ "name": "UAD Ampex ATR-102",
+ "shown": [
+  "L Rec Level",
+  "R Rec Level",
+  "L Repro Level",
+  "R Repro Level",
+  "Path Select",
+  "IPS",
+  "Tape Type",
+  "Cal Level",
+  "Head Width",
+  "Emphasis EQ",
+  "L HF EQ",
+  "R HF EQ",
+  "L Shelf EQ",
+  "R Shelf EQ",
+  "L Bias",
+  "R Bias",
+  "L Repro HF EQ",
+  "R Repro HF EQ",
+  "L Repro LF EQ",
+  "R Repro LF EQ",
+  "Noise",
+  "Hum Level",
+  "Hiss Level",
+  "Wow & Flutter",
+  "Wow Level",
+  "Flutter Level",
+  "Crosstalk",
+  "Crosstalk Level",
+  "Transformer",
+  "Auto Cal",
+  "Manual Cal",
+  "Tones",
+  "Tape Delay",
+  "Dly Time L",
+  "Dly Time R",
+  "Dry/Wet",
+  "Link",
+  "Meter",
+  "Type",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "L Rec Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Rec Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Repro Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Repro Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Path Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IPS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tape Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cal Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Emphasis EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L HF EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R HF EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Shelf EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Shelf EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Bias",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Bias",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Repro HF EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Repro HF EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Repro LF EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Repro LF EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hum Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hiss Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow & Flutter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flutter Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crosstalk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crosstalk Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transformer",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Cal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Manual Cal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tones",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tape Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dly Time L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dly Time R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

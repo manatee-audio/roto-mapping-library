@@ -1,0 +1,208 @@
+{
+ "format": "AU",
+ "name": "ISOL8nogpu",
+ "shown": [
+  "ByPass Off/On",
+  "Processing Mode",
+  "XOver1 Freq.",
+  "XOver2 Freq.",
+  "XOver3 Freq.",
+  "XOver4 Freq.",
+  "Filter Slope",
+  "Monitor Mode",
+  "Dim Off/On",
+  "Dim Val",
+  "Output Volume",
+  "Monitor Placement",
+  "CH Route 1",
+  "CH Route 2",
+  "CH Route 3",
+  "CH Route 4",
+  "CH Route 5",
+  "Swap Left/Right",
+  "Enable side chain",
+  "Monitor side chain",
+  "LF Mute",
+  "LF Solo",
+  "LMF Mute",
+  "LMF Solo",
+  "MF Mute",
+  "MF Solo",
+  "HMF Mute",
+  "HMF Solo",
+  "HF Mute",
+  "HF Solo"
+ ],
+ "parameters": [
+  {
+   "title": "GUI Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Toggle Tooltips",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable Keyboard Control",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Online Update Check",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ByPass Off/On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Processing Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "XOver1 Freq.",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "XOver2 Freq.",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "XOver3 Freq.",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "XOver4 Freq.",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dim Off/On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dim Val",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CH Route 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CH Route 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CH Route 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CH Route 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CH Route 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Swap Left/Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable side chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor side chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Solo",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

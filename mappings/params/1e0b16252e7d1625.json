@@ -1,0 +1,236 @@
+{
+ "format": "AU",
+ "name": "Harrison Multi Band Compressor",
+ "shown": [
+  "Side EQ In",
+  "Band 1 In",
+  "Band 2 In",
+  "Band 3 In",
+  "Band 4 In",
+  "Band 1 Solo",
+  "Band 2 Solo",
+  "Band 3 Solo",
+  "Band 4 Solo",
+  "Bypass",
+  "Master Threshold",
+  "Sidechain Listen",
+  "Attack",
+  "Band 1 Threshold",
+  "Band 2 Threshold",
+  "Band 3 Threshold",
+  "Band 4 Threshold",
+  "Makeup",
+  "Side EQ Shape",
+  "Band 2 Frequency",
+  "Band 3 Frequency",
+  "Band 4 Frequency",
+  "External Key",
+  "Side EQ Frequency",
+  "Side EQ Gain",
+  "Band 1 Depth",
+  "Band 2 Depth",
+  "Band 3 Depth",
+  "Band 4 Depth",
+  "Side EQ Q",
+  "Knee",
+  "Mode",
+  "Release"
+ ],
+ "parameters": [
+  {
+   "title": "Side EQ In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Momentary Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Master Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Side EQ Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reduction Meter 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reduction Meter 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reduction Meter 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reduction Meter 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "External Key",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Side EQ Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Side EQ Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Side EQ Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

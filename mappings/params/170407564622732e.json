@@ -1,0 +1,134 @@
+{
+ "format": "AU",
+ "name": "GRAPHITE x64",
+ "shown": [
+  "Gain",
+  "Low Gain",
+  "MidLow Gain",
+  "MidHigh Gain",
+  "High Gain",
+  "DI",
+  "Mast",
+  "reserved",
+  "reserved",
+  "reserved",
+  "MidLow Freq",
+  "reserved",
+  "MidHi Freq",
+  "reserved",
+  "Vol Mic 1",
+  "reserved",
+  "Vol Mic 2",
+  "reserved",
+  "Pan Mic 1",
+  "reserved",
+  "Pan Mic 2"
+ ],
+ "parameters": [
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MidLow Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MidHigh Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DI",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mast",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MidLow Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MidHi Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vol Mic 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vol Mic 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan Mic 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan Mic 2",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

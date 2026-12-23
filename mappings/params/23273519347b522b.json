@@ -1,0 +1,1797 @@
+{
+ "format": "AU",
+ "name": "Pro-Q 3",
+ "shown": null,
+ "parameters": [
+  {
+   "title": "Processing Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Processing Resolution",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Pan Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Output Invert Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Display Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Receive Midi",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Solo Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 21 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 21 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 21 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 21 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 21 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 21 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 21 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 21 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 21 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 21 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 21 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 21 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 21 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 21 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 22 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 22 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 22 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 22 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 22 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 22 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 22 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 22 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 22 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 22 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 22 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 22 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 22 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 22 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 23 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 23 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 23 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 23 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 23 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 23 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 23 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 23 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 23 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 23 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 23 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 23 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 23 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 23 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 24 Used",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 24 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 24 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 24 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 24 Dynamic Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 24 Dynamics Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 24 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 24 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 24 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 24 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 24 Stereo Placement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 24 Speakers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 24 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 24 External Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analyzer Show Pre-Processing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analyzer Show Post-Processing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analyzer External Spectrum",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analyzer Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analyzer Resolution",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analyzer Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analyzer Tilt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analyzer Freeze",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analyzer Show Collisions",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectrum Grab",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

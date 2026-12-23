@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "ERA 6 Voice Leveler",
+ "shown": [
+  "On/Off",
+  "Breath Control",
+  "Output Gain",
+  "Processing",
+  "Emphasis"
+ ],
+ "parameters": [
+  {
+   "title": "On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Breath Control",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Processing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Emphasis",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

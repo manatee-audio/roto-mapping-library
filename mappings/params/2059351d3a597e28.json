@@ -1,0 +1,80 @@
+{
+ "format": "AU",
+ "name": "EL REY2 x64",
+ "shown": [
+  "Attack",
+  "Release",
+  "Filter",
+  "Power",
+  "Input",
+  "Threshold",
+  "MakeUp",
+  "Dry/Wet",
+  "Reserved",
+  "Reserved",
+  "AutoGain",
+  "DeBumpify"
+ ],
+ "parameters": [
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MakeUp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AutoGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeBumpify",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "UAD elysia karacter mix",
+ "shown": [
+  "Power",
+  "Bank",
+  "Drive",
+  "Color",
+  "Gain",
+  "Mix",
+  "FETShred",
+  "TrbBst",
+  "On"
+ ],
+ "parameters": [
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bank",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FETShred",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TrbBst",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "On",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

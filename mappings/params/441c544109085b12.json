@@ -1,0 +1,314 @@
+{
+ "format": "AU",
+ "name": "UAD Precision Multiband",
+ "shown": [
+  "LType",
+  "LThresh",
+  "LAttack",
+  "LRelease",
+  "LRatio",
+  "LGain",
+  "LEnable",
+  "LSolo",
+  "LMType",
+  "LMThresh",
+  "LMAttack",
+  "LMRelease",
+  "LMRatio",
+  "LMGain",
+  "LMEnable",
+  "LMSolo",
+  "MType",
+  "MThresh",
+  "MAttack",
+  "MRelease",
+  "MRatio",
+  "MGain",
+  "MFEnable",
+  "MFSolo",
+  "HMType",
+  "HMThresh",
+  "HMAttack",
+  "HMRelease",
+  "HMRatio",
+  "HMGain",
+  "HMEnable",
+  "HMSolo",
+  "HType",
+  "HThresh",
+  "HAttack",
+  "HRelease",
+  "HRatio",
+  "HGain",
+  "HEnable",
+  "HSolo",
+  "L-LMxF",
+  "LM-MxF",
+  "M-HMxF",
+  "HM-HxF",
+  "BandSel",
+  "Input",
+  "Mix",
+  "Output",
+  "Display",
+  "Phase",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "LType",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LThresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LAttack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LRelease",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LRatio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LEnable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LSolo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMType",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMThresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMAttack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMRelease",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMRatio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMEnable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMSolo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MType",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MThresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MAttack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MRelease",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MRatio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MFEnable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MFSolo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMType",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMThresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMAttack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMRelease",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMRatio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMEnable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMSolo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HType",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HThresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HAttack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HRelease",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HRatio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HEnable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HSolo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L-LMxF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM-MxF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "M-HMxF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM-HxF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BandSel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Display",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

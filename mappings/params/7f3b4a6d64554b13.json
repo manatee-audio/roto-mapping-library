@@ -1,0 +1,249 @@
+{
+ "format": "AU",
+ "name": "bloom",
+ "shown": [
+  "mix",
+  "band 1 on",
+  "band 2 on",
+  "band 3 on",
+  "band 4 on",
+  "level 3 (main/ch1)",
+  "freq 1 (ch2)",
+  "level 1 (ch2)",
+  "level 4 (main/ch1)",
+  "freq 4 (ch2)",
+  "level 4 (ch2)",
+  "amount",
+  "attack",
+  "bypass",
+  "hi cut",
+  "freq 2 (ch2)",
+  "freq 1 (main/ch1)",
+  "lo cut",
+  "release",
+  "level 2 (ch2)",
+  "output",
+  "freq 2 (main/ch1)",
+  "freq 3 (main/ch1)",
+  "freq lim hi",
+  "freq lim lo",
+  "freq lim flip",
+  "freq 4 (main/ch1)",
+  "wet trim",
+  "freq 3 (ch2)",
+  "stereo mode",
+  "level 3 (ch2)",
+  "level 1 (main/ch1)",
+  "channel link",
+  "channel focus",
+  "squash cal",
+  "level 2 (main/ch1)"
+ ],
+ "parameters": [
+  {
+   "title": "mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "band 1 on",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "band 2 on",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "band 3 on",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "band 4 on",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "band solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "level 3 (main/ch1)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "freq 1 (ch2)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "level 1 (ch2)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "level 4 (main/ch1)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "sc listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "freq 4 (ch2)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "quality",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "level 4 (ch2)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "sc enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "hi cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "freq 2 (ch2)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "freq 1 (main/ch1)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "lo cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "level 2 (ch2)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "band solo ch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "freq 2 (main/ch1)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "freq 3 (main/ch1)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "freq lim hi",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "freq lim lo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "freq lim flip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "freq 4 (main/ch1)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "wet trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "freq 3 (ch2)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "stereo mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "level 3 (ch2)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "level 1 (main/ch1)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "channel link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "channel focus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "squash cal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "level 2 (main/ch1)",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

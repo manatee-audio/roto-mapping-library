@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "UAD Precision Limiter",
+ "shown": [
+  "Input",
+  "Output",
+  "Release",
+  "Mode",
+  "Meter",
+  "Scale",
+  "HoldTime",
+  "Type",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HoldTime",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

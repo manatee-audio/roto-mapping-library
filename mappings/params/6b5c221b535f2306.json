@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "UAD Neve 1073 Legacy",
+ "shown": [
+  "Input Gain",
+  "Hi Gain",
+  "Mid Freq",
+  "Mid Gain",
+  "Lo Freq",
+  "Lo Gain",
+  "HP Filt",
+  "Phase",
+  "EQL"
+ ],
+ "parameters": [
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP Filt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQL",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

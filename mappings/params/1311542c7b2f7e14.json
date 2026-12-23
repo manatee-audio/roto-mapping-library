@@ -1,0 +1,110 @@
+{
+ "format": "AU",
+ "name": "VM Gate Drums",
+ "shown": [
+  "Bypass",
+  "Detection HP",
+  "Detection LP",
+  "Transient Detection",
+  "Threshold",
+  "Range",
+  "Release",
+  "Auto Attack",
+  "Release Slope",
+  "Debleed",
+  "Debleed Release",
+  "Dynamic Filters HP",
+  "Dynamic Filters LP",
+  "Sidechain Input",
+  "Main Input Gain",
+  "Main Output Gain",
+  "Sidechain Ext Input Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Detection HP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Detection LP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Detection",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Debleed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Debleed Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamic Filters HP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamic Filters LP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Ext Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

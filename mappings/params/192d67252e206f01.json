@@ -1,0 +1,86 @@
+{
+ "format": "AU",
+ "name": "FilterFreak1",
+ "shown": [
+  "Bypass",
+  "InputGain",
+  "OutputGain",
+  "Mix",
+  "InOutMode",
+  "Frequency",
+  "Resonance",
+  "FilterOrder",
+  "FilterShape",
+  "ModulationDepth",
+  "Trigger",
+  "Tempo",
+  "LFO Rate"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "InputGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OutputGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "InOutMode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FilterOrder",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FilterShape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ModulationDepth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trigger",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tempo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Rate",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

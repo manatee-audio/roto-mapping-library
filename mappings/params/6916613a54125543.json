@@ -1,0 +1,67 @@
+{
+ "format": "AU",
+ "name": "CGII",
+ "shown": [
+  "Master Bypass",
+  "Loudness",
+  "Density",
+  "DC Block",
+  "TP Ena",
+  "TP Lim",
+  "Dither Ena",
+  "Dither Depth",
+  "AB Blend"
+ ],
+ "parameters": [
+  {
+   "title": "Master Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loudness",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Density",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DC Block",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TP Ena",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TP Lim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dither Ena",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dither Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AB Blend",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OS Ratio",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

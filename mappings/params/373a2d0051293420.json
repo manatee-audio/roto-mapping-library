@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "UADx Pultec MEQ-5 EQ",
+ "shown": [
+  "LM Freq",
+  "LM Peak",
+  "Mid Freq",
+  "Mid Dip",
+  "HM Freq",
+  "HM Peak",
+  "Enable",
+  "Output",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "LM Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM Peak",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Dip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM Peak",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "format": "AU",
+ "name": "UADx Avalon VT-737 Channel Strip",
+ "shown": [
+  "Input Select",
+  "Preamp Gain",
+  "High Gain",
+  "Phase",
+  "Pad",
+  "Filter",
+  "HP Freq",
+  "Comp Threshold",
+  "Comp Ratio",
+  "Comp Attack",
+  "Comp Rel",
+  "EQ to Comp",
+  "Comp Link",
+  "Comp Meter",
+  "Comp /4",
+  "Comp In",
+  "Bass Gain",
+  "Bass Freq",
+  "Lo Mid Gain",
+  "Lo Mid Q",
+  "Lo Mid X10",
+  "Lo Mid Freq",
+  "Hi Mid Gain",
+  "Hi Mid Q",
+  "Hi Mid X10",
+  "Hi Mid Freq",
+  "Treble Gain",
+  "Treble Freq",
+  "EQ to SC",
+  "EQ In",
+  "Output",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Preamp Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pad",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Rel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ to Comp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp /4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo Mid Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo Mid Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo Mid X10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo Mid Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Mid Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Mid Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Mid X10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Mid Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ to SC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

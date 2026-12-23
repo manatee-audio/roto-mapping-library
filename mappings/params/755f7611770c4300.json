@@ -1,0 +1,82 @@
+{
+ "format": "AU",
+ "name": "UADx Ravel Grand Piano",
+ "shown": [
+  "Volume",
+  "Mics",
+  "Reverse Mix",
+  "Tone"
+ ],
+ "parameters": [
+  {
+   "title": "Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mics",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverse Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Silent Note Vel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rev Length",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Polyphony",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Res To Rev",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highest Dynamic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tuning",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pedal Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pedal Sound Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Key Noise Volume",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

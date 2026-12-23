@@ -1,0 +1,86 @@
+{
+ "format": "AU",
+ "name": "VM FG-401",
+ "shown": [
+  "Bypass",
+  "Threshold",
+  "Ratio",
+  "Attack",
+  "Release",
+  "Make-Up Gain",
+  "Mix",
+  "Transformer",
+  "Circuit",
+  "Sidechain Input",
+  "Main Input Gain",
+  "Main Output Gain",
+  "Sidechain Ext Input Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Make-Up Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transformer",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Circuit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Ext Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

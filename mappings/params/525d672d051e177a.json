@@ -1,0 +1,85 @@
+{
+ "format": "AU",
+ "name": "UADx Showtime 64 Tube Amp",
+ "shown": [
+  "Input",
+  "Volume",
+  "Treble",
+  "Middle",
+  "Bass",
+  "Vibrato Enable",
+  "Speed",
+  "Intensity",
+  "Bright",
+  "Room",
+  "Output",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Middle",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vibrato Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Intensity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bright",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cab and Mic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Room",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "format": "AU",
+ "name": "COFFEECOMPZL x64",
+ "shown": [
+  "Filter",
+  "Attack",
+  "Release",
+  "Threshold",
+  "SHMOD",
+  "Output",
+  "Make up",
+  "Input Trim",
+  "reserved",
+  "reserved",
+  "Dry/Wet",
+  "Comp Sel",
+  "SC",
+  "Pre On/Off"
+ ],
+ "parameters": [
+  {
+   "title": "Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SHMOD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Make up",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Sel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre On/Off",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "kHs Reverb",
+ "shown": [
+  "Size",
+  "Decay",
+  "Dampen",
+  "Width",
+  "Mix",
+  "Early",
+  "Enabled"
+ ],
+ "parameters": [
+  {
+   "title": "Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dampen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Early",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "format": "AU",
+ "name": "Devil-Loc",
+ "shown": [
+  "Bypass",
+  "Crush",
+  "Crunch"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Crush",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crunch",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

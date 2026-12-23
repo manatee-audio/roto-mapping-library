@@ -1,0 +1,303 @@
+{
+ "format": "AU",
+ "name": "Abbey Road Reel ADT2V (m->s)",
+ "shown": [
+  "VariSpeed1",
+  "ADT1 Position",
+  "VariSpeed1 Mode",
+  "VariSpeed1 Range",
+  "LFO1 On/Off",
+  "LFO1 Range",
+  "LFO1 Rate",
+  "LFO1 Sync",
+  "LFO1 Rate Sync",
+  "LFO1 Shape",
+  "ADT1 Pan",
+  "ADT1 Drive",
+  "ADT1 Mute",
+  "ADT1 Phase",
+  "ADT1 Level",
+  "Source Pan",
+  "Source Drive",
+  "Source Mute",
+  "Source Phase",
+  "Source Level",
+  "VariSpeed2",
+  "ADT2 Position",
+  "VariSpeed2 Mode",
+  "VariSpeed2 Range",
+  "LFO2 On/Off",
+  "LFO2 Range",
+  "LFO2 Rate",
+  "LFO2 Sync",
+  "LFO2 Rate Sync",
+  "LFO2 Shape",
+  "ADT2 Pan",
+  "ADT2 Drive",
+  "ADT2 Mute",
+  "ADT2 Phase",
+  "ADT2 Level"
+ ],
+ "parameters": [
+  {
+   "title": "VariSpeed1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ADT1 Position",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VariSpeed1 Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VariSpeed1 Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO1 On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO1 Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO1 Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO1 Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO1 Rate Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO1 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ADT1 Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ADT1 Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ADT1 Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ADT1 Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ADT1 Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VariSpeed2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ADT2 Position",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VariSpeed2 Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VariSpeed2 Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO2 On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO2 Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO2 Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO2 Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO2 Rate Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO2 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ADT2 Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ADT2 Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ADT2 Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ADT2 Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ADT2 Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VariSpeed1 Range Anchors",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VariSpeed1_",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VariSpeed1 Slider",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VariSpeed1 Touch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VariSpeed2_",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VariSpeed2 Slider",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VariSpeed2 Touch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VariSpeed2 Range Anchors",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor Stereo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor Mono",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Meter L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Meter R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Clip L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Clip R",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

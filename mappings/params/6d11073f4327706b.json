@@ -1,0 +1,146 @@
+{
+ "format": "AU",
+ "name": "RX 11 Repair Assistant",
+ "shown": [
+  "Global bypass",
+  "Source mode",
+  "De-clip bypass",
+  "De-clip threshold",
+  "De-clip output gain",
+  "De-clip limiter",
+  "Clean up bypass",
+  "De-click bypass",
+  "De-hum bypass",
+  "De-noise amount",
+  "De-reverb amount",
+  "De-squeak amount",
+  "De-pick bypass",
+  "De-ess bypass",
+  "De-ess cutoff",
+  "De-ess shaping",
+  "De-ess threshold",
+  "De-ess speed",
+  "Tone bypass",
+  "Tone amount",
+  "Tone mode",
+  "Tone lo-cut",
+  "Tone hi-cut"
+ ],
+ "parameters": [
+  {
+   "title": "Global bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-clip bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-clip threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-clip output gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-clip limiter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clean up bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-click bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-hum bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-noise amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-reverb amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-squeak amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-pick bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-ess bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-ess cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-ess shaping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-ess threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-ess speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone lo-cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone hi-cut",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

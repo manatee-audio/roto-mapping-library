@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "UAD Precision De-Esser",
+ "shown": [
+  "Thresh",
+  "Speed",
+  "Freq",
+  "Solo",
+  "Width",
+  "Split",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Split",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

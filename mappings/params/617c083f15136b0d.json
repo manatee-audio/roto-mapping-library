@@ -1,0 +1,74 @@
+{
+ "format": "AU",
+ "name": "Ampeg SVTVR Classic",
+ "shown": [
+  "Bypass",
+  "Preset",
+  "Input",
+  "PowerSoak",
+  "RecChain",
+  "InputType",
+  "Ch2UltraHi",
+  "Ch2UltraLow",
+  "Ch2Volume",
+  "Ch2Treble",
+  "Ch2Bass"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PowerSoak",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RecChain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "InputType",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2UltraHi",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2UltraLow",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Bass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

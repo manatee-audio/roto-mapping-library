@@ -1,0 +1,26 @@
+{
+ "format": "AU",
+ "name": "UAD Studio D Chorus",
+ "shown": [
+  "Mod Mode",
+  "Input Mode",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Mod Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

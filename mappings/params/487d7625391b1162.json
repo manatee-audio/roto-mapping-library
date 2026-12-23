@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "kHs Transient Shaper",
+ "shown": [
+  "Attack",
+  "Pump",
+  "Sustain",
+  "Speed",
+  "Clip",
+  "Enabled"
+ ],
+ "parameters": [
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pump",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

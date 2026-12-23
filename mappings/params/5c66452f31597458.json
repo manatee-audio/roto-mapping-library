@@ -1,0 +1,176 @@
+{
+ "format": "AU",
+ "name": "VISION 4X",
+ "shown": [
+  "Waveform Mode",
+  "Spectrum Speed",
+  "Waveform Highlight",
+  "Spectrum Maximum Frequency",
+  "Time Factor",
+  "Sync",
+  "Spectrum Highlight Gate",
+  "Spectrum Flatten",
+  "Spectrum Minimum Frequency",
+  "Spectrum Reference",
+  "Spectrum Maximum Db",
+  "Spectrum Minimum Db",
+  "Map Curve",
+  "Ms Time Factor",
+  "Rotate",
+  "Bar Graph Highlight",
+  "Colour Map",
+  "Spectrum Bars",
+  "Spectrum Mode",
+  "Midi Trigger",
+  "Spectrum Peak Hold",
+  "Spectrum Highlight Time",
+  "Listen",
+  "Waveform VU Speed",
+  "Waveform Headroom",
+  "Overlay",
+  "Map Bias",
+  "Time Multiplier"
+ ],
+ "parameters": [
+  {
+   "title": "Waveform Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectrum Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Waveform Highlight",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectrum Maximum Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time Factor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectrum Highlight Gate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectrum Flatten",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectrum Minimum Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectrum Reference",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectrum Maximum Db",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectrum Minimum Db",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Map Curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ms Time Factor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rotate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bar Graph Highlight",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Colour Map",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectrum Bars",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectrum Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Midi Trigger",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectrum Peak Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectrum Highlight Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Waveform VU Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Waveform Headroom",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Overlay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Map Bias",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time Multiplier",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

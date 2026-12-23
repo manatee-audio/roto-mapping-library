@@ -1,0 +1,86 @@
+{
+ "format": "AU",
+ "name": "Surge XT Effects",
+ "shown": [
+  "Input Channel",
+  "Delay Time Left",
+  "Delay Time Right",
+  "Feedback/EQ Feedback",
+  "Feedback/EQ Crossfeed",
+  "Feedback/EQ Low Cut",
+  "Feedback/EQ High Cut",
+  "Modulation Rate",
+  "Modulation Depth",
+  "Output Width",
+  "Output Mix",
+  "- -",
+  "FX Type"
+ ],
+ "parameters": [
+  {
+   "title": "Input Channel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback/EQ Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback/EQ Crossfeed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback/EQ Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback/EQ High Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modulation Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modulation Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "- -",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FX Type",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

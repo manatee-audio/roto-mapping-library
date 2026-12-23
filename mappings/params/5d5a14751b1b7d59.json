@@ -1,0 +1,80 @@
+{
+ "format": "AU",
+ "name": "VM SD-PE1",
+ "shown": [
+  "Bypass",
+  "Tube Saturation",
+  "High Atten Frequency",
+  "High Atten Amount",
+  "High Boost Frequency",
+  "High Boost Amount",
+  "High Boost Bandwidth",
+  "Low Atten Amount",
+  "Low Frequency",
+  "Low Boost Amount",
+  "Main Input Gain",
+  "Main Output Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Tube Saturation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Atten Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Atten Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Boost Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Boost Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Boost Bandwidth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Atten Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Boost Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

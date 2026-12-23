@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "kHs Ring Mod",
+ "shown": [
+  "Enabled",
+  "Frequency",
+  "Spread",
+  "Mix",
+  "Bias",
+  "Rectify"
+ ],
+ "parameters": [
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spread",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bias",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rectify",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

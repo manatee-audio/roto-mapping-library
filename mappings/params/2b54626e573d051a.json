@@ -1,0 +1,192 @@
+{
+ "format": "AU",
+ "name": "H-Delay (m->s)",
+ "shown": [
+  "Delay Sec",
+  "Delay BPM",
+  "Feedback",
+  "PingPong",
+  "Sync",
+  "Mix",
+  "Output",
+  "Analog",
+  "LoFi",
+  "Rate",
+  "Depth",
+  "HiPass",
+  "LoPass",
+  "Phase L",
+  "Phase R",
+  "BPM",
+  "Ping Pong Start Direction",
+  "Delay Sec R",
+  "Delay BPM R"
+ ],
+ "parameters": [
+  {
+   "title": "Delay Sec",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay BPM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PingPong",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analog",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LoFi",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiPass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LoPass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BPM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ping Pong Start Direction",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Sec R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay BPM R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Sec Display",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay BPM Display",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dual",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BPM DUAL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LabelL_R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Sec L Dual Display",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Sec R Display",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay BPM L Dual Display",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay BPM R Display",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

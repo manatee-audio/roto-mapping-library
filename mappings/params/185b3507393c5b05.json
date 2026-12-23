@@ -1,0 +1,92 @@
+{
+ "format": "AU",
+ "name": "ANINA",
+ "shown": [
+  "Delta",
+  "Sidechain",
+  "Gate Amount",
+  "Amount",
+  "Attack",
+  "Blocksize",
+  "Freeze",
+  "Gain In",
+  "High Cut",
+  "Low Cut",
+  "Release",
+  "Toggle Overlay",
+  "Gain Out",
+  "Tilt Amount"
+ ],
+ "parameters": [
+  {
+   "title": "Delta",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Blocksize",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freeze",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Toggle Overlay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tilt Amount",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "format": "AU",
+ "name": "Bass Rider Live (s)",
+ "shown": [
+  "Spill",
+  "Range Max",
+  "Range Min",
+  "Output",
+  "Sensitivity",
+  "Target",
+  "Idle",
+  "Response",
+  "Artifacts"
+ ],
+ "parameters": [
+  {
+   "title": "Spill",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Range Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Range Min",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Target",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Idle",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Response",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Artifacts",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rider Fader",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "UserTouchHidden",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OutputClipLED",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IdleHover",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

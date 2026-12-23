@@ -1,0 +1,32 @@
+{
+ "format": "AU",
+ "name": "RX 11 Mouth De-click",
+ "shown": [
+  "Sensitivity",
+  "Frequency skew",
+  "Output clicks only",
+  "Global bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frequency skew",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output clicks only",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

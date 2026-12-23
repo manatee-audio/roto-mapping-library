@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "Devil-Loc Deluxe",
+ "shown": [
+  "Bypass",
+  "Crush",
+  "Crunch",
+  "Mix",
+  "Darkness",
+  "Release"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Crush",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crunch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Darkness",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

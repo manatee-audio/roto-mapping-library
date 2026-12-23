@@ -1,0 +1,26 @@
+{
+ "format": "AU",
+ "name": "Sausage Fattener",
+ "shown": [
+  "Fattness",
+  "Color",
+  "Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Fattness",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

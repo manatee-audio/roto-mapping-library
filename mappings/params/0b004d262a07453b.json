@@ -1,0 +1,266 @@
+{
+ "format": "AU",
+ "name": "Model 84 Polyphonic Synthesizer",
+ "shown": [
+  "LFO Rate",
+  "LFO Delay",
+  "DCO Range",
+  "DCO LFO",
+  "DCO PW",
+  "DCO PWM",
+  "DCO Square",
+  "DCO Sawtooth",
+  "DCO Sub",
+  "DCO Noise",
+  "LPF Freq",
+  "LPF Res",
+  "LPF Env Mode",
+  "LPF Env",
+  "LPF LFO",
+  "LPF Track",
+  "VCA Mode",
+  "VCA Level",
+  "ENV Attack",
+  "ENV Decay",
+  "ENV Sustain",
+  "ENV Release",
+  "EQ Freq",
+  "CHORUS Mode",
+  "PITCH",
+  "MOD",
+  "PITCH DCO",
+  "PITCH LPF",
+  "MOD LFO",
+  "GLIDE Time",
+  "VOICING Mode",
+  "Volume",
+  "VELOCITY Filter",
+  "VELOCITY Amp",
+  "VELOCITY PW",
+  "CHORUS Mono/Stereo",
+  "AFTERTOUCH Filter",
+  "AFTERTOUCH Amp",
+  "AFTERTOUCH PW",
+  "UNISON Spread",
+  "UNISON Mode",
+  "Tune",
+  "View"
+ ],
+ "parameters": [
+  {
+   "title": "LFO Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DCO Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DCO LFO",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DCO PW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DCO PWM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DCO Square",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DCO Sawtooth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DCO Sub",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DCO Noise",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF Res",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF Env Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF Env",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF LFO",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF Track",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCA Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCA Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ENV Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ENV Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ENV Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ENV Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CHORUS Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PITCH",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MOD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PITCH DCO",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PITCH LPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MOD LFO",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GLIDE Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VOICING Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VELOCITY Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VELOCITY Amp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VELOCITY PW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CHORUS Mono/Stereo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AFTERTOUCH Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AFTERTOUCH Amp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AFTERTOUCH PW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "UNISON Spread",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "UNISON Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tune",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "View",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

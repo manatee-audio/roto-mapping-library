@@ -1,0 +1,374 @@
+{
+ "format": "AU",
+ "name": "Retro Fi (m)",
+ "shown": [
+  "RetroFi Bypass",
+  "Device",
+  "Tone",
+  "Styler",
+  "Squash",
+  "Ringer",
+  "Device Mix",
+  "Space Bypass",
+  "Reverb Bypass",
+  "Reverb Type",
+  "Reverb Level",
+  "Echo Bypass",
+  "Echo Time MS",
+  "Echo Time BPM",
+  "Echo Feedback",
+  "Echo Level",
+  "Space Mix",
+  "Noise Bypass",
+  "Noise Type",
+  "Threshold",
+  "Gate Type",
+  "Noise Level",
+  "PrePost Space",
+  "Mechanics Bypass",
+  "Wow A",
+  "Wow B",
+  "Wobble A",
+  "Wobble B",
+  "Speed A",
+  "Speed B",
+  "Input Gain",
+  "LP",
+  "HP",
+  "Output Gain",
+  "Sync Type",
+  "BPM"
+ ],
+ "parameters": [
+  {
+   "title": "RetroFi Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Device",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Styler",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Squash",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ringer",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Device Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Time MS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Time BPM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PrePost Space",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mechanics Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wobble A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wobble B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BPM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Device Plots",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Device 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Device 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Device 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Device 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Disabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Device MixLock",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Length",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync Type BPM Host",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync Type BPM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync Type BPM MS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise Type Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise Gate LED",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Styler 80s",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Styler 70s",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Styler 60s",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Styler 50s",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space MixLock",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PrePost Space Pre",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PrePost Space Post",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Type Ducker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Type Gate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Type Spring",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Type Plate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay BPM Display",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Sec Display",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Squash Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ringer Led",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

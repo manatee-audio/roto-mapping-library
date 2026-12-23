@@ -1,0 +1,68 @@
+{
+ "format": "AU",
+ "name": "SAND3PREZL x64",
+ "shown": [
+  "INPUT_TRIM",
+  "OUTPUT",
+  "PRE_KNOB",
+  "BYPASS",
+  "PRE_SEL",
+  "Reserved",
+  "Reserved",
+  "Reserved",
+  "Reserved",
+  "Reserved"
+ ],
+ "parameters": [
+  {
+   "title": "INPUT_TRIM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUTPUT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PRE_KNOB",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BYPASS",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "PRE_SEL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

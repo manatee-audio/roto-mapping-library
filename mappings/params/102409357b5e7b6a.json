@@ -1,0 +1,20 @@
+{
+ "format": "AU",
+ "name": "Saturation Knob",
+ "shown": [
+  "Saturation",
+  "Saturation Type"
+ ],
+ "parameters": [
+  {
+   "title": "Saturation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturation Type",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

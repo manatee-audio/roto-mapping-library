@@ -1,0 +1,332 @@
+{
+ "format": "AU",
+ "name": "SSL X-Delay",
+ "shown": [
+  "Kill",
+  "Tap 3 Ping Pong",
+  "Saturation",
+  "Width",
+  "Tap 4 Rhythm",
+  "Tap 4 Free/Sync",
+  "Tap 2 Division",
+  "Tap 1 Pan",
+  "Tap 2 Pan",
+  "Tap 3 Pan",
+  "Tap 4 Pan",
+  "Tap 4 Ping Pong",
+  "Multiplier IN",
+  "Tap 2 Rhythm",
+  "Tap 2 Free/Sync",
+  "High Pass Filter",
+  "Tap 3 Division",
+  "Output Gain",
+  "Tap 1 Ping Pong Pan",
+  "Tap 2 Ping Pong Pan",
+  "Tap 1 IN",
+  "Tap 2 IN",
+  "Tap 3 IN",
+  "Tap 4 IN",
+  "Tap 1 Level",
+  "Tap 2 Level",
+  "Tap 4 Division",
+  "Tap 3 Level",
+  "Tap 3 Ping Pong Pan",
+  "Tap 4 Level",
+  "Mix",
+  "Multiplier",
+  "Modulation",
+  "Tap 4 Ping Pong Pan",
+  "Diffusion",
+  "De-esser",
+  "Tap 3 Rhythm",
+  "Tap 3 Free/Sync",
+  "Tap 1 Ping Pong",
+  "Tap 4 Time",
+  "Input Gain",
+  "Tap 3 Time",
+  "Internal BPM",
+  "Tap 1 Rhythm",
+  "Tap 1 Free/Sync",
+  "Tap 2 Ping Pong",
+  "Tap 2 Time",
+  "Sync to Host",
+  "Bypass",
+  "Feedback",
+  "Low Pass Filter",
+  "Tap 1 Division",
+  "Freeze",
+  "Tap 1 Time"
+ ],
+ "parameters": [
+  {
+   "title": "Kill",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 3 Ping Pong",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 4 Rhythm",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 4 Free/Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 2 Division",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 1 Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 2 Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 3 Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 4 Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 4 Ping Pong",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Multiplier IN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 2 Rhythm",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 2 Free/Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Pass Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 3 Division",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 1 Ping Pong Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 2 Ping Pong Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 1 IN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 2 IN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 3 IN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 4 IN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 1 Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 2 Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 4 Division",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 3 Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 3 Ping Pong Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 4 Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Multiplier",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modulation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 4 Ping Pong Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Diffusion",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-esser",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 3 Rhythm",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 3 Free/Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 1 Ping Pong",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 4 Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 3 Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Internal BPM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 1 Rhythm",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 1 Free/Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 2 Ping Pong",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 2 Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync to Host",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Pass Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 1 Division",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freeze",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 1 Time",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

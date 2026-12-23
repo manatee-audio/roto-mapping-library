@@ -1,0 +1,80 @@
+{
+ "format": "AU",
+ "name": "VerbSuite Classics",
+ "shown": [
+  "Bypass",
+  "EQ On/Off",
+  "Low EQ Gain",
+  "Mid EQ Gain",
+  "High EQ Gain",
+  "Reverb Decay",
+  "Reverb Attack",
+  "Reverb Pre-Delay",
+  "Chorus Level",
+  "Reverb Width",
+  "Output Gain",
+  "Dry/Wet"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "EQ On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low EQ Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid EQ Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High EQ Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Pre-Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

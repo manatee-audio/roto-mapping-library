@@ -1,0 +1,100 @@
+{
+ "format": "AU",
+ "name": "Kramer PIE (s)",
+ "shown": [
+  "Decay",
+  "Threshold",
+  "Ratio",
+  "Analog",
+  "Output",
+  "Meter Select",
+  "VU Calibrate"
+ ],
+ "parameters": [
+  {
+   "title": "Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analog",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Calibrate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold 24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold 16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analog_50Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analog_60Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analog_Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Select_Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Select_GR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Select_Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Clip",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

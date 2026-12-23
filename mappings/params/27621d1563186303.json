@@ -1,0 +1,20 @@
+{
+ "format": "AU",
+ "name": "Eternal Return",
+ "shown": [
+  "Amount",
+  "Pitch"
+ ],
+ "parameters": [
+  {
+   "title": "Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

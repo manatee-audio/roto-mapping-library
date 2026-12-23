@@ -1,0 +1,171 @@
+{
+ "format": "AU",
+ "name": "Pancz",
+ "shown": [
+  "Air",
+  "Mix",
+  "NYC",
+  "L/SC",
+  "Threshold",
+  "Transient SB",
+  "Output Gain",
+  "Single/Multi",
+  "Presence",
+  "Tail MB 1",
+  "Tail MB 2",
+  "Tail MB 3",
+  "Transient MB 1",
+  "Transient MB 2",
+  "Transient MB 3",
+  "Input Gain",
+  "Tail SB",
+  "Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Air",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "NYC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/SC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Off Param 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Off Param 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Off Param 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient SB",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freq Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Solo Button 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Solo Button 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Solo Button 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Single/Multi",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tail MB 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tail MB 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tail MB 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient MB 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient MB 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient MB 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mute Button 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mute Button 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mute Button 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freq High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tail SB",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  }
+ ]
+}

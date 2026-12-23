@@ -1,0 +1,170 @@
+{
+ "format": "AU",
+ "name": "Ozone 11 Stabilizer",
+ "shown": [
+  "GAIN: Input L (Locked)",
+  "GAIN: Input L (Unlocked)",
+  "GAIN: Input R (Unlocked)",
+  "GAIN: Output L (Locked)",
+  "GAIN: Output L (Unlocked)",
+  "GAIN: Output R (Unlocked)",
+  "Global Bypass",
+  "STBL: Bypass",
+  "STBL: Tame Transients On/Off",
+  "STBL: Stereo/Main Amount",
+  "STBL: Stereo/Main Speed (Shape Mode)",
+  "STBL: Stereo/Main Smoothing",
+  "STBL: Stereo/Main Sensitivity",
+  "STBL: Stereo/Main Speed (Cut Mode)",
+  "STBL: Stereo/Main Low Amount",
+  "STBL: Stereo/Main Mid Amount",
+  "STBL: Stereo/Main High Amount",
+  "STBL: Stereo/Main Bypass",
+  "STBL: Aux Amount",
+  "STBL: Aux Speed (Shape Mode)",
+  "STBL: Aux Smoothing",
+  "STBL: Aux Sensitivity",
+  "STBL: Aux Speed (Cut Mode)",
+  "STBL: Aux Low Amount",
+  "STBL: Aux Mid Amount",
+  "STBL: Aux High Amount",
+  "STBL: Aux Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "GAIN: Input L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Tame Transients On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Stereo/Main Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Stereo/Main Speed (Shape Mode)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Stereo/Main Smoothing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Stereo/Main Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Stereo/Main Speed (Cut Mode)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Stereo/Main Low Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Stereo/Main Mid Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Stereo/Main High Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Stereo/Main Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Aux Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Aux Speed (Shape Mode)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Aux Smoothing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Aux Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Aux Speed (Cut Mode)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Aux Low Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Aux Mid Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Aux High Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "STBL: Aux Bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

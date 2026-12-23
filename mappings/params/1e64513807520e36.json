@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "UAD Manley Reference Mic Preamp",
+ "shown": [
+  "Source Select",
+  "Low Cut",
+  "Polarity",
+  "Pad",
+  "Input",
+  "Gain",
+  "Transformer",
+  "Output",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Source Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Polarity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pad",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transformer",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

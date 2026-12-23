@@ -1,0 +1,122 @@
+{
+ "format": "AU",
+ "name": "VM FG-Dynamics",
+ "shown": [
+  "Bypass",
+  "Comp Knee",
+  "Comp Ratio",
+  "Comp Threshold",
+  "Comp Linear Release",
+  "Comp Fast Attack",
+  "Comp Release",
+  "Gate Range",
+  "Gate Threshold",
+  "Expander",
+  "Gate Fast Attack",
+  "Gate Release",
+  "Mix",
+  "Stereo Link",
+  "Output Gain",
+  "Sidechain Input",
+  "Main Input Gain",
+  "Main Output Gain",
+  "Sidechain Ext Input Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Comp Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Linear Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Fast Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expander",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Fast Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Ext Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

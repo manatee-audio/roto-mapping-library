@@ -1,0 +1,86 @@
+{
+ "format": "AU",
+ "name": "UAD API 560",
+ "shown": [
+  "16K",
+  "8K",
+  "4K",
+  "2K",
+  "1K",
+  "500",
+  "250",
+  "125",
+  "63",
+  "31",
+  "Output",
+  "EQ In",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "16K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "8K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "4K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "2K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "500",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "250",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "125",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "63",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "31",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

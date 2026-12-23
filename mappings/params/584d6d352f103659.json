@@ -1,0 +1,65 @@
+{
+ "format": "AU",
+ "name": "MB MixHead",
+ "shown": [
+  "Master Bypass",
+  "Out Gain",
+  "In Gain",
+  "Drive",
+  "High Tape Speed",
+  "HF Adjust",
+  "AB Blend"
+ ],
+ "parameters": [
+  {
+   "title": "Master Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Tape Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Adjust",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Invert Gain Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable Output Hard Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AB Blend",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OS Ratio",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

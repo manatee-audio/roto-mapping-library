@@ -1,0 +1,206 @@
+{
+ "format": "AU",
+ "name": "CLA-3A (s)",
+ "shown": [
+  "Gain",
+  "Peak Reduction",
+  "VU Display",
+  "Comp/Limiter",
+  "Analog",
+  "Hi Freq",
+  "Mix",
+  "Trim"
+ ],
+ "parameters": [
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Peak Reduction",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Display",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp/Limiter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analog",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU GR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Peak Reduction_0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Peak Reduction_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Peak Reduction_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Peak Reduction_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Peak Reduction_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Peak Reduction_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Peak Reduction_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Peak Reduction_7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Peak Reduction_8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Peak Reduction_9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Peak Reduction_10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Display In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Display GR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Display Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp/Limiter Comp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp/Limiter Limiter",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

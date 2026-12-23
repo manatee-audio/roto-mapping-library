@@ -1,0 +1,54 @@
+{
+ "format": "AU",
+ "name": "SoftLimit",
+ "shown": [
+  "Input",
+  "Output",
+  "Soft Limit",
+  "Threshold",
+  "Auto Makeup",
+  "Oversampling"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Soft Limit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Makeup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oversampling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Indexed",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

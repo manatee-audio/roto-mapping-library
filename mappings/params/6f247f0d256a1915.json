@@ -1,0 +1,61 @@
+{
+ "format": "AU",
+ "name": "bx_cleansweep V2",
+ "shown": [
+  "Bypass",
+  "Setting",
+  "Phase Rev.",
+  "Input Gain",
+  "Highpass Cutoff",
+  "Lowpass Cutoff",
+  "Highpass On/Off",
+  "Lowpass On/Off"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Setting",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Rev.",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highpass Cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lowpass Cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highpass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lowpass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Peak Meter",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

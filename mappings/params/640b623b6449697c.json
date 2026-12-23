@@ -1,0 +1,118 @@
+{
+ "format": "AU",
+ "name": "Vocal Rider Live (s)",
+ "shown": [
+  "Target",
+  "Vocal Sensitivity",
+  "Music Sensitivity",
+  "Range Max",
+  "Idle",
+  "Range Min",
+  "Rider Fader",
+  "Output",
+  "Attack",
+  "Spill"
+ ],
+ "parameters": [
+  {
+   "title": "Target",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vocal Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Music Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Range Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Idle",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Range Min",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rider Fader",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PlaybackLoudness",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VocalsLoudness",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VADThreshLED",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Park On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Automation Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OutputClipLED",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "UserTouchHidden",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IdleHover",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

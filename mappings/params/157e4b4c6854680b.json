@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "RX 11 Dialogue Isolate",
+ "shown": [
+  "Dialogue Gain",
+  "Reverb Gain",
+  "Noise Gain",
+  "Sensitivity",
+  "Band 1 Amount",
+  "Band 2 Amount",
+  "Band 3 Amount",
+  "Band 4 Amount",
+  "Global bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Dialogue Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

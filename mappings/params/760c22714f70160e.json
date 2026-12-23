@@ -1,0 +1,20 @@
+{
+ "format": "AU",
+ "name": "Wide Awake",
+ "shown": [
+  "Range",
+  "Amount"
+ ],
+ "parameters": [
+  {
+   "title": "Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amount",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

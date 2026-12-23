@@ -1,0 +1,320 @@
+{
+ "format": "AU",
+ "name": "UADx Hitsville EQ Mastering",
+ "shown": [
+  "Ctrl Link",
+  "Filter",
+  "Left Byp",
+  "Left Speed",
+  "L1-Gain",
+  "L1-Dip/Pk",
+  "L1-Freq",
+  "L2-Gain",
+  "L2-Dip/Pk",
+  "L2-Freq",
+  "L3-Gain",
+  "L3-Dip/Pk",
+  "L3-Freq",
+  "L4-Gain",
+  "L4-Dip/Pk",
+  "L4-Freq",
+  "L5-Gain",
+  "L5-Dip/Pk",
+  "L5-Freq",
+  "L6-Gain",
+  "L6-Dip/Pk",
+  "L6-Freq",
+  "L7-Gain",
+  "L7-Dip/Pk",
+  "L7-Freq",
+  "Left Gain",
+  "Right Byp",
+  "Right Speed",
+  "R1-Gain",
+  "R1-Dip/Pk",
+  "R1-Freq",
+  "R2-Gain",
+  "R2-Dip/Pk",
+  "R2-Freq",
+  "R3-Gain",
+  "R3-Dip/Pk",
+  "R3-Freq",
+  "R4-Gain",
+  "R4-Dip/Pk",
+  "R4-Freq",
+  "R5-Gain",
+  "R5-Dip/Pk",
+  "R5-Freq",
+  "R6-Gain",
+  "R6-Dip/Pk",
+  "R6-Freq",
+  "R7-Gain",
+  "R7-Dip/Pk",
+  "R7-Freq",
+  "Right Gain",
+  "Mid Side",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Ctrl Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Byp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L1-Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L1-Dip/Pk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L1-Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L2-Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L2-Dip/Pk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L2-Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L3-Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L3-Dip/Pk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L3-Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L4-Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L4-Dip/Pk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L4-Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L5-Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L5-Dip/Pk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L5-Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L6-Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L6-Dip/Pk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L6-Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L7-Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L7-Dip/Pk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L7-Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Right Byp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Right Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R1-Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R1-Dip/Pk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R1-Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R2-Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R2-Dip/Pk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R2-Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R3-Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R3-Dip/Pk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R3-Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R4-Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R4-Dip/Pk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R4-Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R5-Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R5-Dip/Pk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R5-Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R6-Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R6-Dip/Pk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R6-Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R7-Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R7-Dip/Pk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R7-Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Right Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

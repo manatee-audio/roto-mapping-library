@@ -1,0 +1,68 @@
+{
+ "format": "AU",
+ "name": "trueBalance",
+ "shown": [
+  "Analyzer Resolution",
+  "Analyzer Speed",
+  "Bypass On/Off",
+  "Pause Measurement",
+  "Spectral Lower Limit",
+  "Spectral Upper Limit",
+  "Reference Zone Mode",
+  "Reference Zone Value",
+  "Spectral Reference Item",
+  "Reference Target Selector"
+ ],
+ "parameters": [
+  {
+   "title": "Analyzer Resolution",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analyzer Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pause Measurement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectral Lower Limit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectral Upper Limit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reference Zone Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reference Zone Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectral Reference Item",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reference Target Selector",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

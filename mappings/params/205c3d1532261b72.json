@@ -1,0 +1,132 @@
+{
+ "format": "AU",
+ "name": "MannyM TripleD (s)",
+ "shown": [
+  "Input Gain",
+  "DeBoxy Thresh",
+  "DeBoxy Freq",
+  "DeBoxy Bypass",
+  "DeBoxy Listen",
+  "DeHarsh Thresh",
+  "DeHarsh Freq",
+  "DeHarsh Bypass",
+  "DeHarsh Listen",
+  "DeEss Thresh",
+  "DeEss Freq",
+  "DeEss Bypass",
+  "DeEss Listen",
+  "Output Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeBoxy Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeBoxy Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeBoxy Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeBoxy Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeHarsh Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeHarsh Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeHarsh Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeHarsh Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeEss Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeEss Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeEss Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeEss Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input VU Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeBoxy Atten",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeHarsh Atten",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeEss Atten",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Slots Container",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

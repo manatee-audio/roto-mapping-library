@@ -1,0 +1,742 @@
+{
+ "format": "AU",
+ "name": "Bass Fingers (0->2)",
+ "shown": [
+  "Vintage/Modern",
+  "Low Boost",
+  "Sub Octave",
+  "Release/Decay Level",
+  "Mechanical",
+  "Amp Type",
+  "EQ Bass",
+  "EQ Lo Mid",
+  "EQ Hi Mid",
+  "EQ Treble",
+  "Direct",
+  "Amp",
+  "Limiter",
+  "Output",
+  "Comp Amount",
+  "Comp Ratio",
+  "Comp On/Off",
+  "Drive Mix",
+  "Drive Type",
+  "Drive Gain",
+  "Drive On/Off",
+  "Wah Freq",
+  "Wah Sens",
+  "Wah Res",
+  "Wah Speed",
+  "Wah On/Off",
+  "Phaser Mix",
+  "Phaser Depth",
+  "Phaser Rate",
+  "Phaser On/Off",
+  "Chorus On/Off",
+  "Chorus Mix",
+  "Chorus Depth",
+  "Delay Mix",
+  "Delay Time",
+  "Delay Feedback",
+  "Delay On/Off",
+  "Reverb On/Off",
+  "Reverb Mix",
+  "Reverb Time",
+  "RR Mode",
+  "Transpose",
+  "Vel To Vol",
+  "Velocity Curve",
+  "Modulation Depth",
+  "Modulation Rate",
+  "Force Open E",
+  "Force Open A",
+  "Force Open D",
+  "Force Open G",
+  "Legato Type",
+  "Position",
+  "Tune",
+  "Wah Trigger",
+  "Velocity Min",
+  "Velocity Max",
+  "String Range Min",
+  "String Range Max",
+  "Mono Mode"
+ ],
+ "parameters": [
+  {
+   "title": "Vintage/Modern",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Boost",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sub Octave",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release/Decay Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mechanical",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amp Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Lo Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Direct",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limiter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wah Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wah Sens",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wah Res",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wah Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wah On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phaser Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phaser Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phaser Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phaser On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RR Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transpose",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vel To Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Velocity Curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modulation Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modulation Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Force Open E",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Force Open A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Force Open D",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Force Open G",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Legato Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Position",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tune",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wah Trigger",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Velocity Min",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Velocity Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "String Range Min",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "String Range Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mono Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Back",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Forward",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amp Type Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stomps Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amp Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Effects Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limiter Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Finger Position Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Position Select Slider",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Amount Knob",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Ratio Knob",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive Type LoGn",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive Type HiGn",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive Type Fuzz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wah Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phaser Mix Knob",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phaser Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Mix Knob",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Time Knob",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RR Mode Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transpose Minus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transpose Plus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Legato Type Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pedalboard Collapse/Expand",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI Collapse/Expand",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Articulation Collapse/Expand",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stomps Disabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Effects Disabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Progress Bar",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Folder Selection",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vel Box",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Load Message Display",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wah Trigger In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wah Trigger Key",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dead Notes",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Velocity Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch On\\Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch BG",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyboard",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch C0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch C0 Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch C0 Sharp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch C0 Sharp Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch D0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch D0 Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch D0 Sharp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch D0 Sharp Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch E0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch E0 Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch F0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch F0 Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch F0 Sharp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch F0 Sharp Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch G0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch G0 Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch G0 Sharp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch G0 Sharp Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch A0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch A0 Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch A0 SHARP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch A0 Sharp Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyswitch Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "String Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "String Range Fret Min",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "String Range Fret Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Fretboard",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Folder Full Path",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

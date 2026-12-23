@@ -1,0 +1,173 @@
+{
+ "format": "AU",
+ "name": "JJP-Guitars (m->s)",
+ "shown": [
+  "Type",
+  "Sensitivity",
+  "Pan",
+  "Lows",
+  "Highs",
+  "Compress",
+  "Phase",
+  "Main",
+  "Main Mute",
+  "Edge",
+  "Edge Mute",
+  "Warm",
+  "Warm Mute",
+  "Sustain",
+  "Sustain Mute",
+  "Doubler",
+  "Doubler Mute",
+  "Verb",
+  "Verb Mute",
+  "Attack",
+  "Attack Mute",
+  "Presence",
+  "Presence Mute",
+  "Master",
+  "Meter Switch"
+ ],
+ "parameters": [
+  {
+   "title": "Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lows",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highs",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Edge",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Edge Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warm",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warm Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sustain Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Doubler",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Doubler Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Verb",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Verb Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Switch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Clip",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

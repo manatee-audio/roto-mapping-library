@@ -1,0 +1,91 @@
+{
+ "format": "VST",
+ "name": "SPL BiG",
+ "shown": [
+  "Power",
+  "Bank",
+  "BiGness",
+  "Range",
+  "Stage",
+  "Bass Boost Active",
+  "Monitoring",
+  "Mono Maker",
+  "Output Gain",
+  "Auto Gain",
+  "Pan Mid",
+  "Pan Side",
+  "Stereo Balance"
+ ],
+ "parameters": [
+  {
+   "title": "Power",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Bank",
+   "stepCount": 3,
+   "bypass": false
+  },
+  {
+   "title": "BiGness",
+   "stepCount": 40,
+   "bypass": false
+  },
+  {
+   "title": "Range",
+   "stepCount": 40,
+   "bypass": false
+  },
+  {
+   "title": "Stage",
+   "stepCount": 40,
+   "bypass": false
+  },
+  {
+   "title": "Bass Boost Active",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Monitoring",
+   "stepCount": 2,
+   "bypass": false
+  },
+  {
+   "title": "Mono Maker",
+   "stepCount": 100,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 100,
+   "bypass": false
+  },
+  {
+   "title": "Auto Gain",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Pan Mid",
+   "stepCount": 100,
+   "bypass": false
+  },
+  {
+   "title": "Pan Side",
+   "stepCount": 100,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Balance",
+   "stepCount": 100,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

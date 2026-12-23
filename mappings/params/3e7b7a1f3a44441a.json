@@ -1,0 +1,103 @@
+{
+ "format": "AU",
+ "name": "UADx Dream 65 Reverb Amp",
+ "shown": [
+  "Input",
+  "Volume",
+  "Treble",
+  "Bass",
+  "Reverb Enable",
+  "Reverb",
+  "Vibrato Enable",
+  "Speed",
+  "Intensity",
+  "Amp Mod",
+  "Boost Enable",
+  "Boost Amount",
+  "Bright",
+  "Output",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vibrato Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Intensity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amp Mod",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Boost Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Boost Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cab and Mic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bright",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

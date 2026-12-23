@@ -1,0 +1,247 @@
+{
+ "format": "AU",
+ "name": "Harrison Mastering EQ",
+ "shown": [
+  "Highpass Filter Shape",
+  "200Hz Band",
+  "250Hz Band",
+  "315Hz Band",
+  "400Hz Band",
+  "500Hz Band",
+  "630Hz Band",
+  "800Hz Band",
+  "1kHz Band",
+  "1.3Hz Band",
+  "1.6kHz Band",
+  "2kHz Band",
+  "2.5kHz Band",
+  "3.2kHz Band",
+  "4kHz Band",
+  "5kHz Band",
+  "6.3kHz Band",
+  "8kHz Band",
+  "10kHz Band",
+  "12.5kHz Band",
+  "16kHz Band",
+  "20kHz Band",
+  "Highpass Filter Frequency",
+  "Bypass",
+  "Lowpass Filter Frequency",
+  "Trim",
+  "Lowpass Filter Shape",
+  "20Hz Band",
+  "25Hz Band",
+  "32Hz Band",
+  "40Hz Band",
+  "50Hz Band",
+  "63Hz Band",
+  "80Hz Band",
+  "100Hz Band",
+  "125Hz Band",
+  "160Hz Band",
+  "Highpass Filter In",
+  "Lowpass Filter In"
+ ],
+ "parameters": [
+  {
+   "title": "Highpass Filter Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Momentary Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "200Hz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "250Hz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "315Hz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "400Hz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "500Hz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "630Hz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "800Hz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1kHz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1.3Hz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1.6kHz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "2kHz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "2.5kHz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "3.2kHz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "4kHz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "5kHz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "6.3kHz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "8kHz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "10kHz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "12.5kHz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "16kHz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "20kHz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highpass Filter Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Lowpass Filter Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lowpass Filter Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "20Hz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "25Hz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "32Hz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "40Hz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "50Hz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "63Hz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "80Hz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "100Hz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "125Hz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "160Hz Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highpass Filter In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lowpass Filter In",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

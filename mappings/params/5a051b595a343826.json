@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "RBass (s)",
+ "shown": [
+  "Frequency",
+  "Intensity",
+  "Out Gain",
+  "Orig. In-Out"
+ ],
+ "parameters": [
+  {
+   "title": "Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Intensity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Orig. In-Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MaxxBass VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OriginalBass VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Light",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Skin Type",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "kHs Nonlinear Filter",
+ "shown": [
+  "Filter Type",
+  "Mode",
+  "Cutoff",
+  "Q",
+  "Drive",
+  "Enabled"
+ ],
+ "parameters": [
+  {
+   "title": "Filter Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

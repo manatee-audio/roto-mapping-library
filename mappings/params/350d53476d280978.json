@@ -1,0 +1,111 @@
+{
+ "format": "AU",
+ "name": "SSL autoBUS",
+ "shown": [
+  "Ratio",
+  "Threshold",
+  "Release",
+  "Output Gain",
+  "Audition",
+  "Dry/Wet Mix",
+  "Makeup Gain",
+  "External S/C",
+  "Sidechain HPF",
+  "Auto",
+  "Input Gain",
+  "Attack",
+  "Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Learn",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Style",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Set",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Audition",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "External S/C",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Profile",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain HPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  }
+ ]
+}

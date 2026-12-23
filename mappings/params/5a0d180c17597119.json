@@ -1,0 +1,176 @@
+{
+ "format": "AU",
+ "name": "El Juan Limiter",
+ "shown": [
+  "Release Mode",
+  "Threshold",
+  "Dither Enable",
+  "Tempo Sync Release - Mid",
+  "Stereo Link",
+  "Tempo Sync Release - Stereo / Dual Mono",
+  "Release",
+  "L Input Trim",
+  "Wet/Dry",
+  "R Input Trim",
+  "Threshold",
+  "Release Mode",
+  "Ceiling",
+  "Tempo Sync Release - Side",
+  "Mid Side Emphasis",
+  "Ceiling",
+  "Release Mode",
+  "Dither - Low Resolution - Variable",
+  "Input Shape",
+  "Ceiling",
+  "Release",
+  "Dither Resolution",
+  "Release",
+  "Threshold",
+  "Input Tone",
+  "Width",
+  "Dither - High Resolution - 16bit",
+  "Dither - High Resolution - 24bit"
+ ],
+ "parameters": [
+  {
+   "title": "Release Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dither Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tempo Sync Release - Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tempo Sync Release - Stereo / Dual Mono",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet/Dry",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ceiling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tempo Sync Release - Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Side Emphasis",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ceiling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dither - Low Resolution - Variable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ceiling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dither Resolution",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dither - High Resolution - 16bit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dither - High Resolution - 24bit",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

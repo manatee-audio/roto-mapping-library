@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "Exoverb MICRO",
+ "shown": [
+  "Input Level",
+  "Decay",
+  "Output Level",
+  "Pre Delay",
+  "Reverb",
+  "Dry / Wet",
+  "Early / Late"
+ ],
+ "parameters": [
+  {
+   "title": "Input Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry / Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Early / Late",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

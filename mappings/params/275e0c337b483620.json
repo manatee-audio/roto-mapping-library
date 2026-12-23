@@ -1,0 +1,262 @@
+{
+ "format": "AU",
+ "name": "Abbey Road Saturator (m)",
+ "shown": [
+  "Saturator Type",
+  "Mix",
+  "Blend",
+  "Gain",
+  "Ratio Compander",
+  "LP Cutoff",
+  "HP Cutoff",
+  "VU Cal L",
+  "Meter Select",
+  "Input Gain",
+  "Output",
+  "Compander PhaseFlip",
+  "PreDist State",
+  "PostDist State",
+  "PreDistLoShelvGain",
+  "PreDistHiShelvGain",
+  "PreDistBellGain",
+  "PreDistBellFreq",
+  "PreDistBellQ",
+  "PostDistLoShelvGain",
+  "PostDistHiShelvGain",
+  "PostDistBellGain",
+  "PostDistBellFreq",
+  "PostDistBellQ"
+ ],
+ "parameters": [
+  {
+   "title": "Saturator Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Blend",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio Compander",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP Cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP Cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Cal L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compander PhaseFlip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreDist State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PostDist State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreDistLoShelvGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreDistHiShelvGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreDistBellGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreDistBellFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreDistBellQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PostDistLoShelvGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PostDistHiShelvGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PostDistBellGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PostDistBellFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PostDistBellQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturator Type TG",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturator Type REDD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturator Type Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Knob",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP Cutoff Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP Cutoff 380",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP Cutoff 160",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP Cutoff 80",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP Cutoff 3k",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP Cutoff 1_5k",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP Cutoff 750",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP Cutoff Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Clip In L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Clip Out L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Select In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Select Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Overload",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Overload",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compander PhaseFlip On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreDist State On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PostDist State On",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

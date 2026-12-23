@@ -1,0 +1,354 @@
+{
+ "format": "VST",
+ "name": "Replika XT",
+ "shown": [
+  "Time Mode",
+  "Delay Time",
+  "Ping Pong",
+  "-",
+  "Mix",
+  "Feedback",
+  "In",
+  "Out",
+  "Delay Mode",
+  "Saturation",
+  "Mod Rate",
+  "Mod Depth",
+  "Stereo Mod",
+  "-",
+  "LoCut",
+  "HiCut",
+  "Modulation Mode",
+  "-",
+  "-",
+  "-",
+  "-",
+  "-",
+  "-",
+  "-",
+  "Shuffle",
+  "Feel",
+  "Accent",
+  "-",
+  "-",
+  "-",
+  "-",
+  "-",
+  "Pan dry",
+  "Pan wet",
+  "L/R Offset",
+  "Width",
+  "-",
+  "-",
+  "-",
+  "-",
+  "Single/Dual Mode",
+  "Routing",
+  "PP Reverse",
+  "-",
+  "-",
+  "-",
+  "-",
+  "-",
+  "Ducker Sens",
+  "Ducker Amnt",
+  "Ducker Rls",
+  "-",
+  "-",
+  "MixLock",
+  "Host Sync",
+  "Bpm"
+ ],
+ "parameters": [
+  {
+   "title": "Default",
+   "stepCount": 290,
+   "bypass": false
+  },
+  {
+   "title": "Time Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ping Pong",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Mod",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LoCut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiCut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modulation Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shuffle",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Accent",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan dry",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/R Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Single/Dual Mode",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Routing",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "PP Reverse",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducker Sens",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducker Amnt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducker Rls",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MixLock",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Host Sync",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Bpm",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

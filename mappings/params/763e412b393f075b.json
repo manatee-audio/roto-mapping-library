@@ -1,0 +1,110 @@
+{
+ "format": "AU",
+ "name": "JET x64",
+ "shown": [
+  "Attack",
+  "Release",
+  "Threshold",
+  "Sensitivity",
+  "Internal Sidechain",
+  "External Sidechain",
+  "LF Frequency",
+  "LF Comp Exp",
+  "reserved",
+  "reserved",
+  "LF Gain",
+  "HF Gain",
+  "HF Frequency",
+  "HF Comp Exp",
+  "Stereo Link",
+  "Input",
+  "Output"
+ ],
+ "parameters": [
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Internal Sidechain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "External Sidechain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Comp Exp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Comp Exp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

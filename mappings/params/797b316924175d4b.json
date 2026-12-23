@@ -1,0 +1,26 @@
+{
+ "format": "AU",
+ "name": "UAD Pultec HLF-3C",
+ "shown": [
+  "Low Cut",
+  "High Cut",
+  "Enable"
+ ],
+ "parameters": [
+  {
+   "title": "Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

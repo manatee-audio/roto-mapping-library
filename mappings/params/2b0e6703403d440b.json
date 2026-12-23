@@ -1,0 +1,124 @@
+{
+ "format": "AU",
+ "name": "Harrison MPC Compressor",
+ "shown": [
+  "Release",
+  "Side EQ Q",
+  "Knee",
+  "Side EQ Shape",
+  "External Key",
+  "Bypass",
+  "Sidechain Listen",
+  "Master Threshold",
+  "Depth",
+  "Side EQ In",
+  "Ratio",
+  "Attack",
+  "Side EQ Frequency",
+  "Side EQ Gain",
+  "Makeup",
+  "Program"
+ ],
+ "parameters": [
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Momentary Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Side EQ Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Side EQ Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Peak Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "External Key",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reduction Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Sidechain Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Side EQ In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Side EQ Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Side EQ Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Program",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

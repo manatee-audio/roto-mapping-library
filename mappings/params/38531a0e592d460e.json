@@ -1,0 +1,102 @@
+{
+ "format": "VST",
+ "name": "Supercharger GT",
+ "shown": [
+  "Input Trim",
+  "Detector HP",
+  "SC Mode",
+  "SC Gain",
+  "Saturation",
+  "Saturation Mode",
+  "Compression",
+  "Attack",
+  "Release",
+  "Character",
+  "Character Mode",
+  "Mix",
+  "Stereo Mode",
+  "Output"
+ ],
+ "parameters": [
+  {
+   "title": "Default",
+   "stepCount": 128,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Detector HP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Mode",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "SC Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturation Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compression",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Character",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Character Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

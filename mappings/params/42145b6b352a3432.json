@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "Drawmer S73",
+ "shown": [
+  "Amount",
+  "Air",
+  "Style",
+  "Mix",
+  "Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Air",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Style",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

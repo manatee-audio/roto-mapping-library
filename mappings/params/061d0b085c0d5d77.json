@@ -1,0 +1,64 @@
+{
+ "format": "AU",
+ "name": "Center (s)",
+ "shown": [
+  "Center",
+  "Sides",
+  "Low",
+  "High",
+  "Punch",
+  "Master Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Center",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sides",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Right Output Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Detector Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Detector Meter Mirror",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

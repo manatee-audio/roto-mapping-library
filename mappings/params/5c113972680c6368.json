@@ -1,0 +1,170 @@
+{
+ "format": "AU",
+ "name": "UAD Shadow Hills Mastering Compressor",
+ "shown": [
+  "Bypass",
+  "O Byp 1",
+  "O Thr 1",
+  "O Gain 1",
+  "D Byp 1",
+  "D Thr 1",
+  "D Rat 1",
+  "D Att 1",
+  "D Rec 1",
+  "D Gain 1",
+  "SC Flt 1",
+  "Trans 1",
+  "Meter 1",
+  "O Byp 2",
+  "O Thr 2",
+  "O Gain 2",
+  "D Byp 2",
+  "D Thr 2",
+  "D Rat 2",
+  "D Att 2",
+  "D Rec 2",
+  "D Gain 2",
+  "SC Flt 2",
+  "Trans 2",
+  "Meter 2",
+  "Mode",
+  "VU Ref"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "O Byp 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "O Thr 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "O Gain 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "D Byp 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "D Thr 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "D Rat 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "D Att 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "D Rec 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "D Gain 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Flt 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trans 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "O Byp 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "O Thr 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "O Gain 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "D Byp 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "D Thr 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "D Rat 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "D Att 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "D Rec 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "D Gain 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Flt 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trans 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Ref",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

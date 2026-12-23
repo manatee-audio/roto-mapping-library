@@ -1,0 +1,56 @@
+{
+ "format": "AU",
+ "name": "UAD Little Labs IBP",
+ "shown": [
+  "DelayAdj",
+  "DlyAdjByp",
+  "PhaseAdj",
+  "PhsAdjByp",
+  "PhaseInv",
+  "90/180",
+  "PhaseCtr",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "DelayAdj",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DlyAdjByp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PhaseAdj",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PhsAdjByp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PhaseInv",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "90/180",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PhaseCtr",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,347 @@
+{
+ "format": "AU",
+ "name": "dpMeter5",
+ "shown": [
+  "Type",
+  "RMS Channel Config",
+  "RMS RefLevel",
+  "RMS Offset",
+  "RMS Meter Mode",
+  "RMS Window",
+  "RMS Weighting Filer Mode",
+  "EBU Channel Config",
+  "EBU RefLevel",
+  "EBU Offset",
+  "Dial Channel Config",
+  "Dial RefLevel",
+  "Dial Offset",
+  "Dial S-Window",
+  "Reset",
+  "Toggle TruePeak measurement",
+  "No reset during DAW sync",
+  "Match RMS I",
+  "Match RMS ML Max",
+  "Match RMS Peak Max",
+  "Match RMS TP Max",
+  "Match EBU I",
+  "Match EBU SL Max",
+  "Match EBU ML Max",
+  "Match EBU TP Max",
+  "Match DIAL I",
+  "Match DIAL SL Max",
+  "Match DIAL TP Max",
+  "Sync",
+  "WriteAutomationData",
+  "OUT:RMS IL",
+  "OUT:RMS ML",
+  "OUT:RMS ML Max",
+  "OUT:RMS Peak Max",
+  "OUT:RMS TP Max",
+  "OUT:RMS Crest",
+  "OUT:EBU IL",
+  "OUT:EBU ML",
+  "OUT:EBU ML Max",
+  "OUT:EBU SL",
+  "OUT:EBU SL Max",
+  "OUT:EBU TP Max",
+  "OUT:EBU LRA",
+  "OUT:DIAL IL",
+  "OUT:DIAL LRA",
+  "OUT:DIAL Percentage",
+  "OUT:DIAL SL",
+  "OUT:DIAL SL Max",
+  "OUT:DIAL TP Max",
+  "OUT:DIAL LRAD",
+  "RMS Gain",
+  "EBU Gain",
+  "Dial Gain",
+  "No link output to chan conf"
+ ],
+ "parameters": [
+  {
+   "title": "GUI Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Toggle Tooltips",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Online Update Check",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RMS Channel Config",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RMS RefLevel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RMS Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RMS Meter Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RMS Window",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RMS Weighting Filer Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EBU Channel Config",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EBU RefLevel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EBU Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dial Channel Config",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dial RefLevel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dial Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dial S-Window",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Toggle TruePeak measurement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "No reset during DAW sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Match RMS I",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Match RMS ML Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Match RMS Peak Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Match RMS TP Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Match EBU I",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Match EBU SL Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Match EBU ML Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Match EBU TP Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Match DIAL I",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Match DIAL SL Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Match DIAL TP Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "WriteAutomationData",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:RMS IL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:RMS ML",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:RMS ML Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:RMS Peak Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:RMS TP Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:RMS Crest",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:EBU IL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:EBU ML",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:EBU ML Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:EBU SL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:EBU SL Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:EBU TP Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:EBU LRA",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:DIAL IL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:DIAL LRA",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:DIAL Percentage",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:DIAL SL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:DIAL SL Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:DIAL TP Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUT:DIAL LRAD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RMS Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EBU Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dial Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "No link output to chan conf",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

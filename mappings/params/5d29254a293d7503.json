@@ -1,0 +1,74 @@
+{
+ "format": "AU",
+ "name": "RDeEsser (s)",
+ "shown": [
+  "Freq",
+  "FilterType",
+  "FilterMode",
+  "Range",
+  "Threshold",
+  "Monitor"
+ ],
+ "parameters": [
+  {
+   "title": "Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FilterType",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FilterMode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Light",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sch Energy Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Skin Type",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

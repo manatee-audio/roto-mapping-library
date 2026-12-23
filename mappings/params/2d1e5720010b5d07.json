@@ -1,0 +1,134 @@
+{
+ "format": "AU",
+ "name": "FilterFreak2",
+ "shown": [
+  "Bypass",
+  "InputGain",
+  "OutputGain",
+  "Mix",
+  "InOutMode",
+  "Frequency1",
+  "Resonance1",
+  "Gain1",
+  "Filter1Shape",
+  "Filter1Order",
+  "Frequency2",
+  "Resonance2",
+  "Gain2",
+  "Filter2Shape",
+  "Filter2Order",
+  "FilterLink",
+  "FilterRouting",
+  "ModulationDepth",
+  "Trigger",
+  "Tempo",
+  "LFO Rate"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "InputGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OutputGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "InOutMode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frequency1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Resonance1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter1Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter1Order",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frequency2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Resonance2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter2Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter2Order",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FilterLink",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FilterRouting",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ModulationDepth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trigger",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tempo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Rate",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

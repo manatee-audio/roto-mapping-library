@@ -1,0 +1,32 @@
+{
+ "format": "AU",
+ "name": "I Heart NY",
+ "shown": [
+  "Output",
+  "Parallel",
+  "Solo",
+  "Spank"
+ ],
+ "parameters": [
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parallel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spank",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

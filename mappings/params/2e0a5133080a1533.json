@@ -1,0 +1,157 @@
+{
+ "format": "VST",
+ "name": "SuperPlate",
+ "shown": [
+  "Plate Style",
+  "Analog Style",
+  "Decay",
+  "PreDelay",
+  "Modulation",
+  "Mix",
+  "Output",
+  "Input",
+  "Low Cut",
+  "High Cut",
+  "Target Decay",
+  "Threshold",
+  "Recovery Time",
+  "Mod Rate",
+  "Width",
+  "Balance",
+  "EQ1 Gain",
+  "EQ1 Freq",
+  "EQ1 Q",
+  "EQ2 Gain",
+  "EQ2 Freq",
+  "EQ2 Q",
+  "Low Cut Slope",
+  "High Cut Slope"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  },
+  {
+   "title": "Plate Style",
+   "stepCount": 4,
+   "bypass": false
+  },
+  {
+   "title": "Analog Style",
+   "stepCount": 2,
+   "bypass": false
+  },
+  {
+   "title": "Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreDelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modulation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Target Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Recovery Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ1 Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ1 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ2 Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ2 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Cut Slope",
+   "stepCount": 2,
+   "bypass": false
+  },
+  {
+   "title": "High Cut Slope",
+   "stepCount": 2,
+   "bypass": false
+  }
+ ]
+}

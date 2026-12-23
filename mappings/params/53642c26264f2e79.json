@@ -1,0 +1,317 @@
+{
+ "format": "AU",
+ "name": "Snapback",
+ "shown": [
+  "Bypass",
+  "Snapback On",
+  "Snapback Solo",
+  "Snapback Attack",
+  "Snapback Decay",
+  "Snapback Pitch",
+  "Snapback Shift",
+  "Snapback Polarity",
+  "Snapback Width",
+  "Snapback Pan",
+  "Snapback HP",
+  "Snapback LP",
+  "Snapback Dynamics",
+  "Snapback Volume",
+  "Transient On",
+  "Transient Solo",
+  "Transient Attack",
+  "Transient Decay",
+  "Transient Pitch",
+  "Transient Shift",
+  "Transient Polarity",
+  "Transient Width",
+  "Transient Pan",
+  "Transient HP",
+  "Transient LP",
+  "Transient Dynamics",
+  "Transient Volume",
+  "Limiter On",
+  "Limiter Threshold"
+ ],
+ "parameters": [
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Snapback On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Snapback Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Snapback Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Snapback Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Snapback Pitch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Snapback Shift",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Snapback Polarity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Snapback Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Snapback Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Snapback HP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Snapback LP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Snapback Dynamics",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Snapback Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Pitch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Shift",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Polarity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient HP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient LP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Dynamics",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limiter On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limiter Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

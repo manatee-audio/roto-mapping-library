@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "UADx LA-2A Tube Compressor",
+ "shown": [
+  "Peak Reduct",
+  "Gain",
+  "Comp/Limit",
+  "Meter",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Peak Reduct",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp/Limit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

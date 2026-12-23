@@ -1,0 +1,104 @@
+{
+ "format": "AU",
+ "name": "NeuralNote",
+ "shown": [
+  "Mute",
+  "Quantization Force",
+  "Min Note Duration",
+  "Key Snap Mode",
+  "Pitch Bend Mode",
+  "Enable Time Quantization",
+  "Min Midi Note",
+  "Audio Level",
+  "Max Midi Note",
+  "Key Type",
+  "Key Root Note",
+  "Note Sensitivity",
+  "Time Division",
+  "Midi Level",
+  "Split Sensitivity",
+  "Enable Note Quantization"
+ ],
+ "parameters": [
+  {
+   "title": "Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Quantization Force",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Min Note Duration",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Key Snap Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Bend Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable Time Quantization",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Min Midi Note",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Audio Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Max Midi Note",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Key Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Key Root Note",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Note Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time Division",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Midi Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Split Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable Note Quantization",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

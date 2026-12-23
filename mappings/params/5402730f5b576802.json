@@ -1,0 +1,116 @@
+{
+ "format": "AU",
+ "name": "UAD Fairchild 670 Legacy",
+ "shown": [
+  "Power",
+  "L Input",
+  "R Input",
+  "L Thresh",
+  "R Thresh",
+  "L TimeCnst",
+  "R TimeCnst",
+  "AGC Matrix",
+  "L DC Thr",
+  "R DC Thr",
+  "SC Link",
+  "L Output",
+  "R Output",
+  "L Meter",
+  "R Meter",
+  "L Bal",
+  "R Bal",
+  "Ctrl Link"
+ ],
+ "parameters": [
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L TimeCnst",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R TimeCnst",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AGC Matrix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L DC Thr",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R DC Thr",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Bal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Bal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ctrl Link",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "format": "AU",
+ "name": "UAD Oxford Inflator",
+ "shown": [
+  "Input Gain",
+  "Effect",
+  "Curve",
+  "Output Gain",
+  "In",
+  "Band Split",
+  "Clip 0dB",
+  "Power Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Effect",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band Split",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip 0dB",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power Bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

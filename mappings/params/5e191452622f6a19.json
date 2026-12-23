@@ -1,0 +1,26 @@
+{
+ "format": "AU",
+ "name": "kHs Gain",
+ "shown": [
+  "Enabled",
+  "Gain",
+  "mode"
+ ],
+ "parameters": [
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "mode",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

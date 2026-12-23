@@ -1,0 +1,80 @@
+{
+ "format": "AU",
+ "name": "UAD API 550A",
+ "shown": [
+  "HF Freq",
+  "HF Gain",
+  "MF Freq",
+  "MF Gain",
+  "LF Freq",
+  "LF Gain",
+  "BP Filter",
+  "LF Shelf",
+  "HF Shelf",
+  "Output",
+  "EQ In",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "HF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BP Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

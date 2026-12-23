@@ -1,0 +1,164 @@
+{
+ "format": "AU",
+ "name": "Orion",
+ "shown": [
+  "Bypass",
+  "Drive Hi-Pass",
+  "Drive On/Off",
+  "Comp Amount",
+  "Par Grit Level",
+  "Lift Amount",
+  "Comp On/Off",
+  "Par Low Level",
+  "Par Loud Level",
+  "Output Gain",
+  "Lift On/Off",
+  "Par Low On/Off",
+  "Harm Amount",
+  "Input Gain",
+  "EQ 1kHz",
+  "EQ 40Hz",
+  "EQ 3kHz",
+  "Par Sub Level",
+  "Harm Freq",
+  "Harm On/Off",
+  "Par Sub On/Off",
+  "EQ 100Hz",
+  "EQ 10kHz",
+  "Par Grit On/Off",
+  "Par Loud On/Off",
+  "EQ On/Off"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Drive Hi-Pass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Par Grit Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lift Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Par Low Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Par Loud Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lift On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Par Low On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harm Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 1kHz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 40Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 3kHz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Par Sub Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harm Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harm On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Par Sub On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 100Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 10kHz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Par Grit On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Par Loud On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ On/Off",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

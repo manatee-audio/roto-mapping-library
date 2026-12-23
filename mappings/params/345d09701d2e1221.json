@@ -1,0 +1,31 @@
+{
+ "format": "VST",
+ "name": "Softube Model 84 Chorus",
+ "shown": [
+  "Chorus Mode",
+  "Mono/Stereo",
+  "Subsystem"
+ ],
+ "parameters": [
+  {
+   "title": "Chorus Mode",
+   "stepCount": 2,
+   "bypass": false
+  },
+  {
+   "title": "Mono/Stereo",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Subsystem",
+   "stepCount": 1000,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

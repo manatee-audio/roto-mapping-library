@@ -1,0 +1,302 @@
+{
+ "format": "AU",
+ "name": "INDIGOEQZL x64",
+ "shown": [
+  "InputTrim_L",
+  "Hi_Boost_L",
+  "Hi_Mid_Gain_L",
+  "Hi_Boost_R",
+  "Hi_Mid_Gain_R",
+  "InputTrim_R",
+  "Lo_Mid_Gain_L",
+  "Lo_Boost_L",
+  "reserved",
+  "reserved",
+  "Lo_Mid_Gain_R",
+  "Lo_Boost_R",
+  "Output_L",
+  "Output_R",
+  "Lo_Boost_Freq_L",
+  "Lo_Mid_Freq_L",
+  "Hi_Mid_Freq_L",
+  "Hi_Boost_Freq_L",
+  "Lo_Cut_L",
+  "Hi_Cut_L",
+  "Lo_Boost_Freq_R",
+  "Lo_Mid_Freq_R",
+  "Hi_Mid_Freq_R",
+  "Hi_Boost_Freq_R",
+  "Lo_Cut_R",
+  "Hi_Cut_R",
+  "Lo_L_On",
+  "Lo_L_6_12",
+  "Lo_Mid_L_On",
+  "Lo_Mid_L_Boost_Cut",
+  "Lo_Mid_L_Q",
+  "Hi_Mid_L_On",
+  "Hi_Mid_L_Boost_Cut",
+  "Hi_Mid_L_Q",
+  "Hi_L_On",
+  "Hi_L_6_12",
+  "Lo_R_On",
+  "Lo_R_6_12",
+  "Lo_Mid_R_On",
+  "Lo_Mid_R_Boost_Cut",
+  "Lo_Mid_R_Q",
+  "Hi_Mid_R_On",
+  "Hi_Mid_R_Boost_Cut",
+  "Hi_MID_R_Q",
+  "Hi_R_On",
+  "Hi_R_6_12",
+  "Pre_On",
+  "MS_On",
+  "CL_On"
+ ],
+ "parameters": [
+  {
+   "title": "InputTrim_L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Boost_L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Mid_Gain_L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Boost_R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Mid_Gain_R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "InputTrim_R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_Mid_Gain_L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_Boost_L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_Mid_Gain_R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_Boost_R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_Boost_Freq_L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_Mid_Freq_L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Mid_Freq_L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Boost_Freq_L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_Cut_L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Cut_L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_Boost_Freq_R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_Mid_Freq_R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Mid_Freq_R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Boost_Freq_R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_Cut_R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Cut_R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_L_On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_L_6_12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_Mid_L_On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_Mid_L_Boost_Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_Mid_L_Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Mid_L_On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Mid_L_Boost_Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Mid_L_Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_L_On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_L_6_12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_R_On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_R_6_12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_Mid_R_On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_Mid_R_Boost_Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo_Mid_R_Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Mid_R_On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_Mid_R_Boost_Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_MID_R_Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_R_On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi_R_6_12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre_On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MS_On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CL_On",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

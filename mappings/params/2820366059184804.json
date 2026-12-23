@@ -1,0 +1,442 @@
+{
+ "format": "AU",
+ "name": "MH ChannelStrip",
+ "shown": [
+  "In Gain",
+  "Channel Delay",
+  "Phase Invert",
+  "Gate Enable",
+  "Gate Threshold",
+  "Gate Attack",
+  "Gate Release",
+  "Gate SC Routing",
+  "Gate SC Filter Type",
+  "Gate SC Enable",
+  "Gate SC Gain",
+  "Gate SC Frequency",
+  "Gate SC Bandwidth",
+  "Compressor Enable",
+  "Compressor Post Eq",
+  "Compressor Ena Auto Gain",
+  "Compressor Out Gain",
+  "Compressor Character",
+  "Compressor Threshold",
+  "Compressor Ratio",
+  "Compressor Attack",
+  "Compressor Release",
+  "Compressor SC Routing",
+  "Compressor SC Filter Type",
+  "Compressor SC Enable",
+  "Compressor SC Gain",
+  "Compressor SC Frequency",
+  "Compressor SC Bandwidth",
+  "EQ 1 Filter Type",
+  "EQ 1 Enable",
+  "EQ 1 Gain",
+  "EQ 1 Frequency",
+  "EQ 1 Bandwidth",
+  "EQ 2 Filter Type",
+  "EQ 2 Enable",
+  "EQ 2 Gain",
+  "EQ 2 Frequency",
+  "EQ 2 Bandwidth",
+  "EQ 3 Filter Type",
+  "EQ 3 Enable",
+  "EQ 3 Gain",
+  "EQ 3 Frequency",
+  "EQ 3 Bandwidth",
+  "EQ 4 Filter Type",
+  "EQ 4 Enable",
+  "EQ 4 Gain",
+  "EQ 4 Frequency",
+  "EQ 4 Bandwidth",
+  "EQ 5 Filter Type",
+  "EQ 5 Enable",
+  "EQ 5 Gain",
+  "EQ 5 Frequency",
+  "EQ 5 Bandwidth",
+  "EQ 6 Filter Type",
+  "EQ 6 Enable",
+  "EQ 6 Gain",
+  "EQ 6 Frequency",
+  "EQ 6 Bandwidth",
+  "Master Gain",
+  "EQ Master Enable",
+  "Compressor Knee",
+  "Limit Enable",
+  "Limit Threshold",
+  "Master Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "In Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Invert",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate SC Routing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate SC Filter Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate SC Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate SC Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate SC Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate SC Bandwidth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Post Eq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Ena Auto Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Out Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Character",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor SC Routing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor SC Filter Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor SC Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor SC Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor SC Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor SC Bandwidth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 1 Filter Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 1 Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 1 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 1 Bandwidth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 2 Filter Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 2 Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 2 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 2 Bandwidth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 3 Filter Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 3 Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 3 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 3 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 3 Bandwidth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 4 Filter Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 4 Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 4 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 4 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 4 Bandwidth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 5 Filter Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 5 Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 5 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 5 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 5 Bandwidth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 6 Filter Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 6 Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 6 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 6 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 6 Bandwidth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Master Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analyzer Point",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Analyzer Prefs",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp GR Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp SC TF Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Analyzer Prefs",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ TF Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Analyzer Prefs",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate GR Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate SC TF Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limit Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limit Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Listen Point",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

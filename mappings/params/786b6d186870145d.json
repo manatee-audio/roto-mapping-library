@@ -1,0 +1,432 @@
+{
+ "format": "AU",
+ "name": "UADx Topline Vocal Suite",
+ "shown": [
+  "Tune Key",
+  "Tune Scale",
+  "Tune Speed",
+  "Shift Pitch",
+  "Shift Formant",
+  "Shift Mix",
+  "Gate Threshold",
+  "De-Esser Amount",
+  "Color",
+  "Saturate",
+  "Compression Amount",
+  "EQ Scale",
+  "EQ Lows",
+  "EQ Highs",
+  "EQ Low Filter",
+  "EQ High Filter",
+  "EQ Low Boost",
+  "EQ Low Cut",
+  "EQ Low-Mid Boost",
+  "EQ Low-Mid Cut",
+  "EQ High-Mid Boost",
+  "EQ High-Mid Cut",
+  "EQ High Boost",
+  "EQ High Cut",
+  "EQ Air",
+  "EQ Output Gain",
+  "Modulation Power",
+  "Modulation Intensity",
+  "Modulation Blend",
+  "Delay Power",
+  "Delay Mix",
+  "Delay Modulation",
+  "Delay Time",
+  "Delay Feedback",
+  "Delay HPF",
+  "Delay LPF",
+  "Delay To Reverb",
+  "Reverb Power",
+  "Reverb Mix",
+  "Reverb Length",
+  "Reverb Predelay",
+  "Reverb HPF",
+  "Reverb LPF",
+  "Reverb Modulation",
+  "FX Duck Power",
+  "FX Duck Amount",
+  "Input Trim",
+  "Output Trim",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Tune Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tune Key",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tune Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tune Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tune Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tune Reference",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shift Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shift Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shift Pitch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shift Formant",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shift Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shift Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analog Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Color Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analog Circuit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analog Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturate Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compression Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compression Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compression Style",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Lows",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Highs",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ High Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low Boost",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low-Mid Boost",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low-Mid Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ High-Mid Boost",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ High-Mid Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ High Boost",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ High Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Air",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Air Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ-Dyn Swap",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modulation Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modulation Style",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modulation Intensity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modulation Blend",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Style",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Modulation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay HPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay LPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay To Reverb",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Length",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Predelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb HPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb LPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Modulation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FX Duck Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FX Duck Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tool Tips",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

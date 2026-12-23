@@ -1,0 +1,156 @@
+{
+ "format": "AU",
+ "name": "Abbey Road Reel ADT Live (m)",
+ "shown": [
+  "VariSpeed",
+  "ADT Position",
+  "VariSpeed Mode",
+  "VariSpeed Range",
+  "LFO On/Off",
+  "LFO Range",
+  "LFO Rate",
+  "LFO Sync",
+  "LFO Rate Sync",
+  "LFO Shape",
+  "Source Drive",
+  "Source Mute",
+  "Source Phase",
+  "Source Level",
+  "ADT Drive",
+  "ADT Mute",
+  "ADT Phase",
+  "ADT Level"
+ ],
+ "parameters": [
+  {
+   "title": "VariSpeed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ADT Position",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VariSpeed Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VariSpeed Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Rate Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ADT Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ADT Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ADT Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ADT Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VariSpeed Range Anchors",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VariSpeed_",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VariSpeed Slider",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VariSpeed Touch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Clip",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

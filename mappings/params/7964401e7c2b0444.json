@@ -1,0 +1,218 @@
+{
+ "format": "AU",
+ "name": "PUMPKINPRO x64",
+ "shown": [
+  "Input",
+  "Output",
+  "Drive1",
+  "Drive2",
+  "Makeup",
+  "LS_freq",
+  "MF_freq",
+  "HS_freq",
+  "reserved",
+  "reserved",
+  "Dry/Wet",
+  "reserved",
+  "LS_gain_pre",
+  "reserved",
+  "LS_gain_post",
+  "reserved",
+  "HS_gain_pre",
+  "reserved",
+  "HS_gain_post",
+  "reserved",
+  "MF_gain_pre",
+  "reserved",
+  "MF_gain_post",
+  "reserved",
+  "Mid/Side 1",
+  "reserved",
+  "Mid/Side 2",
+  "reserved",
+  "Shape_positive 1",
+  "reserved",
+  "Shape_positive 2",
+  "reserved",
+  "Shape_negative 1",
+  "reserved",
+  "Shape_negative 2"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LS_freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF_freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HS_freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LS_gain_pre",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LS_gain_post",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HS_gain_pre",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HS_gain_post",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF_gain_pre",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF_gain_post",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid/Side 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid/Side 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape_positive 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape_positive 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape_negative 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape_negative 2",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

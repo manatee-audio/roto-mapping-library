@@ -1,0 +1,134 @@
+{
+ "format": "AU",
+ "name": "UAD Korg SDD-3000",
+ "shown": [
+  "Input Att",
+  "Input Level",
+  "Input Mute",
+  "Delay Time",
+  "Sync",
+  "Effect Mode",
+  "Hold",
+  "Invert Delay",
+  "Feedback",
+  "Filter Low",
+  "Filter High",
+  "Waveform",
+  "Intensity",
+  "Frequency",
+  "Effect Mix",
+  "Output Bal",
+  "Bypass",
+  "Inv Output",
+  "Solo",
+  "Output Att",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input Att",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Effect Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Invert Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Waveform",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Intensity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Effect Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Bal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Inv Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Att",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "format": "AU",
+ "name": "Sublime",
+ "shown": [
+  "Source Drop",
+  "Source Fold",
+  "Source Punch",
+  "Source Shape",
+  "Filter Growl",
+  "Filter Cutoff",
+  "Filter Resonance",
+  "Envelope Attack",
+  "Envelope Decay",
+  "Envelope Release",
+  "Envelope Sustain",
+  "LFO Depth",
+  "LFO Shape",
+  "LFO Fade",
+  "LFO Rate",
+  "Output Level",
+  "Output Low EQ",
+  "Output Dirt",
+  "Output Pump",
+  "Output Dirt Mode",
+  "Output Chorus",
+  "Output Distort"
+ ],
+ "parameters": [
+  {
+   "title": "Source Drop",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Fold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Punch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Growl",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Fade",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Low EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Dirt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Pump",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Dirt Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Chorus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Distort",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "format": "AU",
+ "name": "STFU",
+ "shown": [
+  "Mix"
+ ],
+ "parameters": [
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

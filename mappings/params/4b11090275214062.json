@@ -1,0 +1,170 @@
+{
+ "format": "AU",
+ "name": "WORMHOLE",
+ "shown": [
+  "Bypass",
+  "FX BLEND",
+  "WARP MIX",
+  "WARP DEPTH",
+  "POLES",
+  "WARP TILT",
+  "FILTER",
+  "TILT PRE/POST",
+  "REV MIX",
+  "REV SIZE",
+  "REV DAMP",
+  "SHIFT MIX",
+  "PITCH SHIFT",
+  "FREQ SHIFT MAP",
+  "FREQ SHIFT LIN",
+  "FREQ SHIFT MODE",
+  "SWAP WARP/SHIFT",
+  "WARP ON/OFF",
+  "SHIFT ON/OFF",
+  "REV ON/OFF",
+  "WET GAIN",
+  "PITCH SHIFT MODE",
+  "BLEND MODE",
+  "DELAY TIME",
+  "L/R INV",
+  "DECAY TIME",
+  "REV ROUTING"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "FX BLEND",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "WARP MIX",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "WARP DEPTH",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "POLES",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "WARP TILT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FILTER",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TILT PRE/POST",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "REV MIX",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "REV SIZE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "REV DAMP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SHIFT MIX",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PITCH SHIFT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FREQ SHIFT MAP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FREQ SHIFT LIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FREQ SHIFT MODE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SWAP WARP/SHIFT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "WARP ON/OFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SHIFT ON/OFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "REV ON/OFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "WET GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PITCH SHIFT MODE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BLEND MODE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DELAY TIME",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/R INV",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DECAY TIME",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "REV ROUTING",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

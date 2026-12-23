@@ -1,0 +1,236 @@
+{
+ "format": "AU",
+ "name": "Ozone 11 Vintage EQ",
+ "shown": [
+  "GAIN: Input L (Locked)",
+  "GAIN: Input L (Unlocked)",
+  "GAIN: Input R (Unlocked)",
+  "GAIN: Output L (Locked)",
+  "GAIN: Output L (Unlocked)",
+  "GAIN: Output R (Unlocked)",
+  "Global Bypass",
+  "VEQ: Bypass",
+  "VEQ: Stereo/Main Low Frequency",
+  "VEQ: Stereo/Main Low Boost Amount",
+  "VEQ: Stereo/Main Low Cut Amount",
+  "VEQ: Stereo/Main High Boost Frequency",
+  "VEQ: Stereo/Main High Boost Amount",
+  "VEQ: Stereo/Main High Q",
+  "VEQ: Stereo/Main High Cut Frequency",
+  "VEQ: Stereo/Main High Cut Amount",
+  "VEQ: Stereo/Main Low-Mid Frequency",
+  "VEQ: Stereo/Main Low-Mid Boost Amount",
+  "VEQ: Stereo/Main Mid Frequency",
+  "VEQ: Stereo/Main Mid Cut Amount",
+  "VEQ: Stereo/Main High-Mid Frequency",
+  "VEQ: Stereo/Main High-Mid Boost Amount",
+  "VEQ: Stereo/Main Bypass",
+  "VEQ: Aux Low Frequency",
+  "VEQ: Aux Low Boost Amount",
+  "VEQ: Aux Low Cut Amount",
+  "VEQ: Aux High Boost Frequency",
+  "VEQ: Aux High Boost Amount",
+  "VEQ: Aux High Q",
+  "VEQ: Aux High Cut Frequency",
+  "VEQ: Aux High Cut Amount",
+  "VEQ: Aux Low-Mid Frequency",
+  "VEQ: Aux Low-Mid Boost Amount",
+  "VEQ: Aux Mid Frequency",
+  "VEQ: Aux Mid Cut Amount",
+  "VEQ: Aux High-Mid Frequency",
+  "VEQ: Aux High-Mid Boost Amount",
+  "VEQ: Aux Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "GAIN: Input L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Stereo/Main Low Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Stereo/Main Low Boost Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Stereo/Main Low Cut Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Stereo/Main High Boost Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Stereo/Main High Boost Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Stereo/Main High Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Stereo/Main High Cut Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Stereo/Main High Cut Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Stereo/Main Low-Mid Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Stereo/Main Low-Mid Boost Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Stereo/Main Mid Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Stereo/Main Mid Cut Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Stereo/Main High-Mid Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Stereo/Main High-Mid Boost Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Stereo/Main Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Aux Low Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Aux Low Boost Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Aux Low Cut Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Aux High Boost Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Aux High Boost Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Aux High Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Aux High Cut Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Aux High Cut Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Aux Low-Mid Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Aux Low-Mid Boost Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Aux Mid Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Aux Mid Cut Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Aux High-Mid Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Aux High-Mid Boost Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VEQ: Aux Bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

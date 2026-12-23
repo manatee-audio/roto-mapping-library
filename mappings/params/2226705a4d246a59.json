@@ -1,0 +1,79 @@
+{
+ "format": "VST",
+ "name": "HEARS Perfection",
+ "shown": [
+  "Power",
+  "Gain L",
+  "Gain R",
+  "Gain Link L",
+  "Gain Link R",
+  "Scale L",
+  "Scale R",
+  "Scale Link L",
+  "Scale Link R",
+  "Solo",
+  "Bounce Reminder"
+ ],
+ "parameters": [
+  {
+   "title": "Power",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Gain L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Link L",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Gain Link R",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Scale L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Scale R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Scale Link L",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Scale Link R",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Solo",
+   "stepCount": 4,
+   "bypass": false
+  },
+  {
+   "title": "Bounce Reminder",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "format": "AU",
+ "name": "X-Crackle (m)",
+ "shown": [
+  "Thresh",
+  "Reduction",
+  "Monitor"
+ ],
+ "parameters": [
+  {
+   "title": "Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reduction",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attenuation VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sono Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wave Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU Mono",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "format": "AU",
+ "name": "ADAPTIVERB",
+ "shown": [
+  "Bypass",
+  "DRY WET MIX",
+  "WET GAIN",
+  "LOW CUT",
+  "PRE-DELAY",
+  "REVERB SOURCE",
+  "AIR",
+  "SUSTAIN",
+  "FREEZE",
+  "DIFFUSION",
+  "RICHNESS",
+  "INTERVAL",
+  "PITCH RANDOMIZE",
+  "HCF AMOUNT",
+  "HCF MODE",
+  "SNAPSHOT",
+  "SIMPLIFY",
+  "BREATHINESS",
+  "TRACKING MODE",
+  "REVERB MODEL",
+  "REVERB SIZE",
+  "REVERB DAMP",
+  "REVERB MIX",
+  "KYBD ALGO",
+  "HCF WEIGHTING"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "DRY WET MIX",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "WET GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LOW CUT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PRE-DELAY",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "REVERB SOURCE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AIR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SUSTAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FREEZE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DIFFUSION",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RICHNESS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "INTERVAL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PITCH RANDOMIZE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HCF AMOUNT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HCF MODE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SNAPSHOT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SIMPLIFY",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BREATHINESS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TRACKING MODE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "REVERB MODEL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "REVERB SIZE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "REVERB DAMP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "REVERB MIX",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "KYBD ALGO",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HCF WEIGHTING",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

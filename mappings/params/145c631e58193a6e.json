@@ -1,0 +1,174 @@
+{
+ "format": "AU",
+ "name": "IMPusher (s)",
+ "shown": [
+  "Input",
+  "In/Out Low",
+  "Low",
+  "Low Note",
+  "Body",
+  "In/Out Body",
+  "In/Out Magic",
+  "Magic",
+  "Focus",
+  "Dyn Punch",
+  "High",
+  "In/Out High",
+  "ST Image",
+  "Mode",
+  "Push",
+  "Output"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In/Out Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Note",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Body",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In/Out Body",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In/Out Magic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Magic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Focus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dyn Punch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In/Out High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ST Image",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Push",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In/Out Low in",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In/Out Low out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Note popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In/Out Body in",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In/Out Body out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In/Out Magic in",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In/Out Magic out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In/Out High in",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In/Out High out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode limit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain reduction",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Logo",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

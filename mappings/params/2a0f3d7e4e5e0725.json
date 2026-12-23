@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "UAD dbx 160",
+ "shown": [
+  "Thresh",
+  "Compress",
+  "Gain",
+  "Meter",
+  "SC Filter",
+  "Mix",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

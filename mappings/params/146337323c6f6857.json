@@ -1,0 +1,333 @@
+{
+ "format": "AU",
+ "name": "Quadravox",
+ "shown": [
+  "Tempo Enable",
+  "Session Tempo Enable",
+  "Tempo",
+  "Key",
+  "Master Tune",
+  "Scale",
+  "Pitch Tracking Enable",
+  "Instrument",
+  "Minimum Pitch",
+  "Crossfade",
+  "Input Level",
+  "Output Level",
+  "Wet/Dry Mix",
+  "Loop Feedback",
+  "Loop Delay",
+  "Randomize",
+  "Level1",
+  "Feedback1",
+  "Pan1",
+  "Delay1",
+  "Shift1",
+  "Interval1",
+  "Enable1",
+  "Level2",
+  "Feedback2",
+  "Pan2",
+  "Delay2",
+  "Shift2",
+  "Interval2",
+  "Enable2",
+  "Level3",
+  "Feedback3",
+  "Pan3",
+  "Delay3",
+  "Shift3",
+  "Interval3",
+  "Enable3",
+  "Level4",
+  "Feedback4",
+  "Pan4",
+  "Delay4",
+  "Shift4",
+  "Interval4",
+  "Enable4",
+  "Snapshots"
+ ],
+ "parameters": [
+  {
+   "title": "Tempo Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Session Tempo Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tempo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Key",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Tune",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Tracking Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Instrument",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Minimum Pitch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crossfade",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet/Dry Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loop Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loop Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beat Loop",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Randomize",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Live Mode Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Key Lock Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix Lock Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shift1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Interval1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beat1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shift2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Interval2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beat2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shift3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Interval3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beat3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shift4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Interval4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beat4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Voice Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Numerator",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Denominator",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Snapshots",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

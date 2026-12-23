@@ -1,0 +1,337 @@
+{
+ "format": "VST",
+ "name": "Xrack Pro",
+ "shown": [
+  "Global Enable",
+  "Input Gain",
+  "Output Gain",
+  "Solo",
+  "Saturate Enable",
+  "Saturate Mode",
+  "Saturate Trim",
+  "Dynamics Enable",
+  "Dynamics Mode",
+  "Dynamics Trim",
+  "Tone Enable",
+  "Tone Mode",
+  "Tone Trim",
+  "Mod Enable",
+  "Mod Mode",
+  "Mod Trim",
+  "Max Enable",
+  "Max Mode",
+  "Max Trim",
+  "Saturation",
+  "Saturation Character",
+  "Comp",
+  "Comp Color",
+  "Sidechain Amount",
+  "Transient",
+  "Transient Shape",
+  "Tone Sub",
+  "Tone Sub Freq",
+  "Tone Low",
+  "Tone Low Freq",
+  "Tone Mid",
+  "Tone Mid Freq",
+  "Tone HiMid",
+  "Tone HiMid Freq",
+  "Tone High",
+  "Tone High Freq",
+  "LPF Freq",
+  "HPF Freq",
+  "LPF Slope",
+  "HPF Slope",
+  "Air Amount",
+  "Tone Routing",
+  "Mod",
+  "Depth",
+  "Drift",
+  "Analog",
+  "Multi",
+  "Max",
+  "Low Amount",
+  "Mid Amount",
+  "High Amount",
+  "Low Crossover",
+  "High Crossover",
+  "Maximize Character"
+ ],
+ "parameters": [
+  {
+   "title": "Global Enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Solo",
+   "stepCount": 5,
+   "bypass": false
+  },
+  {
+   "title": "Saturate Enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Saturate Mode",
+   "stepCount": 5,
+   "bypass": false
+  },
+  {
+   "title": "Saturate Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics Enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics Mode",
+   "stepCount": 5,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Tone Mode",
+   "stepCount": 5,
+   "bypass": false
+  },
+  {
+   "title": "Tone Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod Enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Mod Mode",
+   "stepCount": 4,
+   "bypass": false
+  },
+  {
+   "title": "Mod Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Max Enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Max Mode",
+   "stepCount": 4,
+   "bypass": false
+  },
+  {
+   "title": "Max Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturation Character",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Sub",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Sub Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Low Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Mid Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone HiMid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone HiMid Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone High Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF Slope",
+   "stepCount": 3,
+   "bypass": false
+  },
+  {
+   "title": "HPF Slope",
+   "stepCount": 3,
+   "bypass": false
+  },
+  {
+   "title": "Air Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Routing",
+   "stepCount": 2,
+   "bypass": false
+  },
+  {
+   "title": "Mod",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drift",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analog",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Multi",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Maximize Character",
+   "stepCount": 2,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

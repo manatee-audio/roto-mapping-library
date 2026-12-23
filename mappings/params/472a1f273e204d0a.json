@@ -1,0 +1,129 @@
+{
+ "format": "AU",
+ "name": "BASSROOM",
+ "shown": [
+  "MTM Bypass",
+  "20-40Hz Q",
+  "40-80Hz Q",
+  "80-160Hz Q",
+  "160-320Hz Q",
+  "0-20Hz Gain",
+  "Output Gain",
+  "20-40Hz Gain",
+  "40-80Hz Gain",
+  "80-160Hz Gain",
+  "160-320Hz Gain"
+ ],
+ "parameters": [
+  {
+   "title": "80-160Hz Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "0-20Hz Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MTM Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "20-40Hz Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "40-80Hz Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "80-160Hz Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "160-320Hz Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "20-40Hz Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "0-20Hz Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "0-20Hz Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "160-320Hz Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "40-80Hz Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "20-40Hz Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "20-40Hz Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "40-80Hz Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "40-80Hz Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "80-160Hz Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "80-160Hz Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "160-320Hz Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "160-320Hz Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Current Preset",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

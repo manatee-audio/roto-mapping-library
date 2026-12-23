@@ -1,0 +1,32 @@
+{
+ "format": "AU",
+ "name": "elysia niveau filter",
+ "shown": [
+  "EQ Gain",
+  "Active",
+  "EQ Freq x10",
+  "EQ Freq"
+ ],
+ "parameters": [
+  {
+   "title": "EQ Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Active",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Freq x10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Freq",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

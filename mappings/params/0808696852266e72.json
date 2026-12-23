@@ -1,0 +1,74 @@
+{
+ "format": "AU",
+ "name": "ASHULTRA x64",
+ "shown": [
+  "Input",
+  "Output",
+  "Threshold",
+  "reserved",
+  "Mid/Side",
+  "reserved",
+  "Knee",
+  "reserved",
+  "reserved",
+  "reserved",
+  "Post-clip"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid/Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Post-clip",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

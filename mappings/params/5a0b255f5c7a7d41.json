@@ -1,0 +1,137 @@
+{
+ "format": "AU",
+ "name": "SSL Meter",
+ "shown": [
+  "RMS Integration",
+  "RTA Peak Hold",
+  "RTA Averaging",
+  "RTA Analysis Source",
+  "Global Delay",
+  "Digital Type",
+  "Digital True Peak",
+  "GroupSense",
+  "RTA Weighting",
+  "Lissajous Fade Time",
+  "Analogue Mode",
+  "Digital Peak Hold",
+  "Analogue Reference Level",
+  "Analogue Dual Format",
+  "Bypass",
+  "Analogue Max Needle",
+  "0 VU Line-Up",
+  "True Peak High Quality",
+  "Analogue Meters LED Overload"
+ ],
+ "parameters": [
+  {
+   "title": "RMS Integration",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RTA Peak Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RTA Averaging",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RTA Analysis Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Digital Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Digital True Peak",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GroupSense",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RTA Weighting",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lissajous Fade Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analogue Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Digital Peak Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analogue Reference Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analogue Dual Format",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Analogue Max Needle",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "0 VU Line-Up",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "True Peak High Quality",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analogue Meters LED Overload",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RTA Selected Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RTA Scale Top",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RTA Scale Bottom",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

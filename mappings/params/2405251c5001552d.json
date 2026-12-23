@@ -1,0 +1,261 @@
+{
+ "format": "AU",
+ "name": "Rev SPRING-636",
+ "shown": [
+  "Input Gain",
+  "Output Gain",
+  "Link input and output gain",
+  "Preamp Mode",
+  "Width",
+  "Pre Delay",
+  "Blend",
+  "Kick it!",
+  "Kick Volume",
+  "Pre Filter Cutoff",
+  "Pre Filter Resonance",
+  "Pre Filter On/Off",
+  "Post reverb EQ on/off",
+  "Post EQ HP Freq",
+  "Post EQ Peak Freq",
+  "Post EQ Peak Q",
+  "Post EQ Peak Gain",
+  "Post EQ LP Freq"
+ ],
+ "parameters": [
+  {
+   "title": "Select Preset Timeout",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Navigate through presets",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Navigate through filters",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Add/Remove selected filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select Multi Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clear Filters",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Active Filter Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Active Filter Category",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Browse Back",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SendValuesToMIDIController",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Previous Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Next Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HW Controller Shift",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select KeylabMk2 Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oct Minus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oct Plus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saves the current preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Undo the last action",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Redo the last action",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareBackControl",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link input and output gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Preamp Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Blend",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Kick it!",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Kick Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre Filter Cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre Filter Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre Filter On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Post reverb EQ on/off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Post EQ HP Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Post EQ Peak Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Post EQ Peak Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Post EQ Peak Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Post EQ LP Freq",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

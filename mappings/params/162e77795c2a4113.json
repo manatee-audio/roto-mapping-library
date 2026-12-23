@@ -1,0 +1,303 @@
+{
+ "format": "AU",
+ "name": "Efx REFRACT",
+ "shown": [
+  "Mix",
+  "Refraction",
+  "Voices",
+  "Mode FX",
+  "Input Gain",
+  "Output Gain",
+  "Highpass",
+  "Lowpass",
+  "Bandpass Filter Cutoff Frequency",
+  "Bandpass Filter Resonance",
+  "Comb Filter Cutoff Frequency",
+  "Comb Filter Resonance",
+  "BitCrusher Downsample Ratio",
+  "BitCrusher Bit Depth",
+  "Distortion Drive Amount",
+  "Distortion Algorithm",
+  "Harmonizer Spray",
+  "Harmonizer Chord",
+  "Refraction LFO Amount",
+  "Mode FX LFO Amount",
+  "LFO Shape",
+  "Rate Type",
+  "Rate (Hertz)",
+  "Rate (Sync)",
+  "Rate (Sync All)"
+ ],
+ "parameters": [
+  {
+   "title": "Select Preset Timeout",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Navigate through presets",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Navigate through filters",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Add/Remove selected filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select Multi Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clear Filters",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Active Filter Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Active Filter Category",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Browse Back",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SendValuesToMIDIController",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Previous Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Next Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HW Controller Shift",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select KeylabMk2 Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oct Minus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oct Plus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saves the current preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Undo the last action",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Redo the last action",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareBackControl",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Refraction",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Voices",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode FX",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highpass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lowpass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bandpass Filter Cutoff Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bandpass Filter Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comb Filter Cutoff Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comb Filter Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BitCrusher Downsample Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BitCrusher Bit Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distortion Drive Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distortion Algorithm",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harmonizer Spray",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harmonizer Chord",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Refraction LFO Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode FX LFO Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate (Hertz)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate (Sync)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate (Sync All)",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

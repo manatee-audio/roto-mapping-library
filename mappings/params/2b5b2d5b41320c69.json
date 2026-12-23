@@ -1,0 +1,206 @@
+{
+ "format": "AU",
+ "name": "SAND3STRIP x64",
+ "shown": [
+  "EQ_MIDLO_GAIN",
+  "HP_FREQ",
+  "LP_FREQ",
+  "EQ_HI_BW",
+  "EQ_LO_BW",
+  "EQ_MIDHI_BW",
+  "EQ_MIDLO_BW",
+  "EQ_HI_GAIN",
+  "reserved",
+  "reserved",
+  "EQ_LO_GAIN",
+  "EQ_MIDHI_GAIN",
+  "INPUT_TRIM",
+  "OUTPUT",
+  "COMP_ATCK",
+  "COMP_REL",
+  "COMP_TH",
+  "COMP_SHMOD",
+  "COMP_MAKEUP",
+  "COMP_DRYWET",
+  "FILT_SEL",
+  "ROUTING_SEL",
+  "EQ_LO_FREQ",
+  "EQ_MIDLO_FREQ",
+  "EQ_MIDHI_FREQ",
+  "EQ_HI_FREQ",
+  "COMP_RATIO",
+  "EQ_LO_SEL",
+  "EQ_MIDLO_SEL",
+  "EQ_MIDHI_SEL",
+  "EQ_HI_SEL",
+  "COMP_SEL",
+  "PRE_SEL"
+ ],
+ "parameters": [
+  {
+   "title": "EQ_MIDLO_GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP_FREQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP_FREQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_HI_BW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_LO_BW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_MIDHI_BW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_MIDLO_BW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_HI_GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_LO_GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_MIDHI_GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "INPUT_TRIM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUTPUT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "COMP_ATCK",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "COMP_REL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "COMP_TH",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "COMP_SHMOD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "COMP_MAKEUP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "COMP_DRYWET",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FILT_SEL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ROUTING_SEL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_LO_FREQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_MIDLO_FREQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_MIDHI_FREQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_HI_FREQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "COMP_RATIO",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_LO_SEL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_MIDLO_SEL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_MIDHI_SEL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_HI_SEL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "COMP_SEL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PRE_SEL",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

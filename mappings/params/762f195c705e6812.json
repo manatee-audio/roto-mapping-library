@@ -1,0 +1,85 @@
+{
+ "format": "VST",
+ "name": "Spectrum Thief",
+ "shown": [
+  "Smooth",
+  "Lows",
+  "Highs",
+  "Amount",
+  "IR Length",
+  "Samplerate",
+  "Output Level",
+  "Stereo In",
+  "Gain Target",
+  "Gain Source",
+  "Audition",
+  "Live FFT"
+ ],
+ "parameters": [
+  {
+   "title": "Smooth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lows",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highs",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IR Length",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Samplerate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Target",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Audition",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Live FFT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

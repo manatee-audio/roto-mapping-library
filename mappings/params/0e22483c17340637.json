@@ -1,0 +1,80 @@
+{
+ "format": "AU",
+ "name": "UADx 175-B Compressor",
+ "shown": [
+  "Gain",
+  "Input",
+  "Output",
+  "Attack",
+  "Release",
+  "Meter",
+  "Headroom",
+  "Balance",
+  "SC Link",
+  "Vernier",
+  "Mix",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Headroom",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vernier",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

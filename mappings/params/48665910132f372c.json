@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "kHs Clipper",
+ "shown": [
+  "Threshold",
+  "Knee",
+  "Enabled",
+  "Input gain",
+  "Output gain"
+ ],
+ "parameters": [
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

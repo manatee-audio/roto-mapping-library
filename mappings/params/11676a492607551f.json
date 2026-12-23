@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "kHs Reverser",
+ "shown": [
+  "Delay Time (ms)",
+  "Delay Time (steps)",
+  "Delay Denominator",
+  "Sync Mode",
+  "Mix",
+  "Crossfade",
+  "Enabled"
+ ],
+ "parameters": [
+  {
+   "title": "Delay Time (ms)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time (steps)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Denominator",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crossfade",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

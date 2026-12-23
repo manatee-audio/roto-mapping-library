@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "kHs Limiter",
+ "shown": [
+  "Enabled",
+  "Input gain",
+  "Output gain",
+  "Threshold",
+  "Release"
+ ],
+ "parameters": [
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

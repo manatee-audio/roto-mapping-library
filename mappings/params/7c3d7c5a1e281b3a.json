@@ -1,0 +1,194 @@
+{
+ "format": "AU",
+ "name": "Cheeze Machine 2",
+ "shown": [
+  "Master Volume",
+  "Master Pan",
+  "Osc Shape",
+  "Osc Pulse Width",
+  "Osc Detune",
+  "Osc Filter",
+  "Osc Pitch",
+  "Osc Fine",
+  "Sub Osc",
+  "Double",
+  "Octave",
+  "Attack",
+  "Decay",
+  "Sustain",
+  "Release",
+  "Filter Attack",
+  "Filter Decay",
+  "Filter Sustain",
+  "Filter Release",
+  "Vibrato Depth",
+  "Vibrato Ramp",
+  "Ensemble Width",
+  "Ensemble Depth",
+  "Phaser Speed",
+  "Phaser Depth",
+  "Reverb Amount",
+  "Aft Brightness",
+  "MW Brightness",
+  "Vel Brightness",
+  "Portomento",
+  "Wide"
+ ],
+ "parameters": [
+  {
+   "title": "Master Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc Pulse Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc Detune",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc Pitch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc Fine",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sub Osc",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Double",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Octave",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vibrato Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vibrato Ramp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ensemble Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ensemble Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phaser Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phaser Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Aft Brightness",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MW Brightness",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vel Brightness",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Portomento",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wide",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

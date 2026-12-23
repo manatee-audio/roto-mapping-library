@@ -1,0 +1,164 @@
+{
+ "format": "AU",
+ "name": "SweetEQ",
+ "shown": [
+  "LOW",
+  "MIX",
+  "CALM",
+  "AIR",
+  "HIGH",
+  "lift",
+  "Output Gain",
+  "Blend High Cut",
+  "unity",
+  "TONE",
+  "Oversample",
+  "BROADBAND",
+  "Bypass",
+  "High Cut",
+  "Low Cut",
+  "Mid Mix",
+  "Cut Mode",
+  "Clip",
+  "low",
+  "Blend Low Cut",
+  "Mid/Side",
+  "high",
+  "Hard Clip Mode",
+  "Input Gain",
+  "broadband",
+  "Side Mix"
+ ],
+ "parameters": [
+  {
+   "title": "LOW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIX",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CALM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AIR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HIGH",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "lift",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Blend High Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "unity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TONE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oversample",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BROADBAND",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "High Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cut Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Blend Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid/Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "high",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hard Clip Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "broadband",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Side Mix",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

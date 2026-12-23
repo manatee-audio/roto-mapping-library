@@ -1,0 +1,122 @@
+{
+ "format": "AU",
+ "name": "smartGate",
+ "shown": [
+  "Attack",
+  "Mode",
+  "Release",
+  "Release Hold",
+  "Threshold",
+  "Tolerance",
+  "Bypass On/Off",
+  "Impact High On/Off",
+  "Impact Low On/Off",
+  "Impact Mid On/Off",
+  "Impact High",
+  "Impact Low",
+  "Impact Lower Frequency",
+  "Impact Mid",
+  "Impact",
+  "Impact Upper Frequency",
+  "Input Gain",
+  "Profile",
+  "Level Bias"
+ ],
+ "parameters": [
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tolerance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Impact High On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Impact Low On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Impact Mid On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Impact High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Impact Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Impact Lower Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Impact Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Impact",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Impact Upper Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Profile",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level Bias",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "format": "AU",
+ "name": "Murda Melodies",
+ "shown": [
+  "Input Gain",
+  "Output Gain",
+  "Heat",
+  "Ice",
+  "Reverse",
+  "Rhythm",
+  "Motion",
+  "Dimension",
+  "Clarity",
+  "Ensemble",
+  "Wobble Amount",
+  "Pitch",
+  "Jitter",
+  "Jitter Amount",
+  "LPF",
+  "HPF",
+  "Amount",
+  "Spread",
+  "Bypass",
+  "Heat Enable",
+  "Ice Enable",
+  "Reverse Enable",
+  "Rhythm Enable",
+  "Motion Enable",
+  "Dimension Enable",
+  "Clarity Enable",
+  "Ensemble Enable",
+  "Filter Enable"
+ ],
+ "parameters": [
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Heat",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ice",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverse",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rhythm",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Motion",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dimension",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clarity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ensemble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wobble Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Jitter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Jitter Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spread",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Heat Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ice Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverse Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rhythm Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Motion Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dimension Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clarity Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ensemble Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Enable",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

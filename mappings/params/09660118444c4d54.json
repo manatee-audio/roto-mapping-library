@@ -1,0 +1,170 @@
+{
+ "format": "AU",
+ "name": "RX 11 Spectral De-noise",
+ "shown": [
+  "Noise threshold (dB)",
+  "Tonal threshold (dB)",
+  "Linked threshold (dB)",
+  "Link threshold",
+  "Noise reduction (dB)",
+  "Tonal reduction (dB)",
+  "Linked reduction (dB)",
+  "Link reduction",
+  "Quality",
+  "Artifact control",
+  "Enable reduction curve",
+  "Output noise only",
+  "Input Gain",
+  "Output Gain",
+  "Global bypass",
+  "Global dirty flag",
+  "Adaptive learning",
+  "Adaptive learning time",
+  "FFT size",
+  "Multi-resolution",
+  "Smoothing",
+  "Release (ms)",
+  "Knee",
+  "Synthesis",
+  "Enhancement",
+  "Masking",
+  "Whitening"
+ ],
+ "parameters": [
+  {
+   "title": "Noise threshold (dB)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tonal threshold (dB)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Linked threshold (dB)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise reduction (dB)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tonal reduction (dB)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Linked reduction (dB)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link reduction",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Quality",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Artifact control",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable reduction curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output noise only",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global dirty flag",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Adaptive learning",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Adaptive learning time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FFT size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Multi-resolution",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Smoothing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release (ms)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synthesis",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enhancement",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Masking",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Whitening",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

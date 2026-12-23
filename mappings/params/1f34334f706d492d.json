@@ -1,0 +1,212 @@
+{
+ "format": "AU",
+ "name": "Ozone 11 Vintage Compressor",
+ "shown": [
+  "GAIN: Input L (Locked)",
+  "GAIN: Input L (Unlocked)",
+  "GAIN: Input R (Unlocked)",
+  "GAIN: Output L (Locked)",
+  "GAIN: Output L (Unlocked)",
+  "GAIN: Output R (Unlocked)",
+  "Global Bypass",
+  "VCOMP: Bypass",
+  "VCOMP: Stereo/Main Threshold",
+  "VCOMP: Stereo/Main Ratio",
+  "VCOMP: Stereo/Main Attack",
+  "VCOMP: Stereo/Main Release",
+  "VCOMP: Stereo/Main Mode",
+  "VCOMP: Stereo/Main Output Gain",
+  "VCOMP: Stereo/Main Auto Gain",
+  "VCOMP: Stereo/Main Det. Filt. HP Frequency",
+  "VCOMP: Stereo/Main Det. Filt. Bell Frequency",
+  "VCOMP: Stereo/Main Det. Filt. Bell Gain",
+  "VCOMP: Stereo/Main Det. Filt. High Shelf Frequency",
+  "VCOMP: Stereo/Main Det. Filt. High Shelf Gain",
+  "VCOMP: Stereo/Main Bypass",
+  "VCOMP: Aux Threshold",
+  "VCOMP: Aux Ratio",
+  "VCOMP: Aux Attack",
+  "VCOMP: Aux Release",
+  "VCOMP: Aux Mode",
+  "VCOMP: Aux Output Gain",
+  "VCOMP: Aux Auto Gain",
+  "VCOMP: Aux Det. Filt. HP Frequency",
+  "VCOMP: Aux Det. Filt. Bell Frequency",
+  "VCOMP: Aux Det. Filt. Bell Gain",
+  "VCOMP: Aux Det. Filt. High Shelf Frequency",
+  "VCOMP: Aux Det. Filt. High Shelf Gain",
+  "VCOMP: Aux Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "GAIN: Input L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Stereo/Main Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Stereo/Main Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Stereo/Main Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Stereo/Main Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Stereo/Main Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Stereo/Main Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Stereo/Main Auto Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Stereo/Main Det. Filt. HP Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Stereo/Main Det. Filt. Bell Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Stereo/Main Det. Filt. Bell Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Stereo/Main Det. Filt. High Shelf Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Stereo/Main Det. Filt. High Shelf Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Stereo/Main Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Aux Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Aux Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Aux Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Aux Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Aux Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Aux Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Aux Auto Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Aux Det. Filt. HP Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Aux Det. Filt. Bell Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Aux Det. Filt. Bell Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Aux Det. Filt. High Shelf Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Aux Det. Filt. High Shelf Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCOMP: Aux Bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

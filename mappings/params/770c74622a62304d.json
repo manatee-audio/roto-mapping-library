@@ -1,0 +1,328 @@
+{
+ "format": "AU",
+ "name": "SSL Meter Pro",
+ "shown": [
+  "RMS Integration",
+  "Loudness Range Max Alert",
+  "Loudness Range Min Alert",
+  "Loudness Meter Scale Range",
+  "Loudness Measurement Operation",
+  "Loudness Terminology",
+  "Analogue Custom Meter - Right",
+  "RTA Peak Hold",
+  "Loudness Mode",
+  "True Peak High Quality",
+  "Dialogue Range Max Alert",
+  "Dialogue Range Min Alert",
+  "RTA Averaging",
+  "RTA Analysis Source",
+  "Global Delay",
+  "Minimum Dialogue Content",
+  "Loudness Play/Pause",
+  "Loudness True Peak",
+  "Dialogue Detection",
+  "Digital Type",
+  "Digital True Peak",
+  "GroupSense",
+  "RTA Weighting",
+  "Loudness Integrated Target",
+  "Lissajous Fade Time",
+  "Analogue Mode",
+  "Analogue Meters LED Overload",
+  "Digital Peak Hold",
+  "Analogue Reference Level",
+  "Integrated Overlap",
+  "Int Loudness Gating Mode",
+  "Loudness History Window Size",
+  "Int Loudness Dialogue Alert",
+  "Ana/RTA Sum Compensation",
+  "Analogue Dual Format",
+  "Integrated Target Variance",
+  "True Peak Max Alert",
+  "Loudness Surround Weighting",
+  "Momentary Integration Time",
+  "Short-Term Integration Time",
+  "Channel Format",
+  "Analogue Custom Meter - Left",
+  "Loudness History Scroll",
+  "Bypass",
+  "Loudness Display Type",
+  "Analogue Max Needle",
+  "0 VU Line-Up",
+  "Integrated Loudness Alert",
+  "Momentary Max Alert",
+  "Short Term Max Alert"
+ ],
+ "parameters": [
+  {
+   "title": "RMS Integration",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loudness Range Max Alert",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loudness Range Min Alert",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loudness Meter Scale Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loudness Measurement Operation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loudness Terminology",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analogue Custom Meter - Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RTA Peak Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loudness Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "True Peak High Quality",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RTA Selected Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dialogue Range Max Alert",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dialogue Range Min Alert",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RTA Averaging",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RTA Analysis Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Minimum Dialogue Content",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loudness Play/Pause",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loudness True Peak",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dialogue Detection",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Digital Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Digital True Peak",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GroupSense",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RTA Weighting",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loudness Integrated Target",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lissajous Fade Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analogue Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analogue Meters LED Overload",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Digital Peak Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analogue Reference Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Integrated Overlap",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Int Loudness Gating Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loudness History Window Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Int Loudness Dialogue Alert",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ana/RTA Sum Compensation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RTA Scale Top",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analogue Dual Format",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Integrated Target Variance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "True Peak Max Alert",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loudness Surround Weighting",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Momentary Integration Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Short-Term Integration Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RTA Scale Bottom",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel Format",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analogue Custom Meter - Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loudness History Scroll",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Loudness Display Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analogue Max Needle",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "0 VU Line-Up",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Integrated Loudness Alert",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Momentary Max Alert",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Short Term Max Alert",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Save Loudness History",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

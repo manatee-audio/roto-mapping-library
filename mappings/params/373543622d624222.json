@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "kHs Chorus",
+ "shown": [
+  "Enabled",
+  "Delay",
+  "Rate",
+  "Depth",
+  "Spread",
+  "Mix",
+  "Taps"
+ ],
+ "parameters": [
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spread",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Taps",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

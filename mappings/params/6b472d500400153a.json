@@ -1,0 +1,134 @@
+{
+ "format": "AU",
+ "name": "UAD Moog Multimode Filter",
+ "shown": [
+  "Drive",
+  "Env Speed",
+  "Envelope",
+  "Cutoff",
+  "Resonance",
+  "Slope",
+  "Tracking",
+  "Mode",
+  "Spacing",
+  "LFO Amount",
+  "LFO Rate",
+  "Sync",
+  "LFO Wave",
+  "LFO Offset",
+  "LFO Reset",
+  "Mix",
+  "Mono",
+  "Output",
+  "Bypass",
+  "Power",
+  "Boost"
+ ],
+ "parameters": [
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Env Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tracking",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spacing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Wave",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Reset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mono",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Boost",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "format": "AU",
+ "name": "UAD V76 Preamp",
+ "shown": [
+  "Input Select",
+  "Phase",
+  "Gain",
+  "LP Filt",
+  "HP Filt",
+  "Meter",
+  "Output",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP Filt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP Filt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

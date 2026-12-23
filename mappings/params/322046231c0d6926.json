@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "SSL Fusion Stereo Image",
+ "shown": [
+  "Space",
+  "Width",
+  "Output Trim",
+  "Solo Side",
+  "Input Trim",
+  "Shuffle",
+  "Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Space",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Solo Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shuffle",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  }
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "format": "AU",
+ "name": "PuigChild 660 (m)",
+ "shown": [
+  "OnOff",
+  "Mains",
+  "Input",
+  "Threshold",
+  "Time Constant",
+  "Output"
+ ],
+ "parameters": [
+  {
+   "title": "OnOff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mains",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time Constant",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OnOffLed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input -1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Threshold 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Threshold 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Threshold 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Threshold 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Threshold 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Threshold 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Threshold 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Threshold 7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Threshold 8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Threshold 9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Threshold 10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Time Constant 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Time Constant 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Time Constant 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Time Constant 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Time Constant 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Time Constant 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output -18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output -16.5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output -15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output -13.5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output -12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output -10.5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output -9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output -7.5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output -6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output -4.5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output -3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output -1.5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output 1.5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output 4.5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output 7.5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output 9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output 10.5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output 12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output 13.5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output 15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output 16.5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output 18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OnOff_On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mains_American",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mains_Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mains_British",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

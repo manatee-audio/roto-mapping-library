@@ -1,0 +1,242 @@
+{
+ "format": "AU",
+ "name": "RVerb (m->s)",
+ "shown": [
+  "Predelay",
+  "Time",
+  "Size",
+  "Diffusion",
+  "Decay",
+  "Early Ref.",
+  "Reverb Mix",
+  "Wet-Dry",
+  "Gain",
+  "Dmp Low-F Ratio",
+  "Dmp Hi-F Ratio",
+  "Dmp Low-F Freq",
+  "Dmp Hi-F Freq",
+  "EQ Low-F Gain",
+  "EQ Hi-F Gain",
+  "EQ Low-F Freq",
+  "EQ Hi-F Freq",
+  "Decorrelation",
+  "Reverb Type"
+ ],
+ "parameters": [
+  {
+   "title": "Predelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Diffusion",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Early Ref.",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet-Dry",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dmp Low-F Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dmp Hi-F Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dmp Low-F Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dmp Hi-F Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low-F Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi-F Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low-F Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi-F Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Decorrelation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Decorrelation Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Type Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Light",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Damping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Damping Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Damping Hi",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time Response",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Skin Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "All Tab",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Damp Tab",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Tab",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "eq Tab",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Damping Wide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Damping Low Wide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Damping Hi Wide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Filter Wide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low Wide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi Wide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time Response Wide",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

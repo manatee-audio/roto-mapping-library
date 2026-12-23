@@ -1,0 +1,86 @@
+{
+ "format": "AU",
+ "name": "SSL LMC+",
+ "shown": [
+  "Dry/Wet Mix",
+  "EQ In",
+  "EXT Sidechain",
+  "Scoop",
+  "Split",
+  "Sidechain Listen",
+  "Output Gain",
+  "Low-pass Filter",
+  "Auto Make-up Gain",
+  "Input Gain",
+  "High-pass Filter",
+  "Amount",
+  "Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Dry/Wet Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EXT Sidechain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Scoop",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Split",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low-pass Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Make-up Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High-pass Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  }
+ ]
+}

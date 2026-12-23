@@ -1,0 +1,56 @@
+{
+ "format": "AU",
+ "name": "Micro",
+ "shown": [
+  "Frequency",
+  "Peak",
+  "Response",
+  "EF Level",
+  "EF Speed",
+  "Input Gain",
+  "Output Gain",
+  "Receive Midi"
+ ],
+ "parameters": [
+  {
+   "title": "Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Peak",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Response",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EF Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EF Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Receive Midi",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "format": "AU",
+ "name": "UADx Sound City Studios",
+ "shown": [
+  "Close Align",
+  "Close Hi Cut",
+  "Close Lo Cut",
+  "Close Invert",
+  "Close Mute",
+  "Close Bal",
+  "Close Gain",
+  "Rm 1 Align",
+  "Rm 1 Hi Cut",
+  "Rm 1 Lo Cut",
+  "Rm 1 Invert",
+  "Rm 1 Mute",
+  "Rm 1 Bal",
+  "Rm 1 Gain",
+  "Rm 2 Align",
+  "Rm 2 Hi Cut",
+  "Rm 2 Lo Cut",
+  "Rm 2 Invert",
+  "Rm 2 Mute",
+  "Rm 2 Bal",
+  "Rm 2 Gain",
+  "Reverb Predelay",
+  "Reverb Mix",
+  "Reverb Wet Solo",
+  "L/R Swap",
+  "Mono Sum",
+  "Level",
+  "Bypass",
+  "EQ In",
+  "EQ Lo Freq",
+  "EQ Lo Gain",
+  "EQ Mid Freq",
+  "EQ Mid Gain",
+  "EQ Hi Freq",
+  "EQ Hi Gain",
+  "Dyn In",
+  "Dyn Mode",
+  "Dyn Amount",
+  "Dyn SC Link",
+  "Dyn SC Filt",
+  "Dyn Mix",
+  "Chamber In",
+  "Chamber Amount",
+  "Chamber Mics",
+  "Chamber Decay",
+  "Chamber PreDly",
+  "Chamber Width",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Close Mics",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Close Dist",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Close Align",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Close Hi Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Close Lo Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Close Invert",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Close Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Close Bal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Close Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rm 1 Mics",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rm 1 Dist",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rm 1 Align",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rm 1 Hi Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rm 1 Lo Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rm 1 Invert",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rm 1 Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rm 1 Bal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rm 1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rm 2 Mics",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rm 2 Dist",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rm 2 Align",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rm 2 Hi Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rm 2 Lo Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rm 2 Invert",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rm 2 Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rm 2 Bal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rm 2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Predelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Wet Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/R Swap",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mono Sum",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Effects Order",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Lo Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Lo Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Mid Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Mid Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dyn In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dyn Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dyn Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dyn SC Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dyn SC Filt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dyn Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chamber In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chamber Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chamber Mics",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chamber Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chamber PreDly",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chamber Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

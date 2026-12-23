@@ -1,0 +1,74 @@
+{
+ "format": "AU",
+ "name": "KClip Zero",
+ "shown": [
+  "displayEnabled",
+  "delta",
+  "gainLink",
+  "masterPresetModified",
+  "visualizerZoom",
+  "clipGuard",
+  "inGain",
+  "outGain",
+  "soften",
+  "masterPresetLoaded",
+  "pluginEnabled"
+ ],
+ "parameters": [
+  {
+   "title": "displayEnabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "delta",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "gainLink",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "masterPresetModified",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "visualizerZoom",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "clipGuard",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "inGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "outGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "soften",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "masterPresetLoaded",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "pluginEnabled",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

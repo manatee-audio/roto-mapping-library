@@ -1,0 +1,158 @@
+{
+ "format": "AU",
+ "name": "UNCHIRP",
+ "shown": [
+  "Bypass",
+  "DRY/WET MIX",
+  "I/O DIFFERENCE",
+  "OUTPUT GAIN",
+  "SIDE ONLY",
+  "HD MODE",
+  "LIMITER",
+  "CURVE SELECTOR",
+  "MN REDUCTION",
+  "MN WINDOW LENGTH",
+  "DECHIRP AMOUNT",
+  "DECHIRP WINDOW LENGTH",
+  "TRANSIENT SOLO",
+  "TRANSIENT THRESHOLD",
+  "ORIGINAL TRANSIENT LEVEL",
+  "SYNTHETIC TRANSIENT LEVEL",
+  "WARMTH",
+  "SYNC FRAMES",
+  "TREBLE BOOST AMOUNT",
+  "TREBLE ENHANCE <-> EXCITE",
+  "MN RED BIAS ON/OFF",
+  "DECHIRP AMT BIAS ON/OFF",
+  "TRANS THRSH BIAS ON/OFF",
+  "SYNTH TRANS BIAS ON/OFF",
+  "ORIG TRANS BIAS ON/OFF"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "DRY/WET MIX",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "I/O DIFFERENCE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUTPUT GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SIDE ONLY",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HD MODE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LIMITER",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CURVE SELECTOR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MN REDUCTION",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MN WINDOW LENGTH",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DECHIRP AMOUNT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DECHIRP WINDOW LENGTH",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TRANSIENT SOLO",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TRANSIENT THRESHOLD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ORIGINAL TRANSIENT LEVEL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SYNTHETIC TRANSIENT LEVEL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "WARMTH",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SYNC FRAMES",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TREBLE BOOST AMOUNT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TREBLE ENHANCE <-> EXCITE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MN RED BIAS ON/OFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DECHIRP AMT BIAS ON/OFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TRANS THRSH BIAS ON/OFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SYNTH TRANS BIAS ON/OFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ORIG TRANS BIAS ON/OFF",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

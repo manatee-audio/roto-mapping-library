@@ -1,0 +1,98 @@
+{
+ "format": "AU",
+ "name": "SSL Native X-Comp v6",
+ "shown": [
+  "Knee",
+  "LF Bleed Amount",
+  "Max GR",
+  "Ratio",
+  "Threshold",
+  "Attack",
+  "Bypass",
+  "HF Bleed Amount",
+  "Output Gain",
+  "HF Bleed Freq",
+  "LF Bleed Freq",
+  "Listen",
+  "Makeup Gain",
+  "Release",
+  "Input Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Bleed Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Max GR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "HF Bleed Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Bleed Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Bleed Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

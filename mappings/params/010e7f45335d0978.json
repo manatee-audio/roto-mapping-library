@@ -1,0 +1,80 @@
+{
+ "format": "AU",
+ "name": "Bite",
+ "shown": [
+  "Freq",
+  "Jitter",
+  "Pre Flt",
+  "Post Flt",
+  "Bit Depth",
+  "Crunch",
+  "Dither",
+  "Expand",
+  "DC",
+  "HP",
+  "Saturation",
+  "Mix"
+ ],
+ "parameters": [
+  {
+   "title": "Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Jitter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre Flt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Post Flt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bit Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crunch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dither",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expand",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

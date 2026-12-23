@@ -1,0 +1,68 @@
+{
+ "format": "AU",
+ "name": "UAD Pultec EQP-1A Legacy",
+ "shown": [
+  "LF Boost",
+  "LF Atten",
+  "Low Freq",
+  "HF Q",
+  "HF Boost",
+  "High Freq",
+  "HF Atten",
+  "HF Atten Freq",
+  "Power",
+  "Enable"
+ ],
+ "parameters": [
+  {
+   "title": "LF Boost",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Atten",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Boost",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Atten",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Atten Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

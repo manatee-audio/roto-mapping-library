@@ -1,0 +1,1101 @@
+{
+ "format": "AU",
+ "name": "RESO",
+ "shown": [
+  "Output Gain",
+  "Band 1 Threshold",
+  "Band 2 Threshold",
+  "Band 3 Threshold",
+  "Band 4 Threshold",
+  "Band 5 Threshold",
+  "Band 6 Threshold",
+  "Band 7 Threshold",
+  "Band 8 Threshold",
+  "Band 9 Threshold",
+  "Band 10 Threshold",
+  "MTM Bypass",
+  "Band 1 Frequency",
+  "Band 2 Frequency",
+  "Band 3 Frequency",
+  "Band 4 Frequency",
+  "Band 5 Frequency",
+  "Band 6 Frequency",
+  "Band 7 Frequency",
+  "Band 8 Frequency",
+  "Band 9 Frequency",
+  "Band 10 Frequency",
+  "Band 11 Threshold",
+  "Band 12 Threshold",
+  "Band 13 Threshold",
+  "Band 14 Threshold",
+  "Band 15 Threshold",
+  "Band 16 Threshold",
+  "Band 17 Threshold",
+  "Band 18 Threshold",
+  "Band 19 Threshold",
+  "Band 20 Threshold",
+  "Input Gain",
+  "Band 11 Frequency",
+  "Band 12 Frequency",
+  "Band 13 Frequency",
+  "Band 14 Frequency",
+  "Band 15 Frequency",
+  "Band 16 Frequency",
+  "Band 17 Frequency",
+  "Band 18 Frequency",
+  "Band 19 Frequency",
+  "Band 20 Frequency"
+ ],
+ "parameters": [
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Target Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MTM Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parameter Type: Generic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 21 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Current Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 21 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 11 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 12 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 13 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 14 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 15 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 17 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 18 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 19 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 20 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 21 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

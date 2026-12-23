@@ -1,0 +1,134 @@
+{
+ "format": "AU",
+ "name": "DIAMONDLP-3X x64",
+ "shown": [
+  "Attack",
+  "Release",
+  "Transition",
+  "Input Trim",
+  "SHMOD",
+  "Expansion",
+  "TRN LF",
+  "TRN MF",
+  "reserved",
+  "reserved",
+  "TRN HF",
+  "Dry Wet",
+  "Output",
+  "Makeup LF",
+  "Makeup MF",
+  "Makeup HF",
+  "Filter Freq",
+  "Dynamic Model",
+  "Clip Set",
+  "Pre On/Off",
+  "Fine Tune"
+ ],
+ "parameters": [
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transition",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SHMOD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expansion",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TRN LF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TRN MF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TRN HF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup LF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup MF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup HF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamic Model",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Set",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Fine Tune",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

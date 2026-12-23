@@ -1,0 +1,480 @@
+{
+ "format": "AU",
+ "name": "Piano V3",
+ "shown": [
+  "Sustain Pedal",
+  "Sostenuto Pedal",
+  "Soft Pedal",
+  "String Tension",
+  "Pitch Transpose",
+  "Unison Detune",
+  "Stretch Tuning",
+  "Dynamics",
+  "Hammer Hardness",
+  "Hammer Noise",
+  "Hammer Position",
+  "Soundboard Resonance",
+  "Key Release Noise",
+  "Pedal Noise",
+  "Release Time",
+  "Lid Position",
+  "Sympathetic Resonance",
+  "Age",
+  "Stereo Width",
+  "Ambient Mics",
+  "Master Volume",
+  "Duplex Scale Resonance",
+  "FX Section On/Off",
+  "Low Shelf Freq",
+  "Low Shelf Gain",
+  "Low Shelf Curve",
+  "Bell Freq",
+  "Presence Gain",
+  "Bell Width",
+  "High Shelf Freq",
+  "High Shelf Gain",
+  "High Shelf Curve",
+  "Equalizer Bypass",
+  "Comp Threshold",
+  "Comp Attack",
+  "Comp Release",
+  "Comp Ratio",
+  "Comp Make Up gain",
+  "Compressor Bypass",
+  "Harmonics",
+  "Drive",
+  "Disto Bypass",
+  "Reverb Dry/Wet",
+  "Reverb Pre-Delay",
+  "Reverb Room Size",
+  "Reverb Decay Start",
+  "Reverb Room",
+  "Reverb Bypass",
+  "Brightness",
+  "Timbre",
+  "Dynamics",
+  "St. Width"
+ ],
+ "parameters": [
+  {
+   "title": "Sustain Pedal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sostenuto Pedal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Soft Pedal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VST3_PitchBend",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VST3_CtrlAllNotesOff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VST3_CtrlAllSoundsOff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select Preset Timeout",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Navigate through presets",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Navigate through filters",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Add/Remove selected filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select Multi Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clear Filters",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Active Filter Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Active Filter Category",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Browse Back",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SendValuesToMIDIController",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Previous Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Next Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HW Controller Shift",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select KeylabMk2 Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oct Minus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oct Plus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saves the current preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Undo the last action",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Redo the last action",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareBackControl",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "String Tension",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Transpose",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Unison Detune",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stretch Tuning",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hammer Hardness",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hammer Noise",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hammer Position",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Soundboard Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Key Release Noise",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pedal Noise",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lid Position",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sympathetic Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Age",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ambient Mics",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Duplex Scale Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FX Section On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Shelf Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Shelf Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Shelf Curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bell Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bell Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Shelf Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Shelf Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Shelf Curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Equalizer Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Make Up gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harmonics",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Disto Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Pre-Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Room Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Decay Start",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Room",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Brightness",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Timbre",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "St. Width",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

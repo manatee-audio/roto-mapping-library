@@ -1,0 +1,80 @@
+{
+ "format": "AU",
+ "name": "Basslane",
+ "shown": [
+  "Mode",
+  "Harmonics Amount",
+  "Monitor Solo",
+  "Width",
+  "Monitor MidSide",
+  "Slope",
+  "Bypass",
+  "Monitor Source",
+  "Output",
+  "Input",
+  "Gain",
+  "Freq"
+ ],
+ "parameters": [
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harmonics Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor MidSide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Monitor Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freq",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

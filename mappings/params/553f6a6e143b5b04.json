@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "Disperser",
+ "shown": [
+  "Amount",
+  "Frequency",
+  "Pinch",
+  "Please Ignore :(",
+  "Enabled"
+ ],
+ "parameters": [
+  {
+   "title": "Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pinch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Please Ignore :(",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

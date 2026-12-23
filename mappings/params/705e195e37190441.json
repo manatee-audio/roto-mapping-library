@@ -1,0 +1,77 @@
+{
+ "format": "AU",
+ "name": "X-Noise (m)",
+ "shown": [
+  "Thresh",
+  "Reduction",
+  "Attack",
+  "Release",
+  "HS-Freq",
+  "HS-Gain",
+  "Resolution",
+  "Learn",
+  "Monitor"
+ ],
+ "parameters": [
+  {
+   "title": "Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reduction",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HS-Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HS-Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Resolution",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Learn",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attenuation VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU Mono",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

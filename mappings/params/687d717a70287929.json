@@ -1,0 +1,194 @@
+{
+ "format": "AU",
+ "name": "USYNTH",
+ "shown": [
+  "SEQ On",
+  "Latch",
+  "Sync",
+  "Rate",
+  "Note Length",
+  "Pattern Length",
+  "Swing",
+  "Octaves",
+  "SEQ Dynamic",
+  "Chord",
+  "Scale",
+  "Dynamic",
+  "Dark/Bright",
+  "Fast/Slow",
+  "SYN Var 1",
+  "SYN Var 2",
+  "SYN Var 3",
+  "Octave",
+  "FX On",
+  "Effect",
+  "FX Var 1",
+  "FX Var 2",
+  "FX Var 3",
+  "FX Var 4",
+  "Delay On",
+  "Delay",
+  "Delay Rate",
+  "Delay Feedback",
+  "Ambience On",
+  "Ambience",
+  "Volume"
+ ],
+ "parameters": [
+  {
+   "title": "SEQ On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Latch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Note Length",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pattern Length",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Swing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Octaves",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SEQ Dynamic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chord",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dark/Bright",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Fast/Slow",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SYN Var 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SYN Var 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SYN Var 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Octave",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FX On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Effect",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FX Var 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FX Var 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FX Var 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FX Var 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ambience On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ambience",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Volume",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

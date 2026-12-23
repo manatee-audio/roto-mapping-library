@@ -1,0 +1,188 @@
+{
+ "format": "AU",
+ "name": "DrumTraqs",
+ "shown": [
+  "Master Volume",
+  "Metronome Volume",
+  "Tempo",
+  "Sync to Host",
+  "Channel 1 Volume",
+  "Channel 2 Volume",
+  "Channel 3 Volume",
+  "Channel 4 Volume",
+  "Channel 5 Volume",
+  "Channel 6 Volume",
+  "Channel 1 Panorama",
+  "Channel 2 Panorama",
+  "Channel 3 Panorama",
+  "Channel 4 Panorama",
+  "Channel 5 Panorama",
+  "Channel 6 Panorama",
+  "Bass Sample",
+  "Snare Sample",
+  "Rim Sample",
+  "Tom Sample",
+  "Crash Sample",
+  "Ride Sample",
+  "Closed Hihat Sample",
+  "Open Hihat Sample",
+  "Claps Sample",
+  "Tamb Sample",
+  "Cowbell Sample",
+  "Cabasa Sample",
+  "Instrument Volume",
+  "Instrument Tuning"
+ ],
+ "parameters": [
+  {
+   "title": "Master Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Metronome Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tempo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync to Host",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel 1 Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel 2 Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel 3 Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel 4 Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel 5 Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel 6 Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel 1 Panorama",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel 2 Panorama",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel 3 Panorama",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel 4 Panorama",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel 5 Panorama",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel 6 Panorama",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Sample",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Snare Sample",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rim Sample",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tom Sample",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crash Sample",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ride Sample",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Closed Hihat Sample",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Open Hihat Sample",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Claps Sample",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tamb Sample",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cowbell Sample",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cabasa Sample",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Instrument Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Instrument Tuning",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

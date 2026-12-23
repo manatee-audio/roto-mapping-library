@@ -1,0 +1,118 @@
+{
+ "format": "AU",
+ "name": "RCompressor (s)",
+ "shown": [
+  "Gain",
+  "Threshold",
+  "Attack",
+  "Ratio",
+  "ARC / Manual",
+  "Warm / Smooth",
+  "Release",
+  "Electro / Opto",
+  "Mix",
+  "Trim"
+ ],
+ "parameters": [
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ARC / Manual",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warm / Smooth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Electro / Opto",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attenuation VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Thresh mid Slider",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain mid slider",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limiter Count (output top butt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input VU R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Skin Type",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

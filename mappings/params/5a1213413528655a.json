@@ -1,0 +1,201 @@
+{
+ "format": "AU",
+ "name": "TransX Multi (m)",
+ "shown": [
+  "Output Gain",
+  "Low Crossover",
+  "Mid Crossover",
+  "High Crossover",
+  "Duration",
+  "Release",
+  "Band 1 OnOff",
+  "Band 1 Range",
+  "Band 1 Sense",
+  "Band 2 OnOff",
+  "Band 2 Range",
+  "Band 2 Sense",
+  "Band 3 OnOff",
+  "Band 3 Range",
+  "Band 3 Sense",
+  "Band 4 OnOff",
+  "Band 4 Range",
+  "Band 4 Sense"
+ ],
+ "parameters": [
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Duration",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 OnOff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Sense",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 OnOff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Sense",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 OnOff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Sense",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 OnOff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Sense",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Mono",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU-mono",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowMark",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MidMark",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PrsncMark",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HighMark",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Sense",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low-Mid HairLineMarker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid-Prsnc HairLineMarker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Prsnc-High HairLineMarker",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

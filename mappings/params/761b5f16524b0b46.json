@@ -1,0 +1,104 @@
+{
+ "format": "AU",
+ "name": "UAD Harrison 32C",
+ "shown": [
+  "CutEnable",
+  "HiPass",
+  "LowPass",
+  "EQEnable",
+  "LowFreq",
+  "LowGain",
+  "LowPeak",
+  "LoMidFreq",
+  "LoMidGain",
+  "HiMidFreq",
+  "HiMidGain",
+  "HiFreq",
+  "HiGain",
+  "Gain",
+  "Phase",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "CutEnable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiPass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowPass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQEnable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowPeak",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LoMidFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LoMidGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiMidFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiMidGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

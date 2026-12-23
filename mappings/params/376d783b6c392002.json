@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "pureLimit",
+ "shown": [
+  "Limit",
+  "Gain",
+  "Bypass On/Off",
+  "Learning On/Off",
+  "Style",
+  "Profile",
+  "Inflate"
+ ],
+ "parameters": [
+  {
+   "title": "Limit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Learning On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Style",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Profile",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Inflate",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

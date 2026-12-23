@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "kHs Filter",
+ "shown": [
+  "Enabled",
+  "Type",
+  "Cutoff",
+  "Q",
+  "Gain",
+  "Slope"
+ ],
+ "parameters": [
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Slope",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

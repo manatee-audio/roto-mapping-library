@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "ERA 6 De-Clipper",
+ "shown": [
+  "Quality",
+  "On/Off",
+  "Processing Type",
+  "Output Gain",
+  "De-Clip"
+ ],
+ "parameters": [
+  {
+   "title": "Quality",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Processing Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Clip",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

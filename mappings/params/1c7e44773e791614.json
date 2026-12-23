@@ -1,0 +1,150 @@
+{
+ "format": "VST",
+ "name": "Driver",
+ "shown": [
+  "Input",
+  "-",
+  "Resonance",
+  "Frequency",
+  "Distortion",
+  "Color",
+  "Filter Type",
+  "Output",
+  "ENV.Input",
+  "-",
+  "Smooth",
+  "Release",
+  "F.ENV Modulation",
+  "F.ENV Polarity",
+  "D.ENV Polarity",
+  "D.ENV Modulation",
+  "AM.Mode",
+  "AM.ENV Modulation",
+  "Rate",
+  "Range",
+  "F.AM Modulation",
+  "D.AM Modulation"
+ ],
+ "parameters": [
+  {
+   "title": "Default",
+   "stepCount": 128,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distortion",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Type",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ENV.Input",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Smooth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "F.ENV Modulation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "F.ENV Polarity",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "D.ENV Polarity",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "D.ENV Modulation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AM.Mode",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "AM.ENV Modulation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Range",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "F.AM Modulation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "D.AM Modulation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "format": "AU",
+ "name": "X-Hum (m)",
+ "shown": [
+  "Frequency",
+  "Q",
+  "Link",
+  "Hi-Pass Freq",
+  "Hi-Pass Slope",
+  "Hi-Pass OnOff",
+  "Notch 1 Gain",
+  "Notch 2 Gain",
+  "Notch 3 Gain",
+  "Notch 4 Gain",
+  "Notch 5 Gain",
+  "Notch 6 Gain",
+  "Notch 7 Gain",
+  "Notch 8 Gain",
+  "Monitor",
+  "Input Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi-Pass Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi-Pass Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi-Pass OnOff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Notch 1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Notch 2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Notch 3 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Notch 4 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Notch 5 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Notch 6 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Notch 7 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Notch 8 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU Mono",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Mono",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

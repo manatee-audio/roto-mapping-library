@@ -1,0 +1,32 @@
+{
+ "format": "AU",
+ "name": "ERA 6 De-Breath",
+ "shown": [
+  "On/Off",
+  "Sensitivity",
+  "Output Gain",
+  "Processing"
+ ],
+ "parameters": [
+  {
+   "title": "On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Processing",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

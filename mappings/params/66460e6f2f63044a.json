@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "RX 11 De-crackle",
+ "shown": [
+  "Quality",
+  "Strength",
+  "Amplitude skew",
+  "Output crackle only",
+  "Global bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Quality",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Strength",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amplitude skew",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output crackle only",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

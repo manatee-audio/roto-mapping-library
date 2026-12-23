@@ -1,0 +1,351 @@
+{
+ "format": "AU",
+ "name": "Harrison Spectral Gate",
+ "shown": [
+  "Hold",
+  "Depth",
+  "Source Value 10",
+  "Source Value 11",
+  "Source Value 12",
+  "Source Value 13",
+  "Source Value 14",
+  "Source Value 15",
+  "Source Value 16",
+  "Source Value 17",
+  "Source Value 18",
+  "Source Value 19",
+  "Source Value 20",
+  "Source Value 21",
+  "Source Value 22",
+  "Source Value 23",
+  "Source Value 24",
+  "Spill Value 10",
+  "Spill Value 11",
+  "Spill Value 12",
+  "Spill Value 13",
+  "Spill Value 14",
+  "Spill Value 15",
+  "Spill Value 16",
+  "Spill Value 17",
+  "Spill Value 18",
+  "Spill Value 19",
+  "Spill Value 20",
+  "Spill Value 21",
+  "Spill Value 22",
+  "Spill Value 23",
+  "Spill Value 24",
+  "Threshold",
+  "Bypass",
+  "Release",
+  "Spill Value 1",
+  "Spill Value 2",
+  "Spill Value 3",
+  "Spill Value 4",
+  "Spill Value 5",
+  "Spill Value 6",
+  "Spill Value 7",
+  "Spill Value 8",
+  "Spill Value 9",
+  "Source Value 1",
+  "Source Value 2",
+  "Source Value 3",
+  "Source Value 4",
+  "Source Value 5",
+  "Source Value 6",
+  "Source Value 7",
+  "Source Value 8",
+  "Source Value 9"
+ ],
+ "parameters": [
+  {
+   "title": "Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Learn Spill",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Momentary Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 21",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 22",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 23",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 21",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 22",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 23",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Learn Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reduction Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spill Value 9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Source Value 9",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

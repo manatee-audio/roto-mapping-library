@@ -1,0 +1,313 @@
+{
+ "format": "AU",
+ "name": "UADx Moog Minimoog Synth",
+ "shown": [
+  "MOD AMOUNT",
+  "GLIDE",
+  "GLIDE On",
+  "TUNE",
+  "OSC-1 Octave",
+  "OSC-2 Octave",
+  "OSC-3 Octave",
+  "OSC-1 WAVE",
+  "OSC-2 WAVE",
+  "OSC-3 WAVE",
+  "OSC-1 On",
+  "OSC-2 On",
+  "OSC-3 On",
+  "EXT. On",
+  "NOISE On",
+  "OSC-1 Mix",
+  "OSC-2 Mix",
+  "OSC-3 Mix",
+  "EXT. Mix",
+  "NOISE Mix",
+  "NOISE Pink",
+  "OSC-2 Tune",
+  "OSC-3 Tune",
+  "AMP Env Attack",
+  "AMP Env Decay",
+  "AMP Env Sustain",
+  "FILT Env Attack",
+  "FILT Env Decay",
+  "FILT Env Sustain",
+  "DECAY On",
+  "FILTER Mod",
+  "FILTER Kbd 1/3",
+  "FILTER Kbd 2/3",
+  "FILTER Cutoff",
+  "FILTER Res",
+  "FILTER Contour",
+  "Modulation Mix",
+  "VOLUME",
+  "LFO RATE",
+  "LFO WAVE"
+ ],
+ "parameters": [
+  {
+   "title": "MOD AMOUNT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GLIDE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GLIDE On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TUNE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OSC Mod",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OSC-1 Octave",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OSC-2 Octave",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OSC-3 Octave",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OSC-1 WAVE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OSC-2 WAVE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OSC-3 WAVE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OSC-1 On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OSC-2 On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OSC-3 On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EXT. On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "NOISE On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OSC-1 Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OSC-2 Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OSC-3 Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EXT. Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "NOISE Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "NOISE Pink",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OSC-3 Ctrl. On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OSC-2 Tune",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OSC-3 Tune",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AMP Env Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AMP Env Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AMP Env Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FILT Env Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FILT Env Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FILT Env Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DECAY On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FILTER Mod",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FILTER Kbd 1/3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FILTER Kbd 2/3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FILTER Cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FILTER Res",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FILTER Contour",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modulation Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VOLUME",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "POWER",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Note Priority",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trigger Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "P-Bend Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MOD SOURCE A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MOD SOURCE B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TEMPO SYNC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO RATE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO WAVE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vel to Filter Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vel to Filter Env",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vel to Amp Env",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

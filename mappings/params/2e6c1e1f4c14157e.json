@@ -1,0 +1,134 @@
+{
+ "format": "AU",
+ "name": "PITCHMAP",
+ "shown": [
+  "Bypass",
+  "Threshold",
+  "Feel",
+  "Purify",
+  "Glide",
+  "Electrify",
+  "Strict",
+  "Algorithm",
+  "Mute",
+  "Exclude Mode",
+  "MIDI Map",
+  "RESERVED",
+  "Input Tuning",
+  "Output Tuning",
+  "Low Key",
+  "High Key",
+  "Rounding Mode",
+  "Key Repeat Mode",
+  "Global Thresh.",
+  "Load Snapshot No.",
+  "Keyboard Octave"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Purify",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Glide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Electrify",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Strict",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Algorithm",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Exclude Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI Map",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RESERVED",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Tuning",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Tuning",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Key",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Key",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rounding Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Key Repeat Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global Thresh.",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Load Snapshot No.",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Keyboard Octave",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

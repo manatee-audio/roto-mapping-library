@@ -1,0 +1,61 @@
+{
+ "format": "VST",
+ "name": "FIN-RETRO",
+ "shown": [
+  "Mode",
+  "Finisher",
+  "Variation 1",
+  "Variation 2",
+  "Variation 3",
+  "Variation 4",
+  "Input",
+  "Output"
+ ],
+ "parameters": [
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Finisher",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Variation 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Variation 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Variation 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Variation 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

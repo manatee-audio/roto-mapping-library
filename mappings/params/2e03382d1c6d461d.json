@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "UAD TS Overdrive",
+ "shown": [
+  "Overdrive",
+  "Tone",
+  "Level",
+  "Enable",
+  "Output",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Overdrive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

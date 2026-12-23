@@ -1,0 +1,74 @@
+{
+ "format": "AU",
+ "name": "UAD Empirical Labs Distressor",
+ "shown": [
+  "Bypass",
+  "Ratio",
+  "Detector",
+  "Audio",
+  "Input",
+  "Attack",
+  "Release",
+  "Output",
+  "Mix",
+  "Headroom",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Detector",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Audio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Headroom",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

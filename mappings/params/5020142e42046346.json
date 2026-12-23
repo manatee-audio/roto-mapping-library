@@ -1,0 +1,56 @@
+{
+ "format": "AU",
+ "name": "kHs Distortion",
+ "shown": [
+  "Enabled",
+  "Drive",
+  "Bias",
+  "Spread",
+  "Type",
+  "Dynamics",
+  "Mix",
+  "DC Filter"
+ ],
+ "parameters": [
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bias",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spread",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DC Filter",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

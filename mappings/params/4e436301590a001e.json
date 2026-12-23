@@ -1,0 +1,158 @@
+{
+ "format": "AU",
+ "name": "FUEL",
+ "shown": [
+  "Mix",
+  "OTT",
+  "Body",
+  "dBMax",
+  "Ratio",
+  "Unity",
+  "Tone Enabled",
+  "Loud Enabled",
+  "Soft Clip Enabled",
+  "Tone Blend",
+  "Bypass",
+  "Crunch",
+  "Bass Enabled",
+  "In",
+  "Crunch Enabled",
+  "Frequency",
+  "Thickness",
+  "Output",
+  "The Loud Knob",
+  "Soft Clip",
+  "theCompressor",
+  "Bass",
+  "Thick Enabled",
+  "Body Enabled",
+  "Compressor Enabled"
+ ],
+ "parameters": [
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OTT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Body",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "dBMax",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Unity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loud Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Soft Clip Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Blend",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Crunch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crunch Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Thickness",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "The Loud Knob",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Soft Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "theCompressor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Thick Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Body Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Enabled",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

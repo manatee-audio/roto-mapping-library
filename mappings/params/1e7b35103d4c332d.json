@@ -1,0 +1,278 @@
+{
+ "format": "AU",
+ "name": "CORAL2ZL x64",
+ "shown": [
+  "LF Gain L",
+  "LF Freq L",
+  "LMF Gain L",
+  "LMF Freq L",
+  "HMF Gain L",
+  "HMF Freq L",
+  "HF Gain L",
+  "HF Freq L",
+  "Reserved",
+  "Reserved",
+  "HP L",
+  "LP L",
+  "LF Gain R",
+  "LF Freq R",
+  "LMF Gain R",
+  "LMF Freq R",
+  "HMF Gain R",
+  "HMF Freq R",
+  "HF Gain R",
+  "HF Freq R",
+  "LP R",
+  "HP R",
+  "Attack L",
+  "Release L",
+  "Threshold L",
+  "Detector L",
+  "SHMOD L",
+  "Input Trim L",
+  "Make Up L",
+  "Dry Wet L",
+  "Meter L",
+  "Attack R",
+  "Release R",
+  "Threshold R",
+  "Detector R",
+  "SHMOD R",
+  "Input Trim R",
+  "Make Up R",
+  "Dry Wet R",
+  "Meter R",
+  "Routing L",
+  "Stereo Link",
+  "Routing R",
+  "EF Freq",
+  "EF Width"
+ ],
+ "parameters": [
+  {
+   "title": "LF Gain L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Freq L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Gain L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Freq L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Gain L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Freq L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Freq L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Gain R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Freq R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Gain R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Freq R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Gain R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Freq R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Freq R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Detector L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SHMOD L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Make Up L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry Wet L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Detector R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SHMOD R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Make Up R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry Wet R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Routing L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Routing R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EF Width",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

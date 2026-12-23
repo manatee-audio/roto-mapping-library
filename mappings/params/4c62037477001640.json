@@ -1,0 +1,74 @@
+{
+ "format": "AU",
+ "name": "kHs Delay",
+ "shown": [
+  "Enabled",
+  "Delay Time (seconds)",
+  "Delay Time (steps)",
+  "Delay Denominator",
+  "Sync Mode",
+  "Feedback",
+  "Pan",
+  "Bounce",
+  "Duck",
+  "Mix",
+  "Tone"
+ ],
+ "parameters": [
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time (seconds)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time (steps)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Denominator",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bounce",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Duck",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

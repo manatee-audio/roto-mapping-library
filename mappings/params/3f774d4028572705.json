@@ -1,0 +1,80 @@
+{
+ "format": "AU",
+ "name": "L2 (s)",
+ "shown": [
+  "Thresh Slider",
+  "Ceiling Slider",
+  "Release Slider",
+  "Quantize",
+  "IDR Type",
+  "Noise Shaping",
+  "ARC"
+ ],
+ "parameters": [
+  {
+   "title": "Thresh Slider",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ceiling Slider",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release Slider",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Quantize",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IDR Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise Shaping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ARC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attenuation VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In VU Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU Right",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "format": "AU",
+ "name": "UAD Fender 55 Tweed Deluxe",
+ "shown": [
+  "Line-Normal",
+  "Speaker",
+  "Tone",
+  "Inst Vol",
+  "Mic Vol",
+  "Input Select",
+  "Mic 1",
+  "Mic 1 Pan",
+  "Mic 1 Vol",
+  "Mic 1 Axis",
+  "Mic 1 HPF",
+  "Mic 1 Mute",
+  "Mic 2",
+  "Mic 2 Pan",
+  "Mic 2 Vol",
+  "Mic 2 Axis",
+  "Mic 2 HPF",
+  "Mic 2 Mute",
+  "Master Vol",
+  "Enable",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Line-Normal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speaker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Inst Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic 1 Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic 1 Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic 1 Axis",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic 1 HPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic 1 Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic 2 Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic 2 Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic 2 Axis",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic 2 HPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic 2 Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,926 @@
+{
+ "format": "VST",
+ "name": "Model 84 Polyphonic Synthesizer",
+ "shown": [
+  "LFO Rate",
+  "LFO Delay",
+  "DCO Range",
+  "DCO LFO",
+  "DCO PW",
+  "DCO PWM",
+  "DCO Square",
+  "DCO Sawtooth",
+  "DCO Sub",
+  "DCO Noise",
+  "LPF Freq",
+  "LPF Res",
+  "LPF Env Mode",
+  "LPF Env",
+  "LPF LFO",
+  "LPF Track",
+  "VCA Mode",
+  "VCA Level",
+  "ENV Attack",
+  "ENV Decay",
+  "ENV Sustain",
+  "ENV Release",
+  "EQ Freq",
+  "CHORUS Mode",
+  "PITCH",
+  "MOD",
+  "PITCH DCO",
+  "PITCH LPF",
+  "MOD LFO",
+  "GLIDE Time",
+  "VOICING Mode",
+  "Volume",
+  "VELOCITY Filter",
+  "VELOCITY Amp",
+  "VELOCITY PW",
+  "CHORUS Mono/Stereo",
+  "AFTERTOUCH Filter",
+  "AFTERTOUCH Amp",
+  "AFTERTOUCH PW",
+  "UNISON Spread",
+  "UNISON Mode",
+  "Tune",
+  "View"
+ ],
+ "parameters": [
+  {
+   "title": "LFO Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DCO Range",
+   "stepCount": 2,
+   "bypass": false
+  },
+  {
+   "title": "DCO LFO",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DCO PW",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "DCO PWM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DCO Square",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "DCO Sawtooth",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "DCO Sub",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DCO Noise",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF Res",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF Env Mode",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "LPF Env",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF LFO",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF Track",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCA Mode",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "VCA Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ENV Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ENV Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ENV Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ENV Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Freq",
+   "stepCount": 3,
+   "bypass": false
+  },
+  {
+   "title": "CHORUS Mode",
+   "stepCount": 2,
+   "bypass": false
+  },
+  {
+   "title": "PITCH",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MOD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PITCH DCO",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PITCH LPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MOD LFO",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GLIDE Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VOICING Mode",
+   "stepCount": 2,
+   "bypass": false
+  },
+  {
+   "title": "Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VELOCITY Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VELOCITY Amp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VELOCITY PW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CHORUS Mono/Stereo",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "AFTERTOUCH Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AFTERTOUCH Amp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AFTERTOUCH PW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "UNISON Spread",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "UNISON Mode",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Tune",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "View",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  },
+  {
+   "title": "[MIDI CC 0 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 1 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 2 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 3 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 4 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 5 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 6 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 7 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 8 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 9 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 10 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 11 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 12 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 13 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 14 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 15 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 16 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 17 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 18 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 19 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 20 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 21 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 22 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 23 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 24 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 25 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 26 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 27 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 28 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 29 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 30 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 31 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 32 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 33 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 34 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 35 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 36 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 37 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 38 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 39 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 40 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 41 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 42 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 43 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 44 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 45 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 46 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 47 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 48 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 49 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 50 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 51 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 52 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 53 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 54 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 55 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 56 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 57 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 58 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 59 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 60 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 61 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 62 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 63 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 64 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 65 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 66 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 67 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 68 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 69 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 70 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 71 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 72 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 73 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 74 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 75 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 76 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 77 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 78 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 79 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 80 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 81 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 82 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 83 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 84 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 85 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 86 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 87 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 88 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 89 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 90 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 91 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 92 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 93 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 94 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 95 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 96 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 97 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 98 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 99 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 100 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 101 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 102 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 103 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 104 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 105 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 106 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 107 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 108 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 109 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 110 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 111 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 112 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 113 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 114 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 115 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 116 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 117 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 118 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 119 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 120 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 121 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 122 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 123 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 124 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 125 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 126 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI CC 127 (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI Pitch Bend (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI Aftertouch (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "[MIDI Poly Aftertouch (ch 1)]",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

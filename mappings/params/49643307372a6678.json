@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "bx_solo",
+ "shown": [
+  "L <-> R",
+  "Solo L",
+  "Solo R",
+  "Solo M",
+  "Solo S",
+  "Stereo Width"
+ ],
+ "parameters": [
+  {
+   "title": "L <-> R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Solo L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Solo R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Solo M",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Solo S",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Width",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

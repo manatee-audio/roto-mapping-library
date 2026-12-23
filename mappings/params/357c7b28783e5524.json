@@ -1,0 +1,296 @@
+{
+ "format": "AU",
+ "name": "SSL Native FlexVerb",
+ "shown": [
+  "Size",
+  "Input Gain",
+  "HMF Q",
+  "LMF Q",
+  "LF Bypass",
+  "RT High Scale",
+  "Tail Size",
+  "Comp Threshold",
+  "Tail Type",
+  "Mod Rate",
+  "HMF Freq",
+  "HMF Gain",
+  "LMF Bypass",
+  "HPF Rolloff",
+  "LPF Rolloff",
+  "Comp Bypass",
+  "Output Gain",
+  "Mix Lock",
+  "Comp Preset",
+  "HPF Freq",
+  "LPF Freq",
+  "Early Type",
+  "LF Freq",
+  "LF Gain",
+  "HF Bypass",
+  "RT Mid Scale",
+  "Reverb Time",
+  "Pre Delay",
+  "LMF Freq",
+  "LMF Gain",
+  "Infinite Tail",
+  "Diffusion",
+  "HMF Bypass",
+  "Mod Depth",
+  "Dry:Wet",
+  "HPF Bypass",
+  "LPF Bypass",
+  "RT Low Scale",
+  "RT Mult Bypass",
+  "HF Freq",
+  "HF Gain",
+  "Kill Tail",
+  "Early Size",
+  "Early:Late",
+  "HF X-Over",
+  "Bypass",
+  "LF X-Over",
+  "EQ Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RT High Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tail Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tail Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPF Rolloff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF Rolloff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix Lock",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Early Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RT Mid Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Infinite Tail",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Diffusion",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry:Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPF Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RT Low Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RT Mult Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Kill Tail",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Early Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Early:Late",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF X-Over",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "LF X-Over",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

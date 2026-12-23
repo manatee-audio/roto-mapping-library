@@ -1,0 +1,792 @@
+{
+ "format": "AU",
+ "name": "FUSER",
+ "shown": [
+  "Output Gain",
+  "Phase Match",
+  "Phase Match Frequency End",
+  "Phase Match Frequency Start",
+  "MTM Bypass",
+  "Band 1 Threshold",
+  "Band 2 Threshold",
+  "Band 3 Threshold",
+  "Band 4 Threshold",
+  "Band 5 Threshold",
+  "Band 6 Threshold",
+  "Band 7 Threshold",
+  "Band 8 Threshold",
+  "Band 9 Threshold",
+  "Band 10 Threshold",
+  "Mix",
+  "Band 1 Frequency",
+  "Band 2 Frequency",
+  "Band 3 Frequency",
+  "Band 4 Frequency",
+  "Band 5 Frequency",
+  "Band 6 Frequency",
+  "Band 7 Frequency",
+  "Band 8 Frequency",
+  "Band 9 Frequency",
+  "Band 10 Frequency",
+  "Phase Rotation",
+  "Input Gain",
+  "Phase Mode",
+  "Band 1 Status",
+  "Band 2 Status",
+  "Band 3 Status",
+  "Band 4 Status",
+  "Band 5 Status",
+  "Band 6 Status",
+  "Band 7 Status",
+  "Band 8 Status",
+  "Band 9 Status",
+  "Band 10 Status"
+ ],
+ "parameters": [
+  {
+   "title": "Use IIR Filters",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Threshold Difference",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Threshold Difference",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Threshold Difference",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Threshold Difference",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Threshold Difference",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Threshold Difference",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Threshold Difference",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Threshold Difference",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Threshold Difference",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Threshold Difference",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable Side Chain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Conflict Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Scale Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Match",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Match Frequency End",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 MidSide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 MidSide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 MidSide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 MidSide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 MidSide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 MidSide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 MidSide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 MidSide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 MidSide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 MidSide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Match Frequency Start",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Side Chain Gain Stage Fix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MTM Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Target Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain Stage Fix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Selected Node ID",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamic Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Conflicts Resolved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Target Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Rotation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 User Changed Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Current Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Status",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 7 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 8 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 9 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 10 Release",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

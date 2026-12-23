@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "ERA 6 Noise Remover",
+ "shown": [
+  "Frequency focus",
+  "On/Off",
+  "Output Gain",
+  "Processing",
+  "Hum/Buzz Control"
+ ],
+ "parameters": [
+  {
+   "title": "Frequency focus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Processing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hum/Buzz Control",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

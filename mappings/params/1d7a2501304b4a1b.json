@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "kHs Pitch Shifter",
+ "shown": [
+  "Enabled",
+  "Pitch",
+  "Jitter",
+  "Grain Size",
+  "Mix",
+  "Algorithm",
+  "Latency Compensation"
+ ],
+ "parameters": [
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Jitter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grain Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Algorithm",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Latency Compensation",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

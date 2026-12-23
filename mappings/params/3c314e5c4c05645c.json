@@ -1,0 +1,145 @@
+{
+ "format": "AU",
+ "name": "UADx Lion 68 Super Lead Amp",
+ "shown": [
+  "Input",
+  "Model",
+  "Presence",
+  "Bass",
+  "Middle",
+  "Treble",
+  "Volume 1",
+  "Volume 2",
+  "Input Routing",
+  "Ghost Notes Mod",
+  "Lead Amp Bright Cap",
+  "Brown Amp Bright Cap",
+  "Boost Enable",
+  "Boost Amount",
+  "Gate Enable",
+  "Gate Thresh",
+  "Gate Release",
+  "Gate Attenuation",
+  "Gate Hold",
+  "Room",
+  "Output",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Model",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Middle",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Volume 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Volume 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Routing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ghost Notes Mod",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lead Amp Bright Cap",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Brown Amp Bright Cap",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Boost Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Boost Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cab and Mic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Attenuation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Room",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

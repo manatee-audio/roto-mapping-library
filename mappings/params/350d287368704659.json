@@ -1,0 +1,122 @@
+{
+ "format": "AU",
+ "name": "smartDeess",
+ "shown": [
+  "Bypass On/Off",
+  "Max. Gain Reduction",
+  "Mix",
+  "Difference Signal On/Off",
+  "Output Gain",
+  "Plosive Filter Range On/Off",
+  "Sibilant Filter Range On/Off",
+  "Plosive Processing On/Off",
+  "Plosive Upper Limit",
+  "Plosive Shaping",
+  "Plosive Suppression",
+  "Processing Mode",
+  "Speed",
+  "Sibilant Target Color",
+  "Sibilant Processing On/Off",
+  "Sibilant Lower Limit",
+  "Sibilant Upper Limit",
+  "Sibilant Shaping",
+  "Sibilant Suppression"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Max. Gain Reduction",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Difference Signal On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plosive Filter Range On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sibilant Filter Range On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plosive Processing On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plosive Upper Limit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plosive Shaping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plosive Suppression",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Processing Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sibilant Target Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sibilant Processing On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sibilant Lower Limit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sibilant Upper Limit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sibilant Shaping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sibilant Suppression",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

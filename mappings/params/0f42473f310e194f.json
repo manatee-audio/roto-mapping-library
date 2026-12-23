@@ -1,0 +1,152 @@
+{
+ "format": "AU",
+ "name": "UNFILTER",
+ "shown": [
+  "Bypass",
+  "LEARN",
+  "RESET",
+  "NOISE",
+  "DECAY",
+  "AVERAGE",
+  "INTENSITY",
+  "WEIGHTING",
+  "ƒ RESOLUTION",
+  "ƒ SMOOTHING",
+  "OUTPUT GAIN",
+  "HPF CUTOFF",
+  "LIMIT",
+  "LINK",
+  "CURVE SELECTOR",
+  "CURVE TARGET",
+  "GAIN@60",
+  "GAIN@150",
+  "GAIN@400",
+  "GAIN@1k",
+  "GAIN@3k",
+  "GAIN@6k",
+  "GAIN@13k",
+  "NOISE MONITOR"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "LEARN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RESET",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "NOISE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DECAY",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AVERAGE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "INTENSITY",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "WEIGHTING",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ƒ RESOLUTION",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ƒ SMOOTHING",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUTPUT GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPF CUTOFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LIMIT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LINK",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CURVE SELECTOR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CURVE TARGET",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN@60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN@150",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN@400",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN@1k",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN@3k",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN@6k",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN@13k",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "NOISE MONITOR",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

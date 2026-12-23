@@ -1,0 +1,68 @@
+{
+ "format": "AU",
+ "name": "CORALBAXMS x64",
+ "shown": [
+  "HIPASS_FILT",
+  "LOPASS_FILT",
+  "LOSHELF_GAIN",
+  "HISHELF_GAIN",
+  "LOSHELF_FREQ",
+  "HISHELF_FREQ",
+  "PRE_ONOFF",
+  "LR_M_S",
+  "Reserved",
+  "Reserved"
+ ],
+ "parameters": [
+  {
+   "title": "HIPASS_FILT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LOPASS_FILT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LOSHELF_GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HISHELF_GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LOSHELF_FREQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HISHELF_FREQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PRE_ONOFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LR_M_S",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,639 @@
+{
+ "format": "AU",
+ "name": "Scheps 73 (s)",
+ "shown": [
+  "PreAmp L/M",
+  "PreAmp R/S",
+  "PreAmp Drive",
+  "PreAmp On/Off",
+  "High On/Off",
+  "High Gain L/M",
+  "High Gain R/S",
+  "Mid On/Off",
+  "Mid Frequency L/M",
+  "Mid Frequency R/S",
+  "Mid Gain L/M",
+  "Mid Gain R/S",
+  "Low On/Off",
+  "Low Frequency L/M",
+  "Low Frequency R/S",
+  "Low Gain L/M",
+  "Low Gain R/S",
+  "High Pass L/M",
+  "High Pass R/S",
+  "High Pass L/M On/Off",
+  "High Pass R/S On/Off",
+  "EQ",
+  "Phase L/M",
+  "Phase R/S",
+  "Monitor",
+  "EQ Mode",
+  "Input L/M",
+  "Input R/S",
+  "Output L/M",
+  "Output R/S",
+  "Link I/O"
+ ],
+ "parameters": [
+  {
+   "title": "PreAmp L/M",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreAmp R/S",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreAmp Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreAmp On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Gain L/M",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Gain R/S",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Frequency L/M",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Frequency R/S",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Gain L/M",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Gain R/S",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Frequency L/M",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Frequency R/S",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Gain L/M",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Gain R/S",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Pass L/M",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Pass R/S",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Pass L/M On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Pass R/S On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase L/M",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase R/S",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input L/M",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input R/S",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output L/M",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output R/S",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link I/O",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Collapse",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter I/O",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter I",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter O",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Led L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Led R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Cal L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Cal R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Mode Stereo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Mode Duo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Mode MS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link Out",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

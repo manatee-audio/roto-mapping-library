@@ -1,0 +1,381 @@
+{
+ "format": "AU",
+ "name": "CLA EchoSphere (s)",
+ "shown": [
+  "Input",
+  "Output",
+  "Mix",
+  "SlapSolo",
+  "SlapMute",
+  "SlapLevel",
+  "SlapHP",
+  "SlapLP",
+  "PlateSolo",
+  "PlateMute",
+  "PlateLevel",
+  "PlateHP",
+  "PlateLP",
+  "MasterDlyMod",
+  "SlapVSO",
+  "SlapTime",
+  "SlapFbk",
+  "SlapSyn OnOff",
+  "SlapSyn",
+  "ReverbMod",
+  "PlatePrD",
+  "PlateRT",
+  "PlateRTLow",
+  "PlateRTHigh",
+  "slap_plate_level",
+  "slap_plate",
+  "slap_out",
+  "slap_out_level"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SlapSolo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SlapMute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SlapLevel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SlapHP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SlapLP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PlateSolo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PlateMute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PlateLevel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PlateHP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PlateLP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MasterDlyMod",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SlapVSO",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SlapTime",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SlapFbk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SlapSyn OnOff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SlapSyn",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ReverbMod",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PlatePrD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PlateRT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PlateRTLow",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PlateRTHigh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "slap_plate_level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "slap_plate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "slap_out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "slap_out_level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix Min",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tab Delay Slap ECHO",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tab RVRB plate ECHO",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dly Slap ECHO Headers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Plate ECHO Headers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SlapLevel Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DelayMod Min",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DelayMod Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PlateMute_blink",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PlateLevel Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MasterDlyMod Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MasterDlyMod Min",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MasterDlyMod Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MasterDlyMod Value Disabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SlapTime Value Disabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SlapTime Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SlapFbk Value Disabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SlapFbk Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SlapSyn Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SlapSyn Disabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ReverbMod Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PlatePrD Value Disabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PlatePrD Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PlateRT Value Disabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PlateRT Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PlateRTLow Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PlateRTHigh Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ReverbMod Value Disabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SlapBypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PlateBypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "slap_plate_level Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "slap_plate_level Value Disable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "slap_out_level Value",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "slap_out_level Value Disabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Logo",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

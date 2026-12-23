@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "COFFEEPREZL x64",
+ "shown": [
+  "Input Trim",
+  "Output",
+  "Pre Sel",
+  "Feedback",
+  "Pre On/Off"
+ ],
+ "parameters": [
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre Sel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre On/Off",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

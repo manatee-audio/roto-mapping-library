@@ -1,0 +1,104 @@
+{
+ "format": "AU",
+ "name": "Kraftur",
+ "shown": [
+  "Mix",
+  "Clip",
+  "Knee",
+  "Drive",
+  "Match",
+  "Offset",
+  "Band Solo",
+  "Low Shift",
+  "Mid Shift",
+  "Low Band Transition",
+  "Output Gain",
+  "Multi Band",
+  "High Band Transition",
+  "High Shift",
+  "Clipping Ceiling",
+  "Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Match",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Shift",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Shift",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Band Transition",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Multi Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Band Transition",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Shift",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clipping Ceiling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  }
+ ]
+}

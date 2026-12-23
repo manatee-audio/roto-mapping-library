@@ -1,0 +1,56 @@
+{
+ "format": "AU",
+ "name": "SSL Fusion Vintage Drive",
+ "shown": [
+  "Dry/Wet Mix",
+  "Drive",
+  "Output Trim",
+  "Density",
+  "Auto Gain",
+  "Input Trim",
+  "ECO",
+  "Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Dry/Wet Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Density",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ECO",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  }
+ ]
+}

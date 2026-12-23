@@ -1,0 +1,92 @@
+{
+ "format": "AU",
+ "name": "Ozone 11 Low End Focus",
+ "shown": [
+  "GAIN: Input L (Locked)",
+  "GAIN: Input L (Unlocked)",
+  "GAIN: Input R (Unlocked)",
+  "GAIN: Output L (Locked)",
+  "GAIN: Output L (Unlocked)",
+  "GAIN: Output R (Unlocked)",
+  "Global Bypass",
+  "LEF: Bypass",
+  "LEF: Stereo/Main Contrast",
+  "LEF: Stereo/Main Gain",
+  "LEF: Stereo/Main Bypass",
+  "LEF: Aux Contrast",
+  "LEF: Aux Gain",
+  "LEF: Aux Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "GAIN: Input L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LEF: Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LEF: Stereo/Main Contrast",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LEF: Stereo/Main Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LEF: Stereo/Main Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LEF: Aux Contrast",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LEF: Aux Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LEF: Aux Bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

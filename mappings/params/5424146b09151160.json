@@ -1,0 +1,86 @@
+{
+ "format": "AU",
+ "name": "RX 11 Guitar De-noise",
+ "shown": [
+  "Global bypass",
+  "SQUEAK: Bypass",
+  "SQUEAK: Sensitivity",
+  "SQUEAK: Reduction",
+  "SQUEAK: Output squeaks only",
+  "PICK: Bypass",
+  "PICK: Sensitivity",
+  "PICK: Attack",
+  "PICK: Reduction",
+  "PICK: Output picks only",
+  "AMP: Bypass",
+  "AMP: Resolution",
+  "AMP: Sensitivity"
+ ],
+ "parameters": [
+  {
+   "title": "Global bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SQUEAK: Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SQUEAK: Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SQUEAK: Reduction",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SQUEAK: Output squeaks only",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PICK: Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PICK: Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PICK: Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PICK: Reduction",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PICK: Output picks only",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AMP: Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AMP: Resolution",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AMP: Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

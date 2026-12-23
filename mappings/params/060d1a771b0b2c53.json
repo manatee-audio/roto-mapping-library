@@ -1,0 +1,92 @@
+{
+ "format": "AU",
+ "name": "Slate Digital FG-X",
+ "shown": [
+  "FGComp_Power",
+  "FGComp_Attack",
+  "FGComp_Release",
+  "FGComp_Ratio",
+  "FGComp_Threshold",
+  "FGLevel_LoPunch",
+  "FGLevel_Detail",
+  "FGLevel_Gain",
+  "FGLevel_Dyn_Perception",
+  "FGLevel_ITP",
+  "FGLevel_Power",
+  "FGLevel_Constant_Gain",
+  "FGLevel_Dither",
+  "FGMeters_Power"
+ ],
+ "parameters": [
+  {
+   "title": "FGComp_Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FGComp_Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FGComp_Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FGComp_Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FGComp_Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FGLevel_LoPunch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FGLevel_Detail",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FGLevel_Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FGLevel_Dyn_Perception",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FGLevel_ITP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FGLevel_Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FGLevel_Constant_Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FGLevel_Dither",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FGMeters_Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

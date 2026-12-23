@@ -1,0 +1,352 @@
+{
+ "format": "AU",
+ "name": "UADx Waterfall B3 Organ",
+ "shown": [
+  "Upper 16",
+  "Upper 5 1/3",
+  "Upper 8",
+  "Upper 4",
+  "Upper 2 2/3",
+  "Upper 2",
+  "Upper 1 3/5",
+  "Upper 1 1/3",
+  "Upper 1",
+  "Lower 16",
+  "Lower 5 1/3",
+  "Lower 8",
+  "Lower 4",
+  "Lower 2 2/3",
+  "Lower 2",
+  "Lower 1 3/5",
+  "Lower 1 1/3",
+  "Lower 1",
+  "Pedal 16",
+  "Pedal 8",
+  "Vol Switch",
+  "Vib Upper",
+  "Vib Lower",
+  "Vibrato-Chorus",
+  "Perc On/Off",
+  "Perc Vol",
+  "Perc Decay",
+  "Perc Harm",
+  "Swell Pedal",
+  "Reverb",
+  "Rotary Enable",
+  "Rotary Speed",
+  "Rotary Volume",
+  "Rotary Drive",
+  "Rotary Mic Level",
+  "Mic Balance",
+  "Output",
+  "Belt Tension Horn",
+  "Belt Tension Drum"
+ ],
+ "parameters": [
+  {
+   "title": "Upper 16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Upper 5 1/3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Upper 8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Upper 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Upper 2 2/3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Upper 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Upper 1 3/5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Upper 1 1/3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Upper 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lower 16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lower 5 1/3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lower 8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lower 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lower 2 2/3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lower 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lower 1 3/5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lower 1 1/3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lower 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pedal 16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pedal 8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Upper MIDI Ch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lower MIDI Ch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pedals MIDI Ch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Split",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Split Swap",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Split Key",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lower Transpose",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Upper Transpose",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vol Switch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vib Upper",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vib Lower",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vibrato-Chorus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Perc On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Perc Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Perc Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Perc Harm",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Swell Pedal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Preamp Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rotary Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rotary Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CC64 Function",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rotary Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rotary Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rotary Mic Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drum Mic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drum Position",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Horn Mic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Horn Position",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pulley Position",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Tune",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rotary Mechanicals",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Organ Noise Floor Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Organ Mechanicals",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Organ Key Thuds",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Belt Tension Horn",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Belt Tension Drum",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Initial Angle Horn",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Initial Angle Drum",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "Clarity Vx - DeReverb (s)",
+ "shown": [
+  "Main Knob",
+  "Reset Neural Network",
+  "Analysis/Width",
+  "Presence"
+ ],
+ "parameters": [
+  {
+   "title": "Main Knob",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reset Neural Network",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analysis/Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Network Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Network Type Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reset Request Arrow Animation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Load Message Display",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analysis/Width Popup",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

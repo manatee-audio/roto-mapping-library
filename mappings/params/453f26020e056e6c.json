@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "kHs Tape Stop",
+ "shown": [
+  "Play",
+  "Start Time",
+  "Stop Time",
+  "Enabled",
+  "Curve"
+ ],
+ "parameters": [
+  {
+   "title": "Play",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Start Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stop Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Curve",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

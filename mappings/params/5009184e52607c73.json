@@ -1,0 +1,80 @@
+{
+ "format": "AU",
+ "name": "Harrison Tape Saturator",
+ "shown": [
+  "Hiss",
+  "Drive",
+  "Tape Fidelity",
+  "Flutter In",
+  "Hiss In",
+  "Output Trim",
+  "Flutter",
+  "Input Trim",
+  "Dropouts In",
+  "Tape Speed",
+  "Dropouts",
+  "Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Hiss",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tape Fidelity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flutter In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hiss In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flutter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dropouts In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tape Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dropouts",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  }
+ ]
+}

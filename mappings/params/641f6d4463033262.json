@@ -1,0 +1,32 @@
+{
+ "format": "AU",
+ "name": "UAD C-Suite C-Vox",
+ "shown": [
+  "Mode",
+  "Atten",
+  "Ambience",
+  "Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Atten",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ambience",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  }
+ ]
+}

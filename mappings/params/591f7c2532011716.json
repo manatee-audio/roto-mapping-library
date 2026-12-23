@@ -1,0 +1,110 @@
+{
+ "format": "AU",
+ "name": "Vinyl",
+ "shown": [
+  "Global Bypass",
+  "Input Gain",
+  "Output Gain",
+  "Mech Noise",
+  "Wear",
+  "Elec Noise",
+  "Dust Gain",
+  "Dust Amount",
+  "Scratch Gain",
+  "Scratch Amount",
+  "Warp Depth",
+  "Warp Model",
+  "Mono",
+  "Year",
+  "RPM",
+  "Spin Down",
+  "Lo-fi"
+ ],
+ "parameters": [
+  {
+   "title": "Global Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mech Noise",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wear",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Elec Noise",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dust Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dust Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Scratch Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Scratch Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warp Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warp Model",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mono",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Year",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RPM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spin Down",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo-fi",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

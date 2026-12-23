@@ -1,0 +1,333 @@
+{
+ "format": "AU",
+ "name": "Tape J-37",
+ "shown": [
+  "Tape Drive",
+  "Speed",
+  "Tape Stereo Offset",
+  "Output Level",
+  "Tape Color",
+  "Tape Modern Mode",
+  "Tape Stop",
+  "Tape Stop Time Selection",
+  "Tape Start Mode",
+  "EQ On/Off",
+  "EQ Mode",
+  "EQ Low Shelf Frequency",
+  "EQ Low Shelf Gain",
+  "EQ Low Shelf Resonance",
+  "EQ Bell Frequency",
+  "EQ Bell Gain",
+  "EQ Bell Resonance",
+  "EQ High Shelf Frequency",
+  "EQ High Shelf Gain",
+  "EQ High Shelf Resonance",
+  "Calibration On/Off",
+  "Instability_Instability",
+  "Noise",
+  "Delay Loop On/Off",
+  "Delay Time Unsynced",
+  "Delay Time Synced",
+  "Delay Highpass Filter",
+  "Delay Lowpass Filter",
+  "Delay Stereo Offset",
+  "Delay Feedback"
+ ],
+ "parameters": [
+  {
+   "title": "Select Preset Timeout",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Navigate through presets",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Navigate through filters",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Add/Remove selected filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select Multi Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clear Filters",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Active Filter Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Active Filter Category",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Browse Back",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SendValuesToMIDIController",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Previous Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Next Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HW Controller Shift",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select KeylabMk2 Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oct Minus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oct Plus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saves the current preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Undo the last action",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Redo the last action",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareBackControl",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tape Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tape Stereo Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tape Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tape Modern Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tape Stop",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tape Stop Time Selection",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tape Start Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low Shelf Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low Shelf Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low Shelf Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Bell Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Bell Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Bell Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ High Shelf Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ High Shelf Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ High Shelf Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Calibration On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Instability_Instability",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Loop On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time Unsynced",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time Synced",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Highpass Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Lowpass Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Stereo Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Feedback",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

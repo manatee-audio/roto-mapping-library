@@ -1,0 +1,221 @@
+{
+ "format": "AU",
+ "name": "JJP-Drums (s)",
+ "shown": [
+  "Type",
+  "Sensitivity",
+  "Gate",
+  "Lows 1",
+  "Lows 2",
+  "Highs 1",
+  "Highs 2",
+  "Compress",
+  "Phase",
+  "Main",
+  "Main Mute",
+  "Attack",
+  "Attack Mute",
+  "Sustain",
+  "Sustain Mute",
+  "Length",
+  "Length Mute",
+  "Attitude",
+  "Attitude Mute",
+  "Punch",
+  "Punch Mute",
+  "Tone",
+  "Tone Mute",
+  "Sub",
+  "Sub Mute",
+  "Wood",
+  "Wood Mute",
+  "Presence",
+  "Presence Mute",
+  "Verb",
+  "Verb Mute",
+  "Master",
+  "Meter Switch"
+ ],
+ "parameters": [
+  {
+   "title": "Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lows 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lows 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highs 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highs 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sustain Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Length",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Length Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attitude",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attitude Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sub",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sub Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wood",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wood Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Verb",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Verb Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Switch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Clip",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

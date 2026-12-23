@@ -1,0 +1,26 @@
+{
+ "format": "AU",
+ "name": "UADx Pultec HLF-3C EQ",
+ "shown": [
+  "Low Cut",
+  "High Cut",
+  "Enable"
+ ],
+ "parameters": [
+  {
+   "title": "Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

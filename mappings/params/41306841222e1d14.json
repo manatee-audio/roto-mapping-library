@@ -1,0 +1,248 @@
+{
+ "format": "AU",
+ "name": "smartComp3",
+ "shown": [
+  "Attack Hold",
+  "Attack Time",
+  "Knee",
+  "Ratio",
+  "Release Hold",
+  "Release Time",
+  "Threshold",
+  "Look Ahead On/Off",
+  "Look Ahead Time",
+  "Auto Gain On/Off",
+  "Bypass On/Off",
+  "Channel Link",
+  "Input Gain",
+  "M/S Balance",
+  "Output Gain",
+  "Wet/Dry",
+  "Learning On/Off",
+  "Profile",
+  "Input Riding Intensity",
+  "Input Riding Speed",
+  "SC Filter Band 1 On/Off",
+  "SC Filter Band 1 Frequency",
+  "SC Filter Band 1 Gain",
+  "SC Filter Band 1 Quality",
+  "SC Filter Band 1 Type",
+  "SC Filter Band 2 On/Off",
+  "SC Filter Band 2 Frequency",
+  "SC Filter Band 2 Gain",
+  "SC Filter Band 2 Quality",
+  "SC Filter Band 2 Type",
+  "SC Filter On/Off",
+  "SC Filter High Cut On/Off",
+  "SC Filter High Cut Frequency",
+  "SC Filter Low Cut On/Off",
+  "SC Filter Low Cut Frequency",
+  "Spectral Compression",
+  "Spectral Compression Color",
+  "Spectral Compression On/Off",
+  "Spectral Lower Limit",
+  "Spectral Upper Limit"
+ ],
+ "parameters": [
+  {
+   "title": "Attack Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Look Ahead On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Look Ahead Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Gain On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "M/S Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet/Dry",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Learning On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Profile",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Riding Intensity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Riding Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Filter Band 1 On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Filter Band 1 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Filter Band 1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Filter Band 1 Quality",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Filter Band 1 Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Filter Band 2 On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Filter Band 2 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Filter Band 2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Filter Band 2 Quality",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Filter Band 2 Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Filter On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Filter High Cut On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Filter High Cut Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Filter Low Cut On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Filter Low Cut Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectral Compression",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectral Compression Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectral Compression On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectral Lower Limit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectral Upper Limit",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "format": "VST",
+ "name": "Saturation Knob",
+ "shown": [
+  "Saturation",
+  "Saturation Type"
+ ],
+ "parameters": [
+  {
+   "title": "Saturation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturation Type",
+   "stepCount": 2,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

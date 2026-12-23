@@ -1,0 +1,212 @@
+{
+ "format": "AU",
+ "name": "AZURE2ZL x64",
+ "shown": [
+  "Output L",
+  "HP L",
+  "HP R",
+  "Output R",
+  "Input L",
+  "LP L",
+  "LP R",
+  "Input R",
+  "Reserved",
+  "Reserved",
+  "LF Gain L",
+  "LMF Gain L",
+  "HMF Gain L",
+  "HF Gain L",
+  "LF Gain R",
+  "LMF Gain R",
+  "HMF Gain R",
+  "HF Gain R",
+  "LF Q L",
+  "LMF Q L",
+  "HMF Q L",
+  "HF Q L",
+  "LF Q R",
+  "LMF Q R",
+  "HMF Q R",
+  "HF Q R",
+  "LF Freq L",
+  "LMF Freq L",
+  "HMF Freq L",
+  "HF Freq L",
+  "LF Freq R",
+  "LMF Freq R",
+  "HMF Freq R",
+  "HF Freq R"
+ ],
+ "parameters": [
+  {
+   "title": "Output L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Gain L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Gain L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Gain L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Gain R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Gain R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Gain R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Q L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Q L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Q L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Q L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Q R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Q R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Q R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Q R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Freq L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Freq L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Freq L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Freq L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Freq R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Freq R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Freq R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Freq R",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

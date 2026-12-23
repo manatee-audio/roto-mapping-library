@@ -1,0 +1,14 @@
+{
+ "format": "AU",
+ "name": "CORAL2PRE x64",
+ "shown": [
+  "Input Trim"
+ ],
+ "parameters": [
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

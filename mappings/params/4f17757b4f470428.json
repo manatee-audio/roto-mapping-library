@@ -1,0 +1,104 @@
+{
+ "format": "AU",
+ "name": "PanMan",
+ "shown": [
+  "Bypass",
+  "InputGain",
+  "OutputGain",
+  "Mix",
+  "InOutMode",
+  "Rate",
+  "Offset",
+  "Width",
+  "Smoothing",
+  "RateMod",
+  "OffsetMod",
+  "WidthMod",
+  "Feel",
+  "Groove",
+  "ManualTrigger",
+  "Tempo"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "InputGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OutputGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "InOutMode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Smoothing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RateMod",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OffsetMod",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "WidthMod",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Groove",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ManualTrigger",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tempo",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

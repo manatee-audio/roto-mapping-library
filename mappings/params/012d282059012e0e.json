@@ -1,0 +1,114 @@
+{
+ "format": "AU",
+ "name": "bx_refinement",
+ "shown": [
+  "Bypass",
+  "Bank",
+  "Damping",
+  "Character",
+  "Solo Filter",
+  "Saturation",
+  "Presence",
+  "Mix",
+  "Channels",
+  "Damping Mod",
+  "Dynamics Range",
+  "Dynamics Speed",
+  "Oscillator Sync",
+  "Oscillator Depth",
+  "Oscillator Duration",
+  "Oscillator Phase"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Bank",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Damping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Character",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Solo Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channels",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Damping Mod",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oscillator Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oscillator Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oscillator Duration",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oscillator Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Damping",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

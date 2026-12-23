@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "kHs Formant Filter",
+ "shown": [
+  "Enabled",
+  "X",
+  "Y",
+  "Q",
+  "Lows",
+  "Highs"
+ ],
+ "parameters": [
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Y",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lows",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highs",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

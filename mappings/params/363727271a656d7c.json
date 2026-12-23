@@ -1,0 +1,104 @@
+{
+ "format": "AU",
+ "name": "SSL Blitzer",
+ "shown": [
+  "Mix",
+  "BLITZ!",
+  "Drive",
+  "Ratio",
+  "Transients",
+  "Release",
+  "Sidechain Listen",
+  "Output Gain",
+  "Sidechain Q",
+  "Auto Gain",
+  "Input Gain",
+  "Sidechain HPF",
+  "Sidechain Frequency",
+  "Sidechain Gain",
+  "Attack",
+  "Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BLITZ!",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transients",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain HPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "ERA 6 Reverb Remover Pro",
+ "shown": [
+  "On/Off",
+  "Output Gain",
+  "Processing",
+  "Processing Response",
+  "Auto Gain",
+  "Input Gain"
+ ],
+ "parameters": [
+  {
+   "title": "On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Processing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Processing Response",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

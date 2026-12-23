@@ -1,0 +1,80 @@
+{
+ "format": "AU",
+ "name": "Stereo Touch",
+ "shown": [
+  "Bypass",
+  "Delay1",
+  "Delay1G",
+  "Delay2",
+  "Delay2G",
+  "Delay2E",
+  "HPFreq",
+  "HPEnabl",
+  "LPFreq",
+  "LPEnabl",
+  "OutGain",
+  "Delay2P"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Delay1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay1G",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay2G",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay2E",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPEnabl",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPEnabl",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OutGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay2P",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

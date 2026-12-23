@@ -1,0 +1,362 @@
+{
+ "format": "AU",
+ "name": "UAD Moog Multimode Filter XL",
+ "shown": [
+  "Drive",
+  "Drive Boost",
+  "Bypass",
+  "Env Sens",
+  "Env Amount",
+  "Env Attack",
+  "Env Release",
+  "Env Dest",
+  "LFO A Rate",
+  "LFO A Hi",
+  "LFO A Sync",
+  "LFO A Wave",
+  "LFO B Rate",
+  "LFO B Hi",
+  "LFO B Sync",
+  "LFO B Wave",
+  "LFO Amount",
+  "LFO Balance",
+  "LFO Width",
+  "LFO Reset -",
+  "LFO Reset +",
+  "Filt Cutoff",
+  "Filt Res",
+  "Filt Slope",
+  "Filt Mode",
+  "Filt Spacing",
+  "Filt Smooth",
+  "Output Vol",
+  "Output Mix",
+  "Output Sum",
+  "Output Bal",
+  "Power",
+  "Seq Transport",
+  "Seq Byp",
+  "Seq BPM",
+  "Seq Param 1",
+  "Seq Param 2",
+  "Seq Param 3",
+  "Seq Param 4",
+  "Seq Length 1",
+  "Seq Length 2",
+  "Seq Length 3",
+  "Seq Length 4",
+  "Seq Glide 1",
+  "Seq Glide 2",
+  "Seq Glide 3",
+  "Seq Glide 4",
+  "Seq Amt 1",
+  "Seq Amt 2",
+  "Seq Amt 3",
+  "Seq Amt 4",
+  "Seq Byp 1",
+  "Seq Byp 2",
+  "Seq Byp 3",
+  "Seq Byp 4",
+  "Seq Begin 1",
+  "Seq Begin 2",
+  "Seq Begin 3",
+  "Seq Begin 4"
+ ],
+ "parameters": [
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive Boost",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Env Sens",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Env Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Env Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Env Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Env Dest",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO A Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO A Hi",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO A Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO A Wave",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO B Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO B Hi",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO B Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO B Wave",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Reset -",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Reset +",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filt Cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filt Res",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filt Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filt Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filt Spacing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filt Smooth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Sum",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Bal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Transport",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Byp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq BPM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Param 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Param 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Param 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Param 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Length 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Length 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Length 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Length 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Glide 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Glide 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Glide 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Glide 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Amt 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Amt 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Amt 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Amt 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Byp 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Byp 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Byp 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Byp 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Begin 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Begin 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Begin 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Seq Begin 4",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

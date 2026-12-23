@@ -1,0 +1,134 @@
+{
+ "format": "AU",
+ "name": "MetaTune",
+ "shown": [
+  "Bypass",
+  "C",
+  "C#/Db",
+  "D",
+  "D#",
+  "E",
+  "F",
+  "F#/Gb",
+  "G",
+  "G#/Ab",
+  "A",
+  "A#/Bb",
+  "B",
+  "Amount",
+  "Sustain",
+  "Reference",
+  "Speed",
+  "Stabilize Note",
+  "Doubler Dry/Wet",
+  "Doubler Width",
+  "Group"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "C",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "C#/Db",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "D",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "D#",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "E",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "F",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "F#/Gb",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "G",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "G#/Ab",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "A#/Bb",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reference",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stabilize Note",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Doubler Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Doubler Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Group",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "format": "AU",
+ "name": "Z-Noise (s)",
+ "shown": [
+  "Thresh",
+  "Reduction",
+  "Attack",
+  "Release",
+  "Transients",
+  "Knee",
+  "Optimize",
+  "Learn",
+  "Extract",
+  "Monitor",
+  "Adaptive",
+  "Shape1",
+  "band1OnOff",
+  "Gain1",
+  "Freq1",
+  "Q1",
+  "Shape2",
+  "band2OnOff",
+  "Gain2",
+  "Freq2",
+  "Q2",
+  "Shape3",
+  "band3OnOff",
+  "Gain3",
+  "Freq3",
+  "Q3",
+  "Shape4",
+  "band4OnOff",
+  "Gain4",
+  "Freq4",
+  "Q4",
+  "Shape5",
+  "band5OnOff",
+  "Gain5",
+  "Freq5",
+  "Q5"
+ ],
+ "parameters": [
+  {
+   "title": "Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reduction",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transients",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Optimize",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Learn",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Extract",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Adaptive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "band1OnOff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freq1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Q1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "band2OnOff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freq2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Q2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "band3OnOff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freq3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Q3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "band4OnOff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freq4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Q4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "band5OnOff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freq5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Q5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attenuation VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 0 - Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 - Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 - Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 - Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 - Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape1 Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape2 Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape3 Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape4 Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape5 Popup",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

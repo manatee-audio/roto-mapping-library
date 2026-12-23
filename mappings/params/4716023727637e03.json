@@ -1,0 +1,80 @@
+{
+ "format": "AU",
+ "name": "DIAMONDDS x64",
+ "shown": [
+  "HI XOVER",
+  "LO XOVER",
+  "Saturator2",
+  "Expansion",
+  "Input Trim",
+  "Output",
+  "Saturator1",
+  "LO Shelf",
+  "reserved",
+  "reserved",
+  "MS",
+  "Make Up"
+ ],
+ "parameters": [
+  {
+   "title": "HI XOVER",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LO XOVER",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturator2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expansion",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturator1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LO Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Make Up",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

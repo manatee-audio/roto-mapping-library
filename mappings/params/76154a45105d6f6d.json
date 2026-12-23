@@ -1,0 +1,229 @@
+{
+ "format": "AU",
+ "name": "CLA Effects (m->s)",
+ "shown": [
+  "Send Delay",
+  "Sensitivity",
+  "EQ Color",
+  "EQ",
+  "Distortion Color",
+  "Distortion",
+  "Reverb Color",
+  "Reverb",
+  "Short Delay Color",
+  "Short Delay",
+  "Long Delay Color",
+  "Long Delay",
+  "Pitch Color",
+  "Pitch",
+  "Output",
+  "Direct"
+ ],
+ "parameters": [
+  {
+   "title": "Send Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distortion Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distortion",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Short Delay Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Short Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Long Delay Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Long Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Direct",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distortion Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distortion Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distortion Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Short Delay Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Short Delay Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Short Delay Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Long Delay Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Long Delay Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Long Delay Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Clip Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Clip Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Clip Right",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

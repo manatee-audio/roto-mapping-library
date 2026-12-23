@@ -1,0 +1,116 @@
+{
+ "format": "AU",
+ "name": "VM Transient Shaper",
+ "shown": [
+  "Bypass",
+  "Transient",
+  "Warmth",
+  "Transient Focus HP",
+  "Transient Focus LP",
+  "Sustain",
+  "Sustain Focus HP",
+  "Sustain Focus LP",
+  "Time",
+  "Listen",
+  "Stereo Link",
+  "Makeup Gain",
+  "Mix",
+  "Safety Clip",
+  "Sidechain Input",
+  "Main Input Gain",
+  "Main Output Gain",
+  "Sidechain Ext Input Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Transient",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warmth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Focus HP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Focus LP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sustain Focus HP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sustain Focus LP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Safety Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Ext Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

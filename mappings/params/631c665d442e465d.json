@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "UADx LA-3A Compressor",
+ "shown": [
+  "Peak Reduction",
+  "Gain",
+  "Comp/Limit",
+  "Meter",
+  "HF Emphasis",
+  "Mix",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Peak Reduction",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp/Limit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Emphasis",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

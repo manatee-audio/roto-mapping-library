@@ -1,0 +1,146 @@
+{
+ "format": "AU",
+ "name": "FG-X 2",
+ "shown": [
+  "Bypass",
+  "Input Gain",
+  "Comp Bypass",
+  "Sidechain Low Cut",
+  "Sidechain High Cut",
+  "Comp M/S Link",
+  "Comp GR Width",
+  "Comp Ratio",
+  "Comp Attack",
+  "Comp Release",
+  "Comp Threshold",
+  "Level Bypass",
+  "Level LoPunch Frequency",
+  "Level Detail Frequency",
+  "Level LoPunch",
+  "Level Detail",
+  "Level Gain",
+  "Level Transients",
+  "Level Balance",
+  "Level Drive",
+  "Level Mode",
+  "Level True Peak Limiting",
+  "Level Ceiling"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain High Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp M/S Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp GR Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level LoPunch Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level Detail Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level LoPunch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level Detail",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level Transients",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level True Peak Limiting",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level Ceiling",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

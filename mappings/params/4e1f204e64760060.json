@@ -1,0 +1,20 @@
+{
+ "format": "AU",
+ "name": "Righteous4",
+ "shown": [
+  "Loudness Target",
+  "Output Bit Depth"
+ ],
+ "parameters": [
+  {
+   "title": "Loudness Target",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Bit Depth",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

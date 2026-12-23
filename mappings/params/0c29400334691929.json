@@ -1,0 +1,116 @@
+{
+ "format": "AU",
+ "name": "UAD EMT 140",
+ "shown": [
+  "Plate",
+  "DampA",
+  "DampB",
+  "DampC",
+  "EQ",
+  "LFreq",
+  "LGain",
+  "HFreq",
+  "HGain",
+  "PreDly",
+  "ModRate",
+  "ModDepth",
+  "Width",
+  "WetSolo",
+  "Mix",
+  "LowCut",
+  "Bal",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Plate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DampA",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DampB",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DampC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreDly",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ModRate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ModDepth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "WetSolo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowCut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

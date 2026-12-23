@@ -1,0 +1,357 @@
+{
+ "format": "AU",
+ "name": "LFOTool",
+ "shown": null,
+ "parameters": [
+  {
+   "title": "Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Swing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PWM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": ">cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": ">res",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": ">vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": ">pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": ">var",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BPMSync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dotted",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Triplet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "F.Cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "F.Reso",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "F.On Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "F.Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Smooth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In>Rerig",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In>Gate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "InVel>PW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In>Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFOn>Fil",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFOn>Res",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFOn>Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFOn>Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFOn>Var",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warp 01",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warp 02",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warp 03",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warp 04",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warp 05",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warp 06",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warp 07",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warp 08",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warp 09",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warp 10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warp 11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warp 12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VF Var",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VF Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Timing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Point Y0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Point X0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Curve  1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Point Y1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Point X1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Curve  2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Point Y2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Point X2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Curve  3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Point Y3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Point X3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Curve  4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Point Y4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Point X4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Curve  5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Point Y5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Point X5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Curve  6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Point Y6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Point X6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Curve  7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Point Y7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Point X7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Curve  8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FilType",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Xov On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Xov Inv",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Xov Freq",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

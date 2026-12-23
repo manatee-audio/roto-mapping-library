@@ -1,0 +1,74 @@
+{
+ "format": "AU",
+ "name": "UADx SSL G Bus Compressor",
+ "shown": [
+  "Thresh",
+  "Make Up",
+  "Attack",
+  "Release",
+  "Ratio",
+  "SC Filter",
+  "Headroom",
+  "Mix",
+  "Fade Rate",
+  "Fade",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Make Up",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Headroom",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Fade Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Fade",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

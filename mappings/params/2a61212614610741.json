@@ -1,0 +1,284 @@
+{
+ "format": "AU",
+ "name": "UAD Millennia NSEQ-2",
+ "shown": [
+  "Power",
+  "Mid/Side",
+  "Link",
+  "In/Out 1",
+  "Top 1",
+  "Range 1",
+  "L In 1",
+  "L Freq 1",
+  "L Shlf 1",
+  "L Gain 1",
+  "LM I 1",
+  "LM F 1",
+  "LM X10 1",
+  "LM Q 1",
+  "LM G 1",
+  "HM I 1",
+  "HM F 1",
+  "HM X10 1",
+  "HM Q 1",
+  "HM G 1",
+  "H In 1",
+  "H Freq 1",
+  "H Shlf 1",
+  "H Gain 1",
+  "In/Out 2",
+  "Top 2",
+  "Range 2",
+  "L In 2",
+  "L Freq 2",
+  "L Shlf 2",
+  "L Gain 2",
+  "LM I 2",
+  "LM F 2",
+  "LM X10 2",
+  "LM Q 2",
+  "LM G 2",
+  "HM I 2",
+  "HM F 2",
+  "HM X10 2",
+  "HM Q 2",
+  "HM G 2",
+  "H In 2",
+  "H Freq 2",
+  "H Shlf 2",
+  "H Gain 2",
+  "Trim"
+ ],
+ "parameters": [
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid/Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In/Out 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Top 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Range 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L In 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Freq 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Shlf 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Gain 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM I 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM F 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM X10 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM Q 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM G 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM I 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM F 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM X10 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM Q 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM G 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "H In 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "H Freq 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "H Shlf 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "H Gain 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In/Out 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Top 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Range 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L In 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Freq 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Shlf 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Gain 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM I 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM F 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM X10 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM Q 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM G 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM I 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM F 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM X10 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM Q 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM G 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "H In 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "H Freq 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "H Shlf 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "H Gain 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trim",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

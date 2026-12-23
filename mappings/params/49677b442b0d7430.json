@@ -1,0 +1,26 @@
+{
+ "format": "AU",
+ "name": "Dimension Expander",
+ "shown": [
+  "on/off",
+  "Size",
+  "Dry/Wet"
+ ],
+ "parameters": [
+  {
+   "title": "on/off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

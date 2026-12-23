@@ -1,0 +1,116 @@
+{
+ "format": "AU",
+ "name": "UAD Precision K-Stereo",
+ "shown": [
+  "Amb Recover",
+  "Amb Gain",
+  "Deep",
+  "Wide",
+  "Amb Low Cut",
+  "Amb Bell Freq",
+  "Amb Bell Q",
+  "Amb Bell Gain",
+  "Amb Hi Cut",
+  "Amb EQ En",
+  "Mid Gain",
+  "Side Gain",
+  "MS Gain En",
+  "L Gain",
+  "R Gain",
+  "LR Link",
+  "LR Gain En",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Amb Recover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amb Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Deep",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amb Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amb Bell Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amb Bell Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amb Bell Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amb Hi Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amb EQ En",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Side Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MS Gain En",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LR Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LR Gain En",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

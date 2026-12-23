@@ -1,0 +1,152 @@
+{
+ "format": "AU",
+ "name": "OCEANZL x64",
+ "shown": [
+  "Low Freq",
+  "Mid Freq",
+  "High Freq",
+  "Ratio",
+  "Morph",
+  "Time",
+  "In Low",
+  "Out Low",
+  "reserved",
+  "reserved",
+  "Multi",
+  "In Mid-Low",
+  "Out Mid-Low",
+  "In Mid-High",
+  "Out Mid-High",
+  "In High",
+  "Out High",
+  "Single",
+  "Input",
+  "Output",
+  "LP Time Deformator",
+  "Mid-Low Time Deformator",
+  "Mid-High Time Deformator",
+  "HP Time Deformator"
+ ],
+ "parameters": [
+  {
+   "title": "Low Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Morph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Multi",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In Mid-Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out Mid-Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In Mid-High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out Mid-High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Single",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP Time Deformator",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid-Low Time Deformator",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid-High Time Deformator",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP Time Deformator",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

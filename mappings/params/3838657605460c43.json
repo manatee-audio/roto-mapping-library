@@ -1,0 +1,170 @@
+{
+ "format": "AU",
+ "name": "UAD Ampeg SVTVR",
+ "shown": [
+  "Bypass",
+  "Preset",
+  "Input",
+  "PwrSk",
+  "Horn",
+  "RecChain",
+  "NgByPass",
+  "NgThres",
+  "NgRange",
+  "InpType",
+  "InputCh",
+  "Ch1UlHi",
+  "Ch1MF",
+  "Ch1UlLo",
+  "Ch1Vol",
+  "Ch1Tr",
+  "Ch1Midle",
+  "Ch1Bass",
+  "Ch2UlHi",
+  "Ch2UlLo",
+  "Ch2Vol",
+  "Ch2Tr",
+  "Ch2Bass",
+  "Tight",
+  "TFreq",
+  "Smooth",
+  "SFreq"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PwrSk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Horn",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RecChain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "NgByPass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "NgThres",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "NgRange",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "InpType",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "InputCh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1UlHi",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1MF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1UlLo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1Tr",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1Midle",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2UlHi",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2UlLo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Tr",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tight",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TFreq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Smooth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SFreq",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

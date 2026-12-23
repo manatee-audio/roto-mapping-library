@@ -1,0 +1,212 @@
+{
+ "format": "AU",
+ "name": "Sub Ninja",
+ "shown": [
+  "Sync",
+  "Sidechain ActiveW 1 SC 1",
+  "Sidechain ActiveW 1 SC 2",
+  "Sidechain ActiveW 1 SC 3",
+  "Sidechain ActiveW 1 SC 4",
+  "Sidechain ActiveW 2 SC 1",
+  "Sidechain ActiveW 2 SC 2",
+  "Sidechain ActiveW 2 SC 3",
+  "Sidechain ActiveW 2 SC 4",
+  "Sub View Active W 1",
+  "Sub View Active W 2",
+  "Vertical Zoom",
+  "Hide Controls",
+  "Main Waveform Active W 1",
+  "Main Waveform Active W 2",
+  "Low Pass Cutoff Frequency",
+  "Sidechain Source SelectionW 1 SC 1",
+  "Sidechain Source SelectionW 1 SC 2",
+  "Sidechain Source SelectionW 1 SC 3",
+  "Sidechain Source SelectionW 1 SC 4",
+  "Sidechain Source SelectionW 2 SC 1",
+  "Sidechain Source SelectionW 2 SC 2",
+  "Sidechain Source SelectionW 2 SC 3",
+  "Sidechain Source SelectionW 2 SC 4",
+  "Enable Filter Audition",
+  "Number of Waveforms",
+  "Length In Beats",
+  "Main Source Selection W 1",
+  "Main Source Selection W 2",
+  "Horizontal Offset in MS",
+  "Use Full Cycle",
+  "Lower Warn Frequency",
+  "Enable Sidechain Inputs",
+  "Show Info"
+ ],
+ "parameters": [
+  {
+   "title": "Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain ActiveW 1 SC 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain ActiveW 1 SC 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain ActiveW 1 SC 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain ActiveW 1 SC 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain ActiveW 2 SC 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain ActiveW 2 SC 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain ActiveW 2 SC 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain ActiveW 2 SC 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sub View Active W 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sub View Active W 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vertical Zoom",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hide Controls",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Waveform Active W 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Waveform Active W 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Pass Cutoff Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Source SelectionW 1 SC 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Source SelectionW 1 SC 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Source SelectionW 1 SC 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Source SelectionW 1 SC 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Source SelectionW 2 SC 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Source SelectionW 2 SC 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Source SelectionW 2 SC 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Source SelectionW 2 SC 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable Filter Audition",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Number of Waveforms",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Length In Beats",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Source Selection W 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Source Selection W 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Horizontal Offset in MS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Use Full Cycle",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lower Warn Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable Sidechain Inputs",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Show Info",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

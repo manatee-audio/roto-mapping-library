@@ -1,0 +1,224 @@
+{
+ "format": "AU",
+ "name": "UAD SSL E Channel Strip Legacy",
+ "shown": [
+  "Input",
+  "Phase",
+  "HP Freq",
+  "LP Freq",
+  "HP/LP Dyn SC",
+  "CMP Ratio",
+  "CMP Thresh",
+  "CMP Release",
+  "CMP Attack",
+  "Stereo Link",
+  "Select",
+  "EXP Thresh",
+  "EXP Range",
+  "EXP Release",
+  "EXP Attack",
+  "DYN In",
+  "Comp In",
+  "Exp In",
+  "LF Gain",
+  "LF Freq",
+  "LF Bell",
+  "LMF Gain",
+  "LMF Freq",
+  "LMF Q",
+  "HMF Q",
+  "HMF Gain",
+  "HMF Freq",
+  "HF Gain",
+  "HF Freq",
+  "HF Bell",
+  "EQ In",
+  "EQ Dyn SC",
+  "Pre Dyn",
+  "Output",
+  "EQ Type",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP/LP Dyn SC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CMP Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CMP Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CMP Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CMP Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EXP Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EXP Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EXP Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EXP Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DYN In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Exp In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Bell",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Bell",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Dyn SC",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre Dyn",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

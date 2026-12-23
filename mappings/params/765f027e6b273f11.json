@@ -1,0 +1,163 @@
+{
+ "format": "VST",
+ "name": "SweetEQ",
+ "shown": [
+  "unity",
+  "Oversample",
+  "Clip",
+  "Hard Clip Mode",
+  "Input Gain",
+  "Output Gain",
+  "LOW",
+  "AIR",
+  "Low Cut",
+  "High Cut",
+  "BROADBAND",
+  "TONE",
+  "HIGH",
+  "CALM",
+  "broadband",
+  "lift",
+  "low",
+  "high",
+  "MIX",
+  "Mid/Side",
+  "Mid Mix",
+  "Side Mix",
+  "Cut Mode",
+  "Blend Low Cut",
+  "Blend High Cut"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  },
+  {
+   "title": "unity",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Oversample",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Clip",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Hard Clip Mode",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LOW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AIR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BROADBAND",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TONE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HIGH",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CALM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "broadband",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "lift",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "low",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "high",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "MIX",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid/Side",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Mid Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Side Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cut Mode",
+   "stepCount": 2,
+   "bypass": false
+  },
+  {
+   "title": "Blend Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Blend High Cut",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

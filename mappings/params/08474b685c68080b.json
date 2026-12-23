@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "MAGC",
+ "shown": [
+  "Gain In",
+  "Gain Out",
+  "Range",
+  "Speed",
+  "Psycho-acoustic prefiltering",
+  "previous (Preset trigger)",
+  "next (Preset trigger)",
+  "Set output gain",
+  "Side-chain listen"
+ ],
+ "parameters": [
+  {
+   "title": "Gain In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Psycho-acoustic prefiltering",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "previous (Preset trigger)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "next (Preset trigger)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Set output gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Side-chain listen",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

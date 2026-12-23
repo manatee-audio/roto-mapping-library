@@ -1,0 +1,218 @@
+{
+ "format": "AU",
+ "name": "UAD Precision Equalizer",
+ "shown": [
+  "ALo1BW",
+  "ALo1F",
+  "ALo1G",
+  "ALo1En",
+  "ALo2BW",
+  "ALo2F",
+  "ALo2G",
+  "ALo2En",
+  "AHi1BW",
+  "AHi1F",
+  "AHi1G",
+  "AHi1En",
+  "AHi2BW",
+  "AHi2F",
+  "AHi2G",
+  "AHi2En",
+  "BLo1BW",
+  "BLo1F",
+  "BLo1G",
+  "BLo1En",
+  "BLo2BW",
+  "BLo2F",
+  "BLo2G",
+  "BLo2En",
+  "BHi1BW",
+  "BHi1F",
+  "BHi1G",
+  "BHi1En",
+  "BHi2BW",
+  "BHi2F",
+  "BHi2G",
+  "BHi2En",
+  "LowCut",
+  "LRCtrl",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "ALo1BW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ALo1F",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ALo1G",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ALo1En",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ALo2BW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ALo2F",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ALo2G",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ALo2En",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AHi1BW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AHi1F",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AHi1G",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AHi1En",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AHi2BW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AHi2F",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AHi2G",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AHi2En",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BLo1BW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BLo1F",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BLo1G",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BLo1En",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BLo2BW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BLo2F",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BLo2G",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BLo2En",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BHi1BW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BHi1F",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BHi1G",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BHi1En",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BHi2BW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BHi2F",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BHi2G",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BHi2En",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowCut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LRCtrl",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

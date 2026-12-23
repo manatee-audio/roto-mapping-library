@@ -1,0 +1,121 @@
+{
+ "format": "AU",
+ "name": "UAD Studer A800",
+ "shown": [
+  "Input Level",
+  "Output Level",
+  "Path Select",
+  "IPS",
+  "Tape Type",
+  "Cal Level",
+  "Emphasis EQ",
+  "HF Record EQ",
+  "Bias",
+  "Sync HF EQ",
+  "Sync LF EQ",
+  "Repro HF EQ",
+  "Repro LF EQ",
+  "Noise",
+  "Hum Noise",
+  "Hiss Noise",
+  "Auto Cal",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Path Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IPS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tape Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cal Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Emphasis EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Record EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bias",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync HF EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync LF EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Repro HF EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Repro LF EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hum Noise",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hiss Noise",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Cal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gang Controls",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

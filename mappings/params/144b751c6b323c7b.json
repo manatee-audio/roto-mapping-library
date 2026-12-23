@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "TAL-Chorus-LX",
+ "shown": [
+  "Compatible with version <= 1.3.1",
+  "Chorus 2",
+  "Dry / Wet",
+  "Volume",
+  "Chorus 1",
+  "Stereo"
+ ],
+ "parameters": [
+  {
+   "title": "Compatible with version <= 1.3.1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry / Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

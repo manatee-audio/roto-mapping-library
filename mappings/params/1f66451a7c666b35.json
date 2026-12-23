@@ -1,0 +1,218 @@
+{
+ "format": "AU",
+ "name": "ValhallaUberMod",
+ "shown": [
+  "Mix",
+  "Depth",
+  "StereoWidth",
+  "Delay",
+  "Feedback",
+  "Spread",
+  "Slope",
+  "Skew",
+  "Random",
+  "TapGain",
+  "Diffusion",
+  "DiffSize",
+  "DiffModRate",
+  "DiffModDepth",
+  "LowCut",
+  "HighCut",
+  "SpatialXover",
+  "DetuneRate",
+  "DetuneDepth",
+  "VibratoRate",
+  "VibratoDepth",
+  "OverMod",
+  "DriveInGain",
+  "DriveOutGain",
+  "DriveNoiseGain",
+  "FeedbackRotate",
+  "SmoothingTime",
+  "ColorMode",
+  "DelaySync",
+  "type",
+  "DiffEnable",
+  "Drive",
+  "DrivePrePost",
+  "Speed",
+  "InputPan"
+ ],
+ "parameters": [
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "StereoWidth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spread",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Skew",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Random",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TapGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Diffusion",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DiffSize",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DiffModRate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DiffModDepth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowCut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HighCut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SpatialXover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DetuneRate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DetuneDepth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VibratoRate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VibratoDepth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OverMod",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DriveInGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DriveOutGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DriveNoiseGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FeedbackRotate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SmoothingTime",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ColorMode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DelaySync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DiffEnable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DrivePrePost",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "InputPan",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

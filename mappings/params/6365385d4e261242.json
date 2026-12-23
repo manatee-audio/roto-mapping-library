@@ -1,0 +1,68 @@
+{
+ "format": "AU",
+ "name": "UADx Hitsville EQ",
+ "shown": [
+  "1-50",
+  "2-130",
+  "3-320",
+  "4-800",
+  "5-2000",
+  "6-5000",
+  "7-12500",
+  "Bypass",
+  "Gain",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "1-50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "2-130",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "3-320",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "4-800",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "5-2000",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "6-5000",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "7-12500",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "format": "VST",
+ "name": "Tape Echoes",
+ "shown": [
+  "Delay Time",
+  "Drive",
+  "Dirt",
+  "Feedback",
+  "Number of Echo Taps",
+  "Dry/Wet",
+  "Reverb Amount",
+  "Output Volume",
+  "Sync Mode",
+  "Low Cut",
+  "High Cut",
+  "Stereo Mode",
+  "Echo Panorama",
+  "Reverb Mode",
+  "Glitch",
+  "Echoes On",
+  "View",
+  "Reserved"
+ ],
+ "parameters": [
+  {
+   "title": "Delay Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dirt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Number of Echo Taps",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync Mode",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Mode",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Echo Panorama",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Mode",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Glitch",
+   "stepCount": 2,
+   "bypass": false
+  },
+  {
+   "title": "Echoes On",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "View",
+   "stepCount": 2,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 1000,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

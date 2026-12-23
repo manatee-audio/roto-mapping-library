@@ -1,0 +1,152 @@
+{
+ "format": "AU",
+ "name": "OCS-45",
+ "shown": [
+  "D/O",
+  "Distortion Dry/Wet",
+  "Mono",
+  "Tone",
+  "Type",
+  "EQ1-4",
+  "Drive",
+  "CassetteDryWet Dry/Wet",
+  "Global Dry/Wet",
+  "Quality",
+  "Wow Rate",
+  "Enable Distortion",
+  "Volume",
+  "Flutter Depth",
+  "Output Gain",
+  "Enable Dropouts",
+  "Wow Depth",
+  "Noise Type",
+  "Input Gain",
+  "Enable Noise",
+  "Enable wow/flutter",
+  "Enable Cassette",
+  "Flutter Rate",
+  "Amount"
+ ],
+ "parameters": [
+  {
+   "title": "D/O",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distortion Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mono",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ1-4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CassetteDryWet Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Quality",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable Distortion",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flutter Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable Dropouts",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable Noise",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable wow/flutter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable Cassette",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flutter Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amount",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

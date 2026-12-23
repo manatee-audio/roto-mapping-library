@@ -1,0 +1,140 @@
+{
+ "format": "AU",
+ "name": "UAD Fairchild 670",
+ "shown": [
+  "L Meter",
+  "L Input",
+  "L Thresh",
+  "L TimeCnst",
+  "L SC Filt",
+  "L Bal",
+  "L DC Thr",
+  "L Output",
+  "R Meter",
+  "R Input",
+  "R Thresh",
+  "R TimeCnst",
+  "R SC Filt",
+  "R Bal",
+  "R DC Thr",
+  "R Output",
+  "AGC Matrix",
+  "SC Link",
+  "Ctrl Link",
+  "Mix",
+  "Headroom",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "L Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L TimeCnst",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L SC Filt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Bal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L DC Thr",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R TimeCnst",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R SC Filt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Bal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R DC Thr",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AGC Matrix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ctrl Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Headroom",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

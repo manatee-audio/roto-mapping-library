@@ -1,0 +1,235 @@
+{
+ "format": "AU",
+ "name": "Harrison Legacy EQ",
+ "shown": [
+  "Band 1 Frequency",
+  "Band 2 Frequency",
+  "Band 3 Frequency",
+  "Band 4 Frequency",
+  "Band 5 Frequency",
+  "Band 1 Gain",
+  "Band 2 Gain",
+  "Band 3 Gain",
+  "Band 4 Gain",
+  "Band 5 Gain",
+  "Band 1 Shape",
+  "Band 2 Shape",
+  "Band 3 Shape",
+  "Band 4 Shape",
+  "Band 5 Shape",
+  "Band 1 Q",
+  "Band 2 Q",
+  "Band 3 Q",
+  "Band 4 Q",
+  "Band 5 Q",
+  "Filter A Frequency",
+  "Filter B Frequency",
+  "Filter A Gain",
+  "Filter B Gain",
+  "Filter A Shape",
+  "Filter B Shape",
+  "Bypass",
+  "Output",
+  "Filter A In",
+  "Filter B In",
+  "Band 1 In",
+  "Band 2 In",
+  "Band 3 In",
+  "Band 4 In",
+  "Band 5 In",
+  "Filter A Q",
+  "Filter B Q"
+ ],
+ "parameters": [
+  {
+   "title": "Band 1 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Momentary Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter A Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter B Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter A Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter B Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter A Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter B Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter A In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter B In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter A Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter B Q",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

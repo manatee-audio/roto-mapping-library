@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "SSL Fusion Violet EQ",
+ "shown": [
+  "HPF",
+  "Fat",
+  "Low Cut-off",
+  "High Gain",
+  "Output Trim",
+  "High Cut-off",
+  "Input Trim",
+  "Bypass",
+  "Low Gain"
+ ],
+ "parameters": [
+  {
+   "title": "HPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Fat",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Cut-off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Cut-off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Low Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

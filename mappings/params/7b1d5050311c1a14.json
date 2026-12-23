@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "Free Clip 2",
+ "shown": [
+  "Ceiling",
+  "Wave Type",
+  "Oversampling Factor",
+  "In Gain",
+  "Out Gain",
+  "Post Clip Type"
+ ],
+ "parameters": [
+  {
+   "title": "Ceiling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wave Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oversampling Factor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Post Clip Type",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

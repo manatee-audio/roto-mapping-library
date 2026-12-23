@@ -1,0 +1,98 @@
+{
+ "format": "AU",
+ "name": "UAD EMT 250",
+ "shown": [
+  "Program",
+  "Time",
+  "LFDecay",
+  "HFDecay",
+  "LDelayTime",
+  "RDelayTime",
+  "Phase",
+  "ChorusMode",
+  "Echo",
+  "Predelay",
+  "Outputs",
+  "Mix",
+  "WetSolo",
+  "Noise",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Program",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFDecay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HFDecay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LDelayTime",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RDelayTime",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ChorusMode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Predelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Outputs",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "WetSolo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

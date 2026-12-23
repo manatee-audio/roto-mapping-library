@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "kHs Trance Gate",
+ "shown": [
+  "Enabled",
+  "Attack",
+  "Decay",
+  "Sustain",
+  "Release",
+  "Mix",
+  "Resolution",
+  "Pattern",
+  "Swing"
+ ],
+ "parameters": [
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Resolution",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pattern",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Swing",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

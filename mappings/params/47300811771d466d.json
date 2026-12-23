@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "pureComp",
+ "shown": [
+  "Bypass On/Off",
+  "Auto Gain On/Off",
+  "Output Gain",
+  "Soft Limit On/Off",
+  "Clarity",
+  "Compression",
+  "Style",
+  "Learning On/Off",
+  "Profile"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Gain On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Soft Limit On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clarity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compression",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Style",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Learning On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Profile",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

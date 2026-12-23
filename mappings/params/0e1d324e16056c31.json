@@ -1,0 +1,74 @@
+{
+ "format": "AU",
+ "name": "NA PSA1000 Jr",
+ "shown": [
+  "Low",
+  "Buzz",
+  "High",
+  "Phase",
+  "Power",
+  "Level",
+  "Punch",
+  "Crunch",
+  "Wet/Dry",
+  "Pre Amp",
+  "Drive"
+ ],
+ "parameters": [
+  {
+   "title": "Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Buzz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Punch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crunch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet/Dry",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre Amp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

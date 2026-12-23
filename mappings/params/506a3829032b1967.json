@@ -1,0 +1,218 @@
+{
+ "format": "AU",
+ "name": "SSL Native Vocalstrip 2",
+ "shown": [
+  "FFT",
+  "De-ploser On",
+  "De-esser On",
+  "Equalisation On",
+  "High Shelf On",
+  "De-esser Threshold",
+  "Highpass Filter On",
+  "De-ploser Audition",
+  "Compander Attack",
+  "De-esser Look-Ahead",
+  "De-ploser Threshold",
+  "Compander Drive",
+  "Compander Makeup Gain",
+  "Compander Ratio",
+  "Bypass",
+  "Compander On",
+  "De-ploser Frequency",
+  "De-esser Frequency",
+  "Output Gain",
+  "High Shelf Frequency",
+  "High Shelf Gain",
+  "Compander Release",
+  "Highpass Filter Frequency",
+  "De-ploser Look-Ahead",
+  "De-esser Audition",
+  "Compander Ex Threshold",
+  "Compander Knee",
+  "Input Gain",
+  "Notch Filter Frequency",
+  "Notch Filter Gain",
+  "De-ploser Split",
+  "De-esser Split",
+  "Compander Threshold",
+  "Process Order",
+  "Notch Filter On"
+ ],
+ "parameters": [
+  {
+   "title": "FFT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-ploser On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-esser On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Equalisation On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Shelf On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-esser Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highpass Filter On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-ploser Audition",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compander Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-esser Look-Ahead",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-ploser Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compander Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compander Makeup Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compander Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Compander On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-ploser Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-esser Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Shelf Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Shelf Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compander Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highpass Filter Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-ploser Look-Ahead",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-esser Audition",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compander Ex Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compander Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Notch Filter Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Notch Filter Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-ploser Split",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-esser Split",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compander Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Process Order",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Notch Filter On",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "format": "VST",
+ "name": "Wasted Space",
+ "shown": [
+  "Predelay",
+  "Time",
+  "Filter Type",
+  "Rate",
+  "High Pass",
+  "Dry/Wet"
+ ],
+ "parameters": [
+  {
+   "title": "Predelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Type",
+   "stepCount": 3,
+   "bypass": false
+  },
+  {
+   "title": "Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Pass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

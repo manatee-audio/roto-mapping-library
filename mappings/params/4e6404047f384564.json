@@ -1,0 +1,74 @@
+{
+ "format": "AU",
+ "name": "kHs Dynamics",
+ "shown": [
+  "In Gain",
+  "Out Gain",
+  "Low Threshold",
+  "Low Ratio",
+  "High Threshold",
+  "High Ratio",
+  "Release",
+  "Mix",
+  "Enabled",
+  "Attack",
+  "Knee"
+ ],
+ "parameters": [
+  {
+   "title": "In Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Knee",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "format": "AU",
+ "name": "UADx Capitol Mastering Compressor",
+ "shown": [
+  "L Ch In",
+  "L Input",
+  "L Thresh",
+  "L Attack",
+  "L Release",
+  "L Ratio",
+  "L Output",
+  "L SC Filt",
+  "R Ch In",
+  "R Input",
+  "R Thresh",
+  "R Attack",
+  "R Release",
+  "R Ratio",
+  "R Output",
+  "R SC Filt",
+  "GR Matrix",
+  "SC Link",
+  "Mono Fold",
+  "Gain",
+  "Saturator",
+  "Shape",
+  "Mix",
+  "Headroom",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Ctrl Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Ch In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L SC Filt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Ch In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R SC Filt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GR Matrix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mono Fold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturator",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Headroom",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

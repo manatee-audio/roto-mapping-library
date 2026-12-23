@@ -1,0 +1,56 @@
+{
+ "format": "AU",
+ "name": "VBC FG-Grey",
+ "shown": [
+  "Make-Up Gain",
+  "Bypass",
+  "Attack",
+  "Release",
+  "Ratio",
+  "Mix",
+  "HPF",
+  "Threshold"
+ ],
+ "parameters": [
+  {
+   "title": "Make-Up Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

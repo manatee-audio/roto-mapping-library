@@ -1,0 +1,56 @@
+{
+ "format": "AU",
+ "name": "SSL Fusion HF Compressor",
+ "shown": [
+  "X-Over",
+  "Threshold",
+  "Listen",
+  "Output Trim",
+  "Mix",
+  "Auto Gain",
+  "Input Trim",
+  "Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "X-Over",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  }
+ ]
+}

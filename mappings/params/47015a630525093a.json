@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "EveryTrim",
+ "shown": [
+  "Left",
+  "Right",
+  "Mid",
+  "Side",
+  "Master"
+ ],
+ "parameters": [
+  {
+   "title": "Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

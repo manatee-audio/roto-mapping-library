@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "UAD Little Labs VOG",
+ "shown": [
+  "Amplitude",
+  "Frequency",
+  "40Hz Center",
+  "100Hz Center",
+  "Flat",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Amplitude",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "40Hz Center",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "100Hz Center",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flat",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

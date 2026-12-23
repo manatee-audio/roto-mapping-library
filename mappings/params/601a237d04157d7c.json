@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "SPL Free Ranger",
+ "shown": [
+  "Preset",
+  "Power",
+  "Band 40",
+  "Band 150",
+  "Band 1k8",
+  "Band 16k",
+  "Output"
+ ],
+ "parameters": [
+  {
+   "title": "Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 40",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 150",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1k8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 16k",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

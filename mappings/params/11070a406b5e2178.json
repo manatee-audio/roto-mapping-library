@@ -1,0 +1,109 @@
+{
+ "format": "AU",
+ "name": "MaxxVolume (m)",
+ "shown": [
+  "Low Level Thresh",
+  "Low Level Gain",
+  "Gate",
+  "Leveler",
+  "High Level Thresh",
+  "High Level Gain",
+  "Leveler On",
+  "Gate On",
+  "High Level Thresh On",
+  "Low Level Thresh On",
+  "ARC Type"
+ ],
+ "parameters": [
+  {
+   "title": "Low Level Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Level Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Leveler",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Level Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Level Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Leveler On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Level Thresh On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Level Thresh On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ARC Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LLVU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HLVU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Thresh VU Slider",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp VU Slider",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Mono",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

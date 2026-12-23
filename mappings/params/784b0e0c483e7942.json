@@ -1,0 +1,56 @@
+{
+ "format": "AU",
+ "name": "ValhallaFreqEcho",
+ "shown": [
+  "wetDry",
+  "shift",
+  "delay",
+  "sync",
+  "feedback",
+  "lowCut",
+  "highCut",
+  "stereo"
+ ],
+ "parameters": [
+  {
+   "title": "wetDry",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "shift",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "lowCut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "highCut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "stereo",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

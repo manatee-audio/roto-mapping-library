@@ -1,0 +1,332 @@
+{
+ "format": "AU",
+ "name": "UAD CS-1",
+ "shown": [
+  "EQ 1 Gain",
+  "EQ 1 Freq",
+  "EQ 1 Res",
+  "EQ 1 Ena",
+  "EQ 2 Gain",
+  "EQ 2 Freq",
+  "EQ 2 Res",
+  "EQ 2 Ena",
+  "EQ 3 Gain",
+  "EQ 3 Freq",
+  "EQ 3 Res",
+  "EQ 3 Ena",
+  "EQ 4 Gain",
+  "EQ 4 Freq",
+  "EQ 4 Res",
+  "EQ 4 Ena",
+  "EQ 5 Gain",
+  "EQ 5 Freq",
+  "EQ 5 Res",
+  "EQ 5 Ena",
+  "EQ Enable",
+  "EQ Output",
+  "CX Attack",
+  "CX Release",
+  "CX Ratio",
+  "CX Meter Mode",
+  "CX Threshold",
+  "CX Enable",
+  "CX Output",
+  "DM Mode",
+  "DM L-Delay",
+  "DM R-Delay",
+  "DM Rate",
+  "DM Depth",
+  "DM LFO Type",
+  "DM Recir",
+  "DM Damping",
+  "DM W/D Mix",
+  "DM L-Pan",
+  "DM R-Pan",
+  "DM Enable",
+  "DM Output",
+  "RS Shape",
+  "RS Delay",
+  "RS Size",
+  "RS Recir",
+  "RS Damping",
+  "RS W/D Mix",
+  "RS L-Pan",
+  "RS R-Pan",
+  "RS Enable",
+  "RS Output",
+  "DM TpSync",
+  "RS TpSync"
+ ],
+ "parameters": [
+  {
+   "title": "EQ 1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 1 Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 1 Res",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 1 Ena",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 2 Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 2 Res",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 2 Ena",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 3 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 3 Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 3 Res",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 3 Ena",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 4 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 4 Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 4 Res",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 4 Ena",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 5 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 5 Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 5 Res",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ 5 Ena",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CX Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CX Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CX Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CX Meter Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CX Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CX Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CX Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DM Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DM L-Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DM R-Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DM Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DM Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DM LFO Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DM Recir",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DM Damping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DM W/D Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DM L-Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DM R-Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DM Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DM Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RS Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RS Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RS Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RS Recir",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RS Damping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RS W/D Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RS L-Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RS R-Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RS Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RS Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DM TpSync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "RS TpSync",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

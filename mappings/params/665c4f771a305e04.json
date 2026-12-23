@@ -1,0 +1,73 @@
+{
+ "format": "AU",
+ "name": "TransX Wide (s)",
+ "shown": [
+  "Output Gain",
+  "Range",
+  "Sense",
+  "Duration",
+  "Release"
+ ],
+ "parameters": [
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sense",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Duration",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Range Slider",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Graph",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

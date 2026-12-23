@@ -1,0 +1,98 @@
+{
+ "format": "AU",
+ "name": "RCompressor (m)",
+ "shown": [
+  "Gain",
+  "Threshold",
+  "Attack",
+  "Ratio",
+  "ARC / Manual",
+  "Warm / Smooth",
+  "Release",
+  "Electro / Opto",
+  "Mix",
+  "Trim"
+ ],
+ "parameters": [
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ARC / Manual",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Warm / Smooth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Electro / Opto",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attenuation VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limiter Count (output top butt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Skin Type",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

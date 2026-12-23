@@ -1,0 +1,205 @@
+{
+ "format": "AU",
+ "name": "Harrison 3D Delay",
+ "shown": [
+  "BPM",
+  "Output Wet/Dry Mix",
+  "Center In/Out",
+  "Left In/Out",
+  "Right In/Out",
+  "16th Snap",
+  "Center Pan",
+  "Left Pan",
+  "Right Pan",
+  "Feedback LR-C",
+  "Feedback Damping",
+  "Host BPM Sync",
+  "Center Input Level",
+  "Left Input Level",
+  "Right Input Level",
+  "Bypass",
+  "Input High Cut",
+  "Feedback L-R",
+  "Input Low Cut",
+  "Linear Feedback",
+  "Modulation",
+  "Output Wet Trim",
+  "Center Delay Time",
+  "Left Delay Time",
+  "Right Delay Time",
+  "Center Delay Fine Adjust",
+  "Left Delay Fine Adjust",
+  "Right Delay Fine Adjust",
+  "Center Output Level",
+  "Left Output Level",
+  "Right Output Level",
+  "Master Feedback"
+ ],
+ "parameters": [
+  {
+   "title": "BPM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Wet/Dry Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Center In/Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left In/Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Right In/Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "16th Snap",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Center Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Right Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Momentary Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback LR-C",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback Damping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Host BPM Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Center Input Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Input Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Right Input Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Input High Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback L-R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Linear Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modulation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Wet Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Center Delay Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Delay Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Right Delay Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Center Delay Fine Adjust",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Delay Fine Adjust",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Right Delay Fine Adjust",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Center Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Right Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Feedback",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

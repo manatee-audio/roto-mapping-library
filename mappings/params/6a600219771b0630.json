@@ -1,0 +1,25 @@
+{
+ "format": "VST",
+ "name": "Devil-Loc",
+ "shown": [
+  "Crush",
+  "Crunch"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  },
+  {
+   "title": "Crush",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crunch",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

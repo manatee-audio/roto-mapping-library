@@ -1,0 +1,432 @@
+{
+ "format": "AU",
+ "name": "PuigTec MEQ5 (s)",
+ "shown": [
+  "LM Frequency",
+  "LM Peak",
+  "Mid Frequency",
+  "Mid Dip",
+  "HM Frequency",
+  "HM Peak",
+  "Gain",
+  "Mains",
+  "OnOff"
+ ],
+ "parameters": [
+  {
+   "title": "LM Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM Peak",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Dip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM Peak",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mains",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OnOff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_-18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_-15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_-12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_-9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_-6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_-3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain_18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mains_Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mains_American",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mains_British",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OnOff_In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OnOffLed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ClipLed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM_Peak_0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM_Peak_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM_Peak_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM_Peak_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM_Peak_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM_Peak_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM_Peak_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM_Peak_7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM_Peak_8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM_Peak_9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM_Peak_10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low_Boost_Freq_200",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low_Boost_Freq_300",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low_Boost_Freq_500",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low_Boost_Freq_700",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low_Boost_Freq_1500",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Dip_0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Dip_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Dip_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Dip_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Dip_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Dip_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Dip_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Dip_7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Dip_8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Dip_9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Dip_10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Cut_Freq_200",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Cut_Freq_300",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Cut_Freq_500",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Cut_Freq_700",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Cut_Freq_1K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Cut_Freq_1.5K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Cut_Freq_2K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Cut_Freq_3K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Cut_Freq_4K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Cut_Freq_5K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid_Cut_Freq_7K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM_Peak_0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM_Peak_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM_Peak_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM_Peak_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM_Peak_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM_Peak_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM_Peak_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM_Peak_7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM_Peak_8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM_Peak_9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM_Peak_10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High_Boost_Freq_1.5K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High_Boost_Freq_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High_Boost_Freq_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High_Boost_Freq_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High_Boost_Freq_5",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

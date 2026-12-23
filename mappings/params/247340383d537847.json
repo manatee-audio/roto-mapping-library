@@ -1,0 +1,164 @@
+{
+ "format": "AU",
+ "name": "UAD Vertigo VSM-3",
+ "shown": [
+  "Power",
+  "GlobSys",
+  "InptGain",
+  "FETSys",
+  "FETDrv",
+  "FETLev",
+  "FETFilt",
+  "FETShape",
+  "FETMix",
+  "FETStyle",
+  "FETMode",
+  "ZnBlSys",
+  "ZnBlDrv",
+  "ZnBlLev",
+  "ZnBlFilt",
+  "ZBSh",
+  "ZnBlMix",
+  "ZBSt",
+  "ZnBlMode",
+  "THDSys",
+  "THDMix",
+  "MonMS",
+  "MonDist",
+  "OutGnL",
+  "OutGnR",
+  "Link"
+ ],
+ "parameters": [
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GlobSys",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "InptGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FETSys",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FETDrv",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FETLev",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FETFilt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FETShape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FETMix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FETStyle",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FETMode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ZnBlSys",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ZnBlDrv",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ZnBlLev",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ZnBlFilt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ZBSh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ZnBlMix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ZBSt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ZnBlMode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "THDSys",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "THDMix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MonMS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MonDist",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OutGnL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OutGnR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

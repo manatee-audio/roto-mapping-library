@@ -1,0 +1,178 @@
+{
+ "format": "AU",
+ "name": "UADx Ampex ATR-102 Master Tape",
+ "shown": [
+  "L Rec Level",
+  "R Rec Level",
+  "L Repro Level",
+  "R Repro Level",
+  "Path Select",
+  "IPS",
+  "Tape Type",
+  "Cal Level",
+  "Head Width",
+  "Emphasis EQ",
+  "L HF EQ",
+  "R HF EQ",
+  "L Shelf EQ",
+  "R Shelf EQ",
+  "L Repro HF EQ",
+  "R Repro HF EQ",
+  "L Repro LF EQ",
+  "R Repro LF EQ",
+  "L Bias",
+  "R Bias",
+  "Crosstalk",
+  "Wow & Flutter",
+  "Hiss & Hum",
+  "Transformer",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Auto Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Rec Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Rec Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Repro Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Repro Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Path Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IPS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tape Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cal Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Emphasis EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Cal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L HF EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R HF EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Shelf EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Shelf EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Repro HF EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Repro HF EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Repro LF EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Repro LF EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Bias",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Bias",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Crosstalk",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow & Flutter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hiss & Hum",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transformer",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

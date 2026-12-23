@@ -1,0 +1,26 @@
+{
+ "format": "AU",
+ "name": "bx_rockrack V3 Player",
+ "shown": [
+  "Power",
+  "Master Out",
+  "Preset"
+ ],
+ "parameters": [
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Preset",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

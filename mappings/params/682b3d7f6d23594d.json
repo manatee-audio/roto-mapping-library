@@ -1,0 +1,121 @@
+{
+ "format": "VST",
+ "name": "Raum",
+ "shown": [
+  "Sync",
+  "Predelay",
+  "-",
+  "-",
+  "Feedback",
+  "Low Cut",
+  "High Cut",
+  "Mix",
+  "Mode",
+  "Diffusion",
+  "Size",
+  "Decay",
+  "Density",
+  "Modulation",
+  "Damp",
+  "Reverb",
+  "Freeze",
+  "MixLock"
+ ],
+ "parameters": [
+  {
+   "title": "Sync",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Predelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Diffusion",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Density",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modulation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Damp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freeze",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "MixLock",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

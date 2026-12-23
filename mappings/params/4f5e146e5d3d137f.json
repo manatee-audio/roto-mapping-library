@@ -1,0 +1,200 @@
+{
+ "format": "AU",
+ "name": "SAND3EQPE x64",
+ "shown": [
+  "INPUT_TRIM",
+  "HP_FREQ",
+  "EQ_LO_GAIN",
+  "EQ_MIDLO_GAIN",
+  "EQ_MIDLO_BW",
+  "EQ_MIDHI_GAIN",
+  "EQ_MIDHI_BW",
+  "EQ_HI_GAIN",
+  "reserved",
+  "reserved",
+  "LP_FREQ",
+  "OUTPUT_GAIN",
+  "EQ_LO_FREQ",
+  "EQ_MIDLO_FREQ",
+  "EQ_MIDHI_FREQ",
+  "EQ_HI_FREQ",
+  "METER_IN_SEL",
+  "METER_OUT_SEL",
+  "METER_IN_RESET",
+  "MSLR",
+  "BYPASS",
+  "PRE_ONOFF",
+  "HP_ONOFF",
+  "HP_18dB",
+  "EQ_LO_ONOFF",
+  "EQ_LO_BELL",
+  "EQ_MIDLO_ONOFF",
+  "EQ_MIDHI_ONOFF",
+  "EQ_HI_ONOFF",
+  "EQ_HI_BELL",
+  "LP_ONOFF",
+  "METER_OUT_RESET"
+ ],
+ "parameters": [
+  {
+   "title": "INPUT_TRIM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP_FREQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_LO_GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_MIDLO_GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_MIDLO_BW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_MIDHI_GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_MIDHI_BW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_HI_GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP_FREQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUTPUT_GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_LO_FREQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_MIDLO_FREQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_MIDHI_FREQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_HI_FREQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "METER_IN_SEL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "METER_OUT_SEL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "METER_IN_RESET",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MSLR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BYPASS",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "PRE_ONOFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP_ONOFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP_18dB",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_LO_ONOFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_LO_BELL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_MIDLO_ONOFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_MIDHI_ONOFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_HI_ONOFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ_HI_BELL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP_ONOFF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "METER_OUT_RESET",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

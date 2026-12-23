@@ -1,0 +1,116 @@
+{
+ "format": "AU",
+ "name": "Magma Lil Tube (s)",
+ "shown": [
+  "Out",
+  "Drive",
+  "Sensitivity"
+ ],
+ "parameters": [
+  {
+   "title": "Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU THD Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out -18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out 18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive 7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive 8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive 9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive 10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity Soft",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity Normal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity High",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

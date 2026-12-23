@@ -1,0 +1,356 @@
+{
+ "format": "AU",
+ "name": "SSL Acoustifier",
+ "shown": [
+  "Mix",
+  "EQ Band 3 Gain",
+  "EQ Band 3 Type",
+  "Duck S/C Source",
+  "EQ In",
+  "Width",
+  "Comp Mode",
+  "Neck Mic Gain",
+  "EQ Band 1 Q",
+  "EQ Band 2 Q",
+  "EQ Band 3 Q",
+  "Mic Configuration",
+  "Reverb In",
+  "Comp Thresh",
+  "Acoustify In",
+  "Low-Pass Filter In",
+  "Tilt In",
+  "EQ Band 1 Frequency",
+  "Tilt Q",
+  "Comp In",
+  "Body Mic Gain",
+  "Mic Type",
+  "Low-Pass Filter Roll-Off",
+  "Reverb Time",
+  "Reverb Type",
+  "High-Pass Filter Frequency",
+  "Guitar Type",
+  "High-Pass Filter Roll-Off",
+  "Tilt Frequency",
+  "Neck Mic Pan",
+  "Neck Mic In",
+  "Reverb Pre-Delay",
+  "Duck In",
+  "EQ Band 2 Frequency",
+  "Body Mic Pan",
+  "Output Gain",
+  "EQ Band 1 In",
+  "EQ Band 2 In",
+  "EQ Band 3 In",
+  "EQ Band 3 Frequency",
+  "Input Gain",
+  "Reverb Mix",
+  "Time Align",
+  "Comp Auto-Gain",
+  "Low-Pass Filter Frequency",
+  "Tilt Gain",
+  "Duck Thresh",
+  "Duck Release",
+  "Comp Mix",
+  "Comp Post-Reverb",
+  "High-Pass Filter In",
+  "Bypass",
+  "Body Mic In",
+  "Duck Attack",
+  "EQ Band 1 Gain",
+  "EQ Band 1 Type",
+  "EQ Band 2 Gain",
+  "EQ Band 2 Type"
+ ],
+ "parameters": [
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Band 3 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Band 3 Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Duck S/C Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Neck Mic Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Band 1 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Band 2 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Band 3 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic Configuration",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Acoustify In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low-Pass Filter In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tilt In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Band 1 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tilt Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Body Mic Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mic Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low-Pass Filter Roll-Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High-Pass Filter Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Guitar Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High-Pass Filter Roll-Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tilt Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Neck Mic Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Neck Mic In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Pre-Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Duck In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Band 2 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Body Mic Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Band 1 In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Band 2 In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Band 3 In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Band 3 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time Align",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Auto-Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low-Pass Filter Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tilt Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Duck Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Duck Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Post-Reverb",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High-Pass Filter In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Body Mic In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Duck Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Band 1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Band 1 Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Band 2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Band 2 Type",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

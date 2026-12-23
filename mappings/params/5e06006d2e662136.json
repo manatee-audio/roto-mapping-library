@@ -1,0 +1,110 @@
+{
+ "format": "AU",
+ "name": "UAD Trident A-Range",
+ "shown": [
+  "Phase",
+  "LP 15k",
+  "LP 12k",
+  "LP  9k",
+  "HF  Freq",
+  "HF  Gain",
+  "HMF Freq",
+  "HMF Gain",
+  "LMF Freq",
+  "LMF Gain",
+  "LF  Freq",
+  "LF  Gain",
+  "HP  25Hz",
+  "HP  50Hz",
+  "HP 100Hz",
+  "Output",
+  "EQ IN"
+ ],
+ "parameters": [
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP 15k",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP 12k",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP  9k",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF  Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF  Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF  Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF  Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP  25Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP  50Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP 100Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ IN",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

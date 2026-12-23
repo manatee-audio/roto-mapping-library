@@ -1,0 +1,110 @@
+{
+ "format": "AU",
+ "name": "UAD Pultec-Pro Legacy",
+ "shown": [
+  "LF Boost",
+  "LF Atten",
+  "Low Freq",
+  "HF Q",
+  "HF Boost",
+  "High Freq",
+  "HF Atten",
+  "HF Atten Freq",
+  "EQP Power",
+  "EQP Enable",
+  "LM Freq",
+  "LM Peak",
+  "Mid Freq",
+  "Mid Dip",
+  "HM Freq",
+  "HM Peak",
+  "MEQ Power"
+ ],
+ "parameters": [
+  {
+   "title": "LF Boost",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Atten",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Boost",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Atten",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Atten Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQP Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQP Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LM Peak",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Dip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HM Peak",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MEQ Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

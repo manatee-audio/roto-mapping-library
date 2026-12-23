@@ -1,0 +1,56 @@
+{
+ "format": "AU",
+ "name": "UAD Precision Enhancer Hz",
+ "shown": [
+  "Effect",
+  "Solo Effect",
+  "Mode",
+  "Slope",
+  "Hz Freq",
+  "Solo Hz Freq",
+  "Output",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Effect",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Solo Effect",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hz Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Solo Hz Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

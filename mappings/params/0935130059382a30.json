@@ -1,0 +1,37 @@
+{
+ "format": "AU",
+ "name": "Harrison Dyno Mite",
+ "shown": [
+  "Sustain",
+  "Threshold",
+  "Bypass",
+  "Output Trim"
+ ],
+ "parameters": [
+  {
+   "title": "Momentary Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "format": "AU",
+ "name": "DIAMONDDYN-FZL x64",
+ "shown": [
+  "Attack",
+  "Release",
+  "Transition",
+  "Trim",
+  "Output",
+  "Amount",
+  "Low-Cut Freq",
+  "Low-Cut Res",
+  "reserved",
+  "reserved",
+  "Lo-Band Freq",
+  "Lo-Band Gain",
+  "Model",
+  "Ratio",
+  "Pre On/Off",
+  "Lo-Band On/Off",
+  "Slope On/Off",
+  "Low-Cut On/Off",
+  "Fine Tune On/Off",
+  "Dynamic On/Off"
+ ],
+ "parameters": [
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transition",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low-Cut Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low-Cut Res",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo-Band Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo-Band Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Model",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo-Band On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Slope On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low-Cut On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Fine Tune On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamic On/Off",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

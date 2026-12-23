@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "VM FG-76",
+ "shown": [
+  "Bypass",
+  "Virtual Drive",
+  "Trim",
+  "Phase Reverse",
+  "Main Input Gain",
+  "Main Output Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Virtual Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Reverse",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

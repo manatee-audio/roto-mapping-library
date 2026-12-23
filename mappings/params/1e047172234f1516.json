@@ -1,0 +1,26 @@
+{
+ "format": "VST",
+ "name": "Melodyne",
+ "shown": [
+  "Pitch",
+  "Formant",
+  "Volume"
+ ],
+ "parameters": [
+  {
+   "title": "Pitch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Formant",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Volume",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

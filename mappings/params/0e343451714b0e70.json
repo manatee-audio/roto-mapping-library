@@ -1,0 +1,200 @@
+{
+ "format": "AU",
+ "name": "VBC Rack",
+ "shown": [
+  "Bypass",
+  "Grey Make-Up Gain",
+  "Grey Bypass",
+  "Grey Attack",
+  "Grey Release",
+  "Grey Ratio",
+  "Grey Mix",
+  "Grey HPF",
+  "Grey Threshold",
+  "Red Attack",
+  "Red Ratio",
+  "Red Threshold",
+  "Red Release",
+  "Red Make-Up Gain",
+  "Red Mix",
+  "Red Drive",
+  "Red Bypass",
+  "Red HPF",
+  "MU Release Left",
+  "MU Mix",
+  "MU Make-Up Gain Right",
+  "MU Input Gain Right",
+  "MU Input Gain Left",
+  "MU Threshold Left",
+  "MU Attack Left",
+  "MU Threshold Right",
+  "MU Release Right",
+  "MU Make-Up Gain Left",
+  "MU Bypass",
+  "MU Attack Right",
+  "MU HPF Right",
+  "MU HPF Left"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Grey Make-Up Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grey Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grey Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grey Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grey Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grey Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grey HPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Grey Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Red Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Red Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Red Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Red Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Red Make-Up Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Red Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Red Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Red Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Red HPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MU Release Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MU Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MU Make-Up Gain Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MU Input Gain Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MU Input Gain Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MU Threshold Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MU Attack Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MU Threshold Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MU Release Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MU Make-Up Gain Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MU Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MU Attack Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MU HPF Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MU HPF Left",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

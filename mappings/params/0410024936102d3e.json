@@ -1,0 +1,369 @@
+{
+ "format": "AU",
+ "name": "Butch Vig Vocals (s)",
+ "shown": [
+  "Input",
+  "Lows",
+  "Presence",
+  "Air",
+  "Lo Cut",
+  "Mid Dip",
+  "Hi Cut",
+  "Compress",
+  "DeEsser",
+  "Focus",
+  "SolidState",
+  "Tube",
+  "Lo Cut Saturation",
+  "Hi Cut Saturation",
+  "Output",
+  "MeterSelector"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lows",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Air",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Dip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeEsser",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Focus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SolidState",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tube",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo Cut Saturation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Cut Saturation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MeterSelector",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Led Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Led Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input -24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input 24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lows Minus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lows 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lows Plus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence Minus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence Plus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Air Minus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Air 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Air Plus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo Cut Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo Cut Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo Cut 1K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Dip Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Dip 350",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Dip Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Dip 1K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Cut 1.2K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Cut Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Cut Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress 50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress 100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeEsser 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeEsser 50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "DeEsser 100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Focus Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Focus 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Focus 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SolidState 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SolidState 100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tube 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tube 100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo Cut Saturation Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo Cut Saturation Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo Cut Saturation 1K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Cut Saturation 1.2K",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Cut Saturation Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hi Cut Saturation Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output -24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output 24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MeterSelector In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MeterSelector GR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MeterSelector DS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MeterSelector Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Display VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Display VU Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity Led",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

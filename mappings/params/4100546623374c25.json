@@ -1,0 +1,86 @@
+{
+ "format": "AU",
+ "name": "VM FG-N",
+ "shown": [
+  "Bypass",
+  "High Shelf Gain",
+  "Bell 2 Frequency",
+  "Bell 2 Gain",
+  "Bell 1 Frequency",
+  "Bell 1 Gain",
+  "Low Shelf Frequency",
+  "Low Shelf Gain",
+  "High-Pass Frequency",
+  "Line Gain",
+  "Drive",
+  "Main Input Gain",
+  "Main Output Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "High Shelf Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bell 2 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bell 2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bell 1 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bell 1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Shelf Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Shelf Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High-Pass Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Line Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

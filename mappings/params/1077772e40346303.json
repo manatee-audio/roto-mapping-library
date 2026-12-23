@@ -1,0 +1,128 @@
+{
+ "format": "AU",
+ "name": "UAD Antares Auto-Tune Realtime",
+ "shown": [
+  "Input type",
+  "Key",
+  "Scale",
+  "Detune",
+  "Correction Style",
+  "Retune Speed",
+  "Humanize",
+  "Natural Vibrato",
+  "Ignore Vibrato",
+  "Target Notes via MIDI",
+  "MIDI Octaves",
+  "Vib Shape",
+  "Vib Rate",
+  "Vib Variation",
+  "Onset Delay",
+  "Onset Rate",
+  "Vib Pitch",
+  "Vib Amplitude",
+  "Vib Formant",
+  "Internal Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Input type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Key",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Detune",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Correction Style",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Retune Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Humanize",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Natural Vibrato",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ignore Vibrato",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Target Notes via MIDI",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIDI Octaves",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vib Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vib Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vib Variation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Onset Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Onset Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vib Pitch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vib Amplitude",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vib Formant",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Internal Bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "format": "AU",
+ "name": "L3 MultiMaximizer (s)",
+ "shown": [
+  "Band 1 Gain",
+  "Band 1 Release",
+  "Band 1 Solo",
+  "Band 1 Priority",
+  "Band 2 Gain",
+  "Band 2 Release",
+  "Band 2 Solo",
+  "Band 2 Priority",
+  "Band 3 Gain",
+  "Band 3 Release",
+  "Band 3 Solo",
+  "Band 3 Priority",
+  "Band 4 Gain",
+  "Band 4 Release",
+  "Band 4 Solo",
+  "Band 4 Priority",
+  "Band 5 Gain",
+  "Band 5 Release",
+  "Band 5 Solo",
+  "Band 5 Priority",
+  "Low Crossover",
+  "LoMid Crossover",
+  "HiMid Crossover",
+  "High Crossover",
+  "Separation",
+  "Out Ceiling",
+  "Threshold",
+  "Quantize",
+  "Dither",
+  "Shaping",
+  "Release Type"
+ ],
+ "parameters": [
+  {
+   "title": "Band 1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Priority",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Priority",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Priority",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Priority",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Priority",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LoMid Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiMid Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Crossover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Separation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out Ceiling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Quantize",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dither",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shaping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SubMark",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowMark",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MidMark",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PrsncMark",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HighMark",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sub-Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low-Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid-Prsnc",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Prsnc-High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CEL VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CEL VU R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ATTN VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Quantize Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dither Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shaping Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release Type Popup",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

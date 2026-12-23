@@ -1,0 +1,223 @@
+{
+ "format": "AU",
+ "name": "CLA Bass (s)",
+ "shown": [
+  "Bass Color",
+  "Treble Color",
+  "Compress Color",
+  "Distortion Color",
+  "Sub Color",
+  "Pitch Color",
+  "Sensitivity",
+  "Bass",
+  "Treble",
+  "Compress",
+  "Sub",
+  "Distortion",
+  "Pitch",
+  "Output",
+  "Balance"
+ ],
+ "parameters": [
+  {
+   "title": "Bass Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distortion Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sub Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sub",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distortion",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distortion Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distortion Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Distortion Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sub Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input VU Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Clip Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Clip Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Clip Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Clip Right",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

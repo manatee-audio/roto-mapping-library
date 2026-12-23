@@ -1,0 +1,273 @@
+{
+ "format": "AU",
+ "name": "Bus EXCITER-104",
+ "shown": [
+  "Big Bass On/Off",
+  "Big Bass Drive",
+  "Big Bass Freq",
+  "Big Bass Mix",
+  "Big Bass Resonance",
+  "Big Bass Polarity",
+  "Big Bass Saturation",
+  "Big Bass Mono",
+  "Exciter On/Off",
+  "Exciter Harmonics",
+  "Exciter Freq",
+  "Exciter Mix",
+  "Exciter Resonance",
+  "Exciter Slope",
+  "Exciter Stereo Width",
+  "Wet Mix",
+  "Wet Only",
+  "Output Level",
+  "Output Lowshelf",
+  "Output Highshelf"
+ ],
+ "parameters": [
+  {
+   "title": "Select Preset Timeout",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Navigate through presets",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Navigate through filters",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Add/Remove selected filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select Multi Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clear Filters",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Active Filter Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Active Filter Category",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Browse Back",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SendValuesToMIDIController",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Previous Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Next Preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HW Controller Shift",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select KeylabMk2 Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oct Minus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oct Plus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saves the current preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Undo the last action",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Redo the last action",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareDisplayControl8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HardwareBackControl",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Big Bass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Big Bass Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Big Bass Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Big Bass Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Big Bass Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Big Bass Polarity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Big Bass Saturation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Big Bass Mono",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Exciter On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Exciter Harmonics",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Exciter Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Exciter Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Exciter Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Exciter Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Exciter Stereo Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet Only",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Lowshelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Highshelf",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "format": "AU",
+ "name": "JJP-Bass (s)",
+ "shown": [
+  "Type",
+  "Sensitivity",
+  "Input",
+  "Compress",
+  "Lows",
+  "Highs",
+  "Phase",
+  "Main",
+  "Main Mute",
+  "Edge",
+  "Edge Mute",
+  "Attack",
+  "Attack Mute",
+  "Width",
+  "Width Mute",
+  "Sub",
+  "Sub Mute",
+  "Presence",
+  "Presence Mute",
+  "Length",
+  "Length Mute",
+  "Master",
+  "Meter Switch"
+ ],
+ "parameters": [
+  {
+   "title": "Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lows",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highs",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Edge",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Edge Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sub",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sub Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Length",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Length Mute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Switch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Clip",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "format": "AU",
+ "name": "UAD Tonelux Tilt Live",
+ "shown": [
+  "Tilt",
+  "HP",
+  "LP",
+  "Boost Ceiling",
+  "Tilt EQ In",
+  "Tilt Shape",
+  "12dB per Oct",
+  "Polarity",
+  "Filter In",
+  "Mode"
+ ],
+ "parameters": [
+  {
+   "title": "Tilt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Boost Ceiling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tilt EQ In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tilt Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "12dB per Oct",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Polarity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "format": "AU",
+ "name": "kHs Frequency Shifter",
+ "shown": [
+  "Enabled",
+  "Shift"
+ ],
+ "parameters": [
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shift",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

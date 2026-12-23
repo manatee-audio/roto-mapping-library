@@ -1,0 +1,134 @@
+{
+ "format": "AU",
+ "name": "Absynth 5",
+ "shown": [
+  "Macro Control 1",
+  "Macro Control 2",
+  "Macro Control 3",
+  "Macro Control 4",
+  "Macro Control 5",
+  "Macro Control 6",
+  "Macro Control 7",
+  "Macro Control 8",
+  "Macro Control 9",
+  "Macro Control 10",
+  "Macro Control 11",
+  "Macro Control 12",
+  "Modwheel",
+  "Channel Volume",
+  "Pan LR",
+  "Pan FB",
+  "Attack",
+  "Decay",
+  "Sustain",
+  "Release",
+  "Volume"
+ ],
+ "parameters": [
+  {
+   "title": "Macro Control 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Macro Control 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Macro Control 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Macro Control 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Macro Control 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Macro Control 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Macro Control 7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Macro Control 8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Macro Control 9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Macro Control 10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Macro Control 11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Macro Control 12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modwheel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channel Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan LR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan FB",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Volume",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "format": "AU",
+ "name": "Ozone 11 Spectral Shaper",
+ "shown": [
+  "GAIN: Input L (Locked)",
+  "GAIN: Input L (Unlocked)",
+  "GAIN: Input R (Unlocked)",
+  "GAIN: Output L (Locked)",
+  "GAIN: Output L (Unlocked)",
+  "GAIN: Output R (Unlocked)",
+  "Global Bypass",
+  "SPSHPR: Bypass",
+  "SPSHPR: Stereo/Main Amount",
+  "SPSHPR: Stereo/Main Compression Mode",
+  "SPSHPR: Stereo/Main Attack",
+  "SPSHPR: Stereo/Main Release",
+  "SPSHPR: Stereo/Main Tone",
+  "SPSHPR: Stereo/Main Bypass",
+  "SPSHPR: Aux Amount",
+  "SPSHPR: Aux Compression Mode",
+  "SPSHPR: Aux Attack",
+  "SPSHPR: Aux Release",
+  "SPSHPR: Aux Tone",
+  "SPSHPR: Aux Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "GAIN: Input L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SPSHPR: Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SPSHPR: Stereo/Main Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SPSHPR: Stereo/Main Compression Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SPSHPR: Stereo/Main Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SPSHPR: Stereo/Main Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SPSHPR: Stereo/Main Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SPSHPR: Stereo/Main Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SPSHPR: Aux Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SPSHPR: Aux Compression Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SPSHPR: Aux Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SPSHPR: Aux Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SPSHPR: Aux Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SPSHPR: Aux Bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

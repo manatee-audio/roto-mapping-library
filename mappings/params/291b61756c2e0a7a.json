@@ -1,0 +1,86 @@
+{
+ "format": "AU",
+ "name": "UADx Empirical Labs FATSO Jr",
+ "shown": [
+  "Ch1Input",
+  "Ch1Comp",
+  "Ch1Warmth",
+  "Ch1Bypass",
+  "Ch1Output",
+  "Ch2Input",
+  "Ch2Comp",
+  "Ch2Warmth",
+  "Ch2Bypass",
+  "Ch2Output",
+  "CompLink",
+  "CtrlLink",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Ch1Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1Comp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1Warmth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Comp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Warmth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CompLink",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CtrlLink",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

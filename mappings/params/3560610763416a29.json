@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "ERA 6 De-Esser Pro",
+ "shown": [
+  "Focus",
+  "On/Off",
+  "Shaping",
+  "Output Gain",
+  "Processing",
+  "Input Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Focus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shaping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Processing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "RX 11 De-ess",
+ "shown": [
+  "Algorithm",
+  "Threshold",
+  "Cutoff freq",
+  "Spectral shaping",
+  "Spectral tilt",
+  "Speed",
+  "Absolute Mode",
+  "Output ess only",
+  "Global bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Algorithm",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cutoff freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectral shaping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Spectral tilt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Absolute Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output ess only",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

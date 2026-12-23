@@ -1,0 +1,314 @@
+{
+ "format": "AU",
+ "name": "SSL Native Channel Strip 2",
+ "shown": [
+  "Legacy Cut",
+  "EQ Type",
+  "Pan",
+  "EQ In",
+  "Legacy Solo",
+  "Dynamics Pre-EQ",
+  "Compressor Fast Attack",
+  "Gate Threshold",
+  "Width",
+  "High Pass Filter",
+  "Compressor Release",
+  "Compressor Mix",
+  "LF Type",
+  "LF Frequency",
+  "LF Gain",
+  "Compressor Ratio",
+  "Compressor Threshold",
+  "Gate Range",
+  "Gate Hold",
+  "Gate Release",
+  "Output Trim",
+  "LMF Q",
+  "Fader Level",
+  "HMF Freq",
+  "HMF Gain",
+  "LMF Frequency",
+  "LMF Gain",
+  "GroupSense",
+  "HF Type",
+  "HF Freq",
+  "HF Gain",
+  "External S/C",
+  "Gate Expander",
+  "Filters to S/C",
+  "Gate Attack",
+  "HMF Q",
+  "Low Pass Filter",
+  "S/C Listen",
+  "Legacy Solo Safe",
+  "Input Trim",
+  "Compressor Peak",
+  "Dynamics In",
+  "Bypass",
+  "Filters to Input",
+  "Polarity",
+  "EQ to S/C",
+  "Filters In",
+  "Compressor Auto Make-up",
+  "Compressor Auto Make-up Offset",
+  "Width Frequency",
+  "Width Mode"
+ ],
+ "parameters": [
+  {
+   "title": "Legacy Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Legacy Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics Pre-EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Fast Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Pass Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Fader Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GroupSense",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "External S/C",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Expander",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filters to S/C",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Pass Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "S/C Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Legacy Solo Safe",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Peak",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Filters to Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Polarity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ to S/C",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filters In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Auto Make-up",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Auto Make-up Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width Mode",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

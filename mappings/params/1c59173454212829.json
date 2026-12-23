@@ -1,0 +1,137 @@
+{
+ "format": "AU",
+ "name": "CLA MixDown (m)",
+ "shown": [
+  "Input",
+  "Bass",
+  "Bass On/Off",
+  "Treble",
+  "Treble On/Off",
+  "Glue",
+  "Glue Type",
+  "Glue On/Off",
+  "Drive",
+  "Drive On/Off",
+  "Output",
+  "Meter Selector",
+  "VU Calibration Left",
+  "VU Calibration Right"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Glue",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Glue Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Glue On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Selector",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Calibration Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Calibration Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input VU Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Display Meter Input/Ouput Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Display Meter Input/Ouput Righ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Display Meter Gr Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Display Meter Gr Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity Led",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

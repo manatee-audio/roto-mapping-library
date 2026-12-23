@@ -1,0 +1,188 @@
+{
+ "format": "AU",
+ "name": "SSL SubGen",
+ "shown": [
+  "Mix",
+  "Make-up Gain",
+  "Band 3 Frequency",
+  "Band 3 Width",
+  "Drive Mode",
+  "Band 4 Frequency",
+  "Band 1 Width",
+  "High Filter Cut-off",
+  "Low Filter In",
+  "Band 1 Gain",
+  "Output Gain",
+  "Band 2 Gain",
+  "Band 3 Gain",
+  "Band 4 Gain",
+  "Compress On",
+  "High Filter In",
+  "Band 4 Width",
+  "Low Filter Cut-off",
+  "Input Gain",
+  "Band 2 Width",
+  "Band 1 Frequency",
+  "Drive On",
+  "Compress Amount",
+  "Drive Amount",
+  "Band 2 Frequency",
+  "Bypass",
+  "Band 1 On",
+  "Band 2 On",
+  "Band 3 On",
+  "Band 4 On"
+ ],
+ "parameters": [
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Make-up Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Filter Cut-off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Filter In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Filter In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Filter Cut-off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Band 1 On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 On",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

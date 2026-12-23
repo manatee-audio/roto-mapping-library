@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "pureVerb",
+ "shown": [
+  "Mix",
+  "Mode",
+  "Size",
+  "Synthetic",
+  "Bypass On/Off",
+  "Learning On/Off",
+  "Profile"
+ ],
+ "parameters": [
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synthetic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Learning On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Profile",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

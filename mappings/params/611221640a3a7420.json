@@ -1,0 +1,263 @@
+{
+ "format": "AU",
+ "name": "CLA Unplugged (s)",
+ "shown": [
+  "Sensitivity",
+  "Balance",
+  "Bass",
+  "Bass Color",
+  "Treble",
+  "Treble Color",
+  "Compress",
+  "Compress Color",
+  "Reverb 1",
+  "Reverb 1 Color",
+  "PreDelay 1 On",
+  "PreDelay 1",
+  "Reverb 2",
+  "Reverb 2 Color",
+  "PreDelay 2 On",
+  "PreDelay 2",
+  "Delay",
+  "Delay Color",
+  "Output",
+  "Direct"
+ ],
+ "parameters": [
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb 1 Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreDelay 1 On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreDelay 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb 2 Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreDelay 2 On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PreDelay 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Direct",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity Led",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input VU Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Clip Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Clip Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VU Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Clip Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Clip Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb 1 Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb 1 Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb 1 Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb 2 Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb 2 Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb 2 Color 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Color 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Color 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Color 3",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

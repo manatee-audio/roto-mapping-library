@@ -1,0 +1,163 @@
+{
+ "format": "VST",
+ "name": "Temperance Lite",
+ "shown": [
+  "Output Gain",
+  "Temper",
+  "Temper Min Frequency",
+  "Temper Max Frequency",
+  "Modal Response",
+  "Mix",
+  "Predelay",
+  "Decay",
+  "Size",
+  "Lowcut Frequency",
+  "Highcut Frequency",
+  "Reference Frequency",
+  "Fine Tune",
+  "C Enable",
+  "C#/Db Enable",
+  "D Enable",
+  "D#/Eb Enable",
+  "E Enable",
+  "F Enable",
+  "F#/Gb Enable",
+  "G Enable",
+  "G#/Ab Enable",
+  "A Enable",
+  "A#/Bb Enable",
+  "B Enable"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Temper",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Temper Min Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Temper Max Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modal Response",
+   "stepCount": 2,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Predelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lowcut Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highcut Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reference Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Fine Tune",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "C Enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "C#/Db Enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "D Enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "D#/Eb Enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "E Enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "F Enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "F#/Gb Enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "G Enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "G#/Ab Enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "A Enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "A#/Bb Enable",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "B Enable",
+   "stepCount": 1,
+   "bypass": false
+  }
+ ]
+}

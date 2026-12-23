@@ -1,0 +1,226 @@
+{
+ "format": "AU",
+ "name": "Silk Vocal Live (m)",
+ "shown": [
+  "Curve Freeze",
+  "Output Trim",
+  "Precision",
+  "Speed",
+  "Low",
+  "Mid",
+  "High",
+  "Low Bypass",
+  "Mid Bypass",
+  "High Bypass",
+  "Mix",
+  "High Solo",
+  "Low Solo",
+  "Mid Solo",
+  "Mid Process High Limit",
+  "Mid Process Low Limit",
+  "Auto Make Up Gain",
+  "Delta/Diff",
+  "High Pass Filter",
+  "High Process - DeEsser/Shelf",
+  "Dynamics Bypass",
+  "Dynamics Threshold",
+  "Gate"
+ ],
+ "parameters": [
+  {
+   "title": "Curve Freeze",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Precision",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Process High Limit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Process Low Limit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Make Up Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delta/Diff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Pass Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Process - DeEsser/Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Slider Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Slider Graph Output Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Slider Graph Output Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Slider Graph Output High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Process High Limit Line",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid Process Low Limit Line",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Voice Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Voice Type Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Settings On Tab",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Settings Off Tab",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Process - DeEsser/Shelf H",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Process - DeEsser/Shelf H",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link Handle",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limit High Output Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limit High Output Graph Popup",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

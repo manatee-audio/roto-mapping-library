@@ -1,0 +1,140 @@
+{
+ "format": "AU",
+ "name": "Busboy",
+ "shown": [
+  "High shelf Frequency",
+  "High Shelf Gain",
+  "EQ Output",
+  "Low Shelf Frequency",
+  "Low Shelf Gain",
+  "HPF",
+  "LPF",
+  "Oversampling",
+  "Compress Threshold",
+  "Makeup",
+  "Compression On/Off",
+  "Compression Pre/Post",
+  "Compression Mix",
+  "Ratio",
+  "Compression Sidechain",
+  "Limiter Input",
+  "Limiter Release",
+  "Ceiling",
+  "Limiter On/Off",
+  "Output",
+  "Bypass",
+  "Input"
+ ],
+ "parameters": [
+  {
+   "title": "High shelf Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Shelf Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Shelf Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Shelf Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oversampling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compression On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compression Pre/Post",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compression Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compression Sidechain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limiter Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limiter Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ceiling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limiter On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "format": "AU",
+ "name": "MSED",
+ "shown": [
+  "Bypass",
+  "Mode",
+  "MidGain",
+  "SidGain",
+  "MidMute",
+  "SidMute",
+  "Mid180",
+  "Sid180",
+  "ChSwap",
+  "MidPan",
+  "SidePan"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MidGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SidGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MidMute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SidMute",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid180",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sid180",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ChSwap",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MidPan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SidePan",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "format": "AU",
+ "name": "UAD Chandler Limited Curve Bender",
+ "shown": [
+  "Link Channels",
+  "L High Pass",
+  "L Low Pass",
+  "L Bass Peak/Shelf",
+  "L Bass Frequency",
+  "L Bass Gain",
+  "L Bass Multiplier",
+  "L Presence 2 Frequency",
+  "L Presence 2 Gain",
+  "L Presence 2 Multiplier",
+  "L Presence 1 Frequency",
+  "L Presence 1 Gain",
+  "L Presence 1 Multiplier",
+  "L Treble Peak/Shelf",
+  "L Treble Frequency",
+  "L Treble Gain",
+  "L Treble Multiplier",
+  "Left/Mid In",
+  "L Output",
+  "R High Pass",
+  "R Low Pass",
+  "R Bass Peak/Shelf",
+  "R Bass Frequency",
+  "R Bass Gain",
+  "R Bass Multiplier",
+  "R Presence 2 Frequency",
+  "R Presence 2 Gain",
+  "R Presence 2 Multiplier",
+  "R Presence 1 Frequency",
+  "R Presence 1 Gain",
+  "R Presence 1 Multiplier",
+  "R Treble Peak/Shelf",
+  "R Treble Frequency",
+  "R Treble Gain",
+  "R Treble Multiplier",
+  "Right/Side In",
+  "R Output",
+  "Mid/Side Processing",
+  "Mode"
+ ],
+ "parameters": [
+  {
+   "title": "Link Channels",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L High Pass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Low Pass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Bass Peak/Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Bass Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Bass Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Bass Multiplier",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Presence 2 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Presence 2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Presence 2 Multiplier",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Presence 1 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Presence 1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Presence 1 Multiplier",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Treble Peak/Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Treble Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Treble Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Treble Multiplier",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Left/Mid In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R High Pass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Low Pass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Bass Peak/Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Bass Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Bass Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Bass Multiplier",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Presence 2 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Presence 2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Presence 2 Multiplier",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Presence 1 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Presence 1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Presence 1 Multiplier",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Treble Peak/Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Treble Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Treble Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Treble Multiplier",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Right/Side In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid/Side Processing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

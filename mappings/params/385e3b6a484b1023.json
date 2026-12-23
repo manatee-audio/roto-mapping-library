@@ -1,0 +1,289 @@
+{
+ "format": "AU",
+ "name": "Fluid Chords",
+ "shown": [
+  "Synth Param 1",
+  "Synth Param 2",
+  "Synth Param 3",
+  "Synth Param 4",
+  "Synth Param 5",
+  "Synth Param 6",
+  "Synth Param 7",
+  "Synth Param 8",
+  "Synth Param 9",
+  "Synth Param 10",
+  "Synth Param 11",
+  "Synth Param 12",
+  "Synth Param 13",
+  "Synth Param 14",
+  "Synth Param 15",
+  "Synth Param 16",
+  "Synth Param 17",
+  "Synth Param 18",
+  "Synth Param 19",
+  "Synth Param 20",
+  "Synth Param 21",
+  "Synth Param 22",
+  "Synth Param 23",
+  "Synth Param 24",
+  "Synth Param 25",
+  "Synth Param 26",
+  "Synth Param 27",
+  "Synth Param 28",
+  "Synth Param 29",
+  "Synth Param 30",
+  "Synth Param 31",
+  "Synth Param 32",
+  "Mode",
+  "Save State Change",
+  "Chord Trigger Velocity",
+  "MPE Bend Range",
+  "Pitch Bend",
+  "Glide Time",
+  "Chord Trigger 1",
+  "Chord Trigger 2",
+  "Chord Trigger 3",
+  "Chord Trigger 4",
+  "Chord Trigger 5",
+  "Chord Trigger 6",
+  "Chord Trigger 7",
+  "Chord Trigger 8"
+ ],
+ "parameters": [
+  {
+   "title": "Synth Param 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 18",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 19",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 21",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 22",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 23",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 24",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 25",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 26",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 27",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 28",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 29",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 30",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 31",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Synth Param 32",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Save State Change",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chord Trigger Velocity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MPE Bend Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Bend",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Glide Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chord Trigger 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chord Trigger 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chord Trigger 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chord Trigger 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chord Trigger 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chord Trigger 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chord Trigger 7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chord Trigger 8",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "format": "AU",
+ "name": "UAD Capitol Chambers",
+ "shown": [
+  "Chambers",
+  "Microphones",
+  "Position",
+  "Predelay",
+  "Decay",
+  "Filter",
+  "Bass",
+  "Mid",
+  "Treble",
+  "Mix",
+  "Wet Solo",
+  "Width",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Chambers",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Microphones",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Position",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Predelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

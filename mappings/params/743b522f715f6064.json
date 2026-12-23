@@ -1,0 +1,320 @@
+{
+ "format": "AU",
+ "name": "KClip3",
+ "shown": [
+  "mix",
+  "displayEnabled",
+  "multiInGain1",
+  "multiInGain2",
+  "multiInGain3",
+  "multiInGain4",
+  "multiGainLink1",
+  "multiGainLink2",
+  "multiGainLink3",
+  "multiGainLink4",
+  "delta",
+  "gainLink",
+  "masterPresetModified",
+  "multiSoftMode1",
+  "multiSoftMode2",
+  "multiSoftMode3",
+  "multiSoftMode4",
+  "multiSoften1",
+  "multiSoften2",
+  "multiSoften3",
+  "multiSoften4",
+  "clipGuard",
+  "threshold",
+  "multiBypass1",
+  "multiBypass2",
+  "multiBypass3",
+  "multiBypass4",
+  "ceiling",
+  "crossoverHigh",
+  "crossoverLow",
+  "crossoverMid",
+  "multiMix1",
+  "multiMix2",
+  "multiMix3",
+  "multiMix4",
+  "inGain",
+  "is4bands",
+  "outGain",
+  "midSide",
+  "multiSolo1",
+  "multiSolo2",
+  "multiSolo3",
+  "multiSolo4",
+  "soften",
+  "masterPresetLoaded",
+  "softMode",
+  "loudnessTarget",
+  "pluginEnabled",
+  "multiOutGain1",
+  "multiOutGain2",
+  "multiOutGain3",
+  "multiOutGain4"
+ ],
+ "parameters": [
+  {
+   "title": "mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "displayEnabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiInGain1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiInGain2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiInGain3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiInGain4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiGainLink1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiGainLink2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiGainLink3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiGainLink4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "delta",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "gainLink",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "masterPresetModified",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiSoftMode1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiSoftMode2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiSoftMode3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiSoftMode4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiSoften1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiSoften2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiSoften3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiSoften4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "clipGuard",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiBypass1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiBypass2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiBypass3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiBypass4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ceiling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "crossoverHigh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "crossoverLow",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "crossoverMid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiMix1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiMix2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiMix3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiMix4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "inGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "is4bands",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "outGain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "midSide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiSolo1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiSolo2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiSolo3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiSolo4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "soften",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "masterPresetLoaded",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "softMode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "loudnessTarget",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "pluginEnabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiOutGain1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiOutGain2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiOutGain3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "multiOutGain4",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

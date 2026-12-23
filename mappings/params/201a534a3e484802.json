@@ -1,0 +1,79 @@
+{
+ "format": "VST",
+ "name": "Waveform Compressor",
+ "shown": [
+  "High Pass",
+  "Threshold",
+  "Ratio",
+  "Knee",
+  "Attack",
+  "Release",
+  "Makeup",
+  "Digital/Opto",
+  "Bypass",
+  "Delta",
+  "Sidechain"
+ ],
+ "parameters": [
+  {
+   "title": "High Pass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Digital/Opto",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Delta",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

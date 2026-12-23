@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "ERA 6 Reverb Remover",
+ "shown": [
+  "Frequency focus",
+  "On/Off",
+  "Output Gain",
+  "Processing",
+  "Auto Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Frequency focus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Processing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

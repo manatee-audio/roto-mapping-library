@@ -1,0 +1,59 @@
+{
+ "format": "AU",
+ "name": "LoAir (m)",
+ "shown": [
+  "Align",
+  "Range",
+  "LoAir",
+  "Lo",
+  "Direct",
+  "Output"
+ ],
+ "parameters": [
+  {
+   "title": "Align",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LoAir",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Direct",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Clip",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

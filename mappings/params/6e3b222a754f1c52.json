@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "kHs Channel Mixer",
+ "shown": [
+  "L to L",
+  "R to L",
+  "L to R",
+  "R to R",
+  "Enabled"
+ ],
+ "parameters": [
+  {
+   "title": "L to L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R to L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L to R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R to R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

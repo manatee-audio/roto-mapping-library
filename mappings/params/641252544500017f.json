@@ -1,0 +1,140 @@
+{
+ "format": "AU",
+ "name": "UAD Manley Variable Mu",
+ "shown": [
+  "Dual Input",
+  "L Thresh",
+  "L Attack",
+  "L Recovery",
+  "L Output",
+  "L Comp/Lim",
+  "L HP SC Filt",
+  "L Bypass",
+  "R Thresh",
+  "R Attack",
+  "R Recovery",
+  "R Output",
+  "R Comp/Lim",
+  "R HP SC Filt",
+  "R Bypass",
+  "In Matrix",
+  "Out Matrix",
+  "SC Link",
+  "Ctrl Link",
+  "Mix",
+  "Headroom",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Dual Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Recovery",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Comp/Lim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L HP SC Filt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Recovery",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Comp/Lim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R HP SC Filt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "R Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In Matrix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out Matrix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ctrl Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Headroom",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

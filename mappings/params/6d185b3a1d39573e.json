@@ -1,0 +1,258 @@
+{
+ "format": "AU",
+ "name": "HalfTime",
+ "shown": [
+  "Power On",
+  "Loop Length",
+  "Mode",
+  "Fade In",
+  "Fade Out",
+  "Smooth Length",
+  "Split Low",
+  "Split High",
+  "Solo Band",
+  "Mix"
+ ],
+ "parameters": [
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loop Length",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Fade In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Fade Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Smooth Length",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Split Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Split High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Solo Band",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "X (Reserved)",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

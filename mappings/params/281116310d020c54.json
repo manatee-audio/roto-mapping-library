@@ -1,0 +1,80 @@
+{
+ "format": "AU",
+ "name": "VM VCC MixBuss",
+ "shown": [
+  "Bypass",
+  "Input",
+  "Output",
+  "IOLink",
+  "Console",
+  "Drive",
+  "NoiseReduction",
+  "GroupBypass",
+  "Group",
+  "IOGroup",
+  "Main Input Gain",
+  "Main Output Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IOLink",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Console",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "NoiseReduction",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GroupBypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Group",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IOGroup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

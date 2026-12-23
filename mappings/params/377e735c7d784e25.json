@@ -1,0 +1,56 @@
+{
+ "format": "AU",
+ "name": "UADx Brigade Chorus",
+ "shown": [
+  "Level",
+  "Chorus",
+  "Vib Depth",
+  "Vib Rate",
+  "Mod Select",
+  "Enable",
+  "Mode",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vib Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Vib Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod Select",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

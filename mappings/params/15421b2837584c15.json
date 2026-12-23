@@ -1,0 +1,92 @@
+{
+ "format": "AU",
+ "name": "Ozone 11 Vintage Tape",
+ "shown": [
+  "GAIN: Input L (Locked)",
+  "GAIN: Input L (Unlocked)",
+  "GAIN: Input R (Unlocked)",
+  "GAIN: Output L (Locked)",
+  "GAIN: Output L (Unlocked)",
+  "GAIN: Output R (Unlocked)",
+  "Global Bypass",
+  "VTAPE: Bypass",
+  "VTAPE: Input Drive",
+  "VTAPE: Bias",
+  "VTAPE: Speed",
+  "VTAPE: Harmonics",
+  "VTAPE: Low Emphasis",
+  "VTAPE: High Emphasis"
+ ],
+ "parameters": [
+  {
+   "title": "GAIN: Input L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VTAPE: Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VTAPE: Input Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VTAPE: Bias",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VTAPE: Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VTAPE: Harmonics",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VTAPE: Low Emphasis",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VTAPE: High Emphasis",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "format": "AU",
+ "name": "SSL autoDYN",
+ "shown": [
+  "Comp Fast Attack",
+  "Gate Thresh",
+  "Comp Release",
+  "Comp Mix",
+  "Comp Ratio",
+  "Comp Thresh",
+  "Gate Range",
+  "Gate Release",
+  "Output Gain",
+  "Plot Comp GR",
+  "Audition",
+  "Gate Exp",
+  "Gate Fast Attack",
+  "Auto",
+  "Input Gain",
+  "Dynamics In",
+  "Ext S/C",
+  "Bypass",
+  "Plot Gate GR"
+ ],
+ "parameters": [
+  {
+   "title": "Learn",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Fast Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Style",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plot Comp GR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Set",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Audition",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Exp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Profile",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Fast Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dynamics In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ext S/C",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Plot Gate GR",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

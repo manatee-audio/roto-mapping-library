@@ -1,0 +1,62 @@
+{
+ "format": "AU",
+ "name": "SSL Native X-Saturator v6",
+ "shown": [
+  "Dry/Wet Mix",
+  "Depth",
+  "Drive",
+  "Input Gain",
+  "Shape",
+  "Bypass",
+  "+6dB Headroom",
+  "Output Gain",
+  "Harmonics"
+ ],
+ "parameters": [
+  {
+   "title": "Dry/Wet Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "+6dB Headroom",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harmonics",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

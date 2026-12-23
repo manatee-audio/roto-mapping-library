@@ -1,0 +1,164 @@
+{
+ "format": "AU",
+ "name": "Phaser-DDL",
+ "shown": [
+  "Input Gain",
+  "Output Gain",
+  "Sample Rate",
+  "LFO Phase",
+  "LFO S&H Rate",
+  "LFO Rate",
+  "LFO Width",
+  "LFO Center",
+  "Feedback",
+  "Notch Depth",
+  "Delay Left Time",
+  "Delay Right Time",
+  "Delay Feedback",
+  "Dry / Wet",
+  "State",
+  "Delay Left Sync",
+  "Delay Right Sync",
+  "LFO S&H Sync",
+  "LFO Rate Sync",
+  "Soft Clip",
+  "Delay Left Time",
+  "Delay Right Time",
+  "LFO Rate",
+  "LFO S&H Rate",
+  "LFO S&H Phase Offset",
+  "LFO Phase Offset"
+ ],
+ "parameters": [
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sample Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO S&H Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Center",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Notch Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Left Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Right Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry / Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "State",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Left Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Right Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO S&H Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Rate Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Soft Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Left Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Right Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO S&H Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO S&H Phase Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Phase Offset",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

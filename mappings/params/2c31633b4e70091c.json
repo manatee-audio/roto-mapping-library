@@ -1,0 +1,141 @@
+{
+ "format": "AU",
+ "name": "C1 gate (s)",
+ "shown": [
+  "Gate/Expander",
+  "Hold",
+  "Attack",
+  "Release",
+  "Floor",
+  "Gate Open",
+  "Gate Close",
+  "Output Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Gate/Expander",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Floor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Open",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Close",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Exp PEAK",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Exp Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IO Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Exp Close Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Exp Open Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Exp Open Slider",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Exp Close Slider",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ExpSliderMaster",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

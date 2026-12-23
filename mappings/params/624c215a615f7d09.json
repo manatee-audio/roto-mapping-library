@@ -1,0 +1,128 @@
+{
+ "format": "AU",
+ "name": "UNVEIL",
+ "shown": [
+  "Bypass",
+  "Focus",
+  "t/f Localization",
+  "t[refract]",
+  "t[adapt]",
+  "Presence",
+  "Transient Threshold",
+  "Transient Solo",
+  "Focus @ 100Hz",
+  "Focus @ 200Hz",
+  "Focus @ 400Hz",
+  "Focus @ 750Hz",
+  "Focus @ 1000Hz",
+  "Focus @ 2500Hz",
+  "Focus @ 3500Hz",
+  "Focus @ 5500Hz",
+  "Focus @ 9500Hz",
+  "Focus @ 14000Hz",
+  "I/O Difference",
+  "Output Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Focus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "t/f Localization",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "t[refract]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "t[adapt]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Transient Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Focus @ 100Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Focus @ 200Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Focus @ 400Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Focus @ 750Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Focus @ 1000Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Focus @ 2500Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Focus @ 3500Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Focus @ 5500Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Focus @ 9500Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Focus @ 14000Hz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "I/O Difference",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

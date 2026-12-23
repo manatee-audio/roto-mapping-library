@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "Virtual Tape Machines",
+ "shown": [
+  "Tape Type",
+  "Bias",
+  "Input Gain",
+  "Output Gain",
+  "Machine Type",
+  "Speed",
+  "Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Tape Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bias",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Machine Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "format": "VST",
+ "name": "AL-1",
+ "shown": [
+  "Input",
+  "Output",
+  "Ceiling",
+  "Engine",
+  "Mode",
+  "Envelope",
+  "Attack",
+  "Release",
+  "Window",
+  "Timing",
+  "Voicing",
+  "Detector",
+  "Response",
+  "Recovery",
+  "Bias",
+  "Factor",
+  "Link",
+  "Link Threshold",
+  "Link Max",
+  "Link Min",
+  "Link Slope",
+  "Optimize",
+  "Makeup",
+  "Optimizer Threshold",
+  "Lift",
+  "Unity",
+  "TP",
+  "Ext. SC",
+  "Bypass",
+  "OS",
+  "Reference"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ceiling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Engine",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 2,
+   "bypass": false
+  },
+  {
+   "title": "Envelope",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Window",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Timing",
+   "stepCount": 11,
+   "bypass": false
+  },
+  {
+   "title": "Voicing",
+   "stepCount": 2,
+   "bypass": false
+  },
+  {
+   "title": "Detector",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Response",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Recovery",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bias",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Factor",
+   "stepCount": 3,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Link Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link Max",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link Min",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Optimize",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Makeup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Optimizer Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lift",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Unity",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "TP",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Ext. SC",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "OS",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Reference",
+   "stepCount": 18,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

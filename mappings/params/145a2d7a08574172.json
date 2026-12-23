@@ -1,0 +1,146 @@
+{
+ "format": "AU",
+ "name": "UAD Empirical Labs FATSO Sr",
+ "shown": [
+  "Ch1Input",
+  "Ch1Comp",
+  "Ch1Warmth",
+  "Ch1Bypass",
+  "Ch1Output",
+  "Ch1Thresh",
+  "Ch1Filter",
+  "Ch1Attack",
+  "Ch1Release",
+  "Ch1TrannyLvl",
+  "Ch2Input",
+  "Ch2Comp",
+  "Ch2Warmth",
+  "Ch2Bypass",
+  "Ch2Output",
+  "Ch2Thresh",
+  "Ch2Filter",
+  "Ch2Attack",
+  "Ch2Release",
+  "Ch2TrannyLvl",
+  "CompLink",
+  "CtrlLink",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Ch1Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1Comp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1Warmth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch1TrannyLvl",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Comp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Warmth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ch2TrannyLvl",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CompLink",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CtrlLink",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

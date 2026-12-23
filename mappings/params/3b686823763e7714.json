@@ -1,0 +1,43 @@
+{
+ "format": "VST",
+ "name": "Air Mover",
+ "shown": [
+  "INPUT VOLUME",
+  "OUTPUT VOLUME",
+  "MOVE",
+  "AIR",
+  "MODE"
+ ],
+ "parameters": [
+  {
+   "title": "INPUT VOLUME",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUTPUT VOLUME",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MOVE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AIR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MODE",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "format": "AU",
+ "name": "UAD C-Suite C-Axe",
+ "shown": [
+  "Hum Frequency",
+  "Learn Mode",
+  "Atten",
+  "Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Hum Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Learn Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Atten",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  }
+ ]
+}

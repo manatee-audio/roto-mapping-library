@@ -1,0 +1,170 @@
+{
+ "format": "AU",
+ "name": "COFFEEEQ x64",
+ "shown": [
+  "LF Gain",
+  "LMF Gain",
+  "HMF Gain",
+  "HF Gain",
+  "Input Trim",
+  "Output",
+  "HP Freq",
+  "LP Freq",
+  "reserved",
+  "reserved",
+  "Pre Sel",
+  "LF Model",
+  "LF Freq",
+  "LMF Model",
+  "LMF Freq",
+  "HMF Model",
+  "HMF Freq",
+  "HF Model",
+  "HF Freq",
+  "Encoding Sel",
+  "Preamps",
+  "HP On/Off",
+  "LP On/Off",
+  "LF On/Off",
+  "LMF On/Off",
+  "HMF On/Off",
+  "HF On/Off"
+ ],
+ "parameters": [
+  {
+   "title": "LF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre Sel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Model",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Model",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Model",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Model",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Encoding Sel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Preamps",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LP On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF On/Off",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

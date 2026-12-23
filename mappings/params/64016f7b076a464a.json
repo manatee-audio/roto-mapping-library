@@ -1,0 +1,50 @@
+{
+ "format": "AU",
+ "name": "WideFire",
+ "shown": [
+  "Input drive",
+  "Harmonics level",
+  "Output",
+  "HP",
+  "Listen",
+  "OS",
+  "Side only"
+ ],
+ "parameters": [
+  {
+   "title": "Input drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harmonics level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Side only",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

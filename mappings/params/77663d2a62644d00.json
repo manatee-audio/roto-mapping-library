@@ -1,0 +1,68 @@
+{
+ "format": "AU",
+ "name": "RX 11 De-clip",
+ "shown": [
+  "Clipping threshold",
+  "Makeup gain",
+  "Quality",
+  "Post-limiter",
+  "Input Gain",
+  "Output Gain",
+  "Global bypass",
+  "Positive threshold",
+  "Negative threshold",
+  "Enable Asymmetric"
+ ],
+ "parameters": [
+  {
+   "title": "Clipping threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Quality",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Post-limiter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Positive threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Negative threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enable Asymmetric",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

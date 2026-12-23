@@ -1,0 +1,116 @@
+{
+ "format": "AU",
+ "name": "UADx Galaxy Tape Echo",
+ "shown": [
+  "Echo Pan",
+  "Rev Pan",
+  "Input Vol",
+  "Input Send",
+  "Head Sel",
+  "Bass",
+  "Treble",
+  "Rev Vol",
+  "Sync",
+  "Echo Rate ms",
+  "Echo Rate Note",
+  "Feedback",
+  "Echo Vol",
+  "Loop Age",
+  "Loop Splice",
+  "Wet Solo",
+  "Output Vol",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Echo Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rev Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Send",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Head Sel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rev Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Rate ms",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Rate Note",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loop Age",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Loop Splice",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

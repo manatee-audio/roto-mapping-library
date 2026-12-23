@@ -1,0 +1,122 @@
+{
+ "format": "AU",
+ "name": "Replika",
+ "shown": [
+  "Time Mode",
+  "Delay Time",
+  "Mix",
+  "Feedback",
+  "Stereo Mode",
+  "-",
+  "In",
+  "Out",
+  "Mode",
+  "Saturation",
+  "LoCut",
+  "HiCut",
+  "Modulation",
+  "-",
+  "-",
+  "-",
+  "-",
+  "-",
+  "-"
+ ],
+ "parameters": [
+  {
+   "title": "Time Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LoCut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HiCut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Modulation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "-",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "format": "AU",
+ "name": "IR-L full (s)",
+ "shown": [
+  "Wet-Dry",
+  "Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Wet-Dry",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Predelay Direct",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time Text Knob",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Conv Len",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time Response",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Direct Mix On Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Scroll X",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Scroll X arrow L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Scroll X arrow R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Display Latency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Display Convolution Original",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Display Convolution Current",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Display RT60 Original",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Display RT60 Current",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Display Channels Original",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Display Size Original",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Display Size Current",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Display Distance Original",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Display Distance Current",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Display RT60",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry Latency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CPU Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Zoom plus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Zoom minus",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reset Zoom",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ruler",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Channels Current",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IR Description Window",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Scroll IR Description Window",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Scroll Y IR Description Window",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Scroll Y IR Description Window",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Conv Start",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

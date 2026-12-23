@@ -1,0 +1,122 @@
+{
+ "format": "AU",
+ "name": "SUNRAYCOMPZL x64",
+ "shown": [
+  "SHMOD",
+  "HPF",
+  "Attack",
+  "Threshold",
+  "Reserved",
+  "Release",
+  "Ratio",
+  "Reserved",
+  "reserved",
+  "reserved",
+  "Dry/Wet",
+  "Pow",
+  "Attack Hold",
+  "Mid/Side",
+  "Stereo Link",
+  "Release Hold",
+  "Morph",
+  "Input",
+  "Output"
+ ],
+ "parameters": [
+  {
+   "title": "SHMOD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "reserved",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pow",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid/Side",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Morph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

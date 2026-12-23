@@ -1,0 +1,86 @@
+{
+ "format": "AU",
+ "name": "MetaPitch",
+ "shown": [
+  "Mode",
+  "Pitch",
+  "Formant",
+  "Note",
+  "Drive",
+  "Widener",
+  "HighPass",
+  "LowPass",
+  "Mix",
+  "Output Gain",
+  "Low Latency",
+  "Bypass",
+  "Group"
+ ],
+ "parameters": [
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Formant",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Note",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Widener",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HighPass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LowPass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Latency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Group",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

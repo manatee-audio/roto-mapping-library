@@ -1,0 +1,194 @@
+{
+ "format": "AU",
+ "name": "One",
+ "shown": [
+  "Wave Form",
+  "Pitch",
+  "Pulse Width",
+  "Pulse Width Mod",
+  "Scale",
+  "Cutoff",
+  "Peak",
+  "Attack",
+  "Decay",
+  "Sustain",
+  "Release",
+  "Hold",
+  "MG Wave Form",
+  "MG Type",
+  "MG Frequency",
+  "Oscillator MG",
+  "Oscillator EG",
+  "Oscillator EG Type",
+  "Filter MG",
+  "Filter EG",
+  "Filter EG Type",
+  "Portamento",
+  "Noise",
+  "NoiseType",
+  "Volume",
+  "Filter Kbd Track",
+  "Filter Velocity",
+  "Polyphony",
+  "Sync Mode",
+  "Sync Type",
+  "Velocity Sensitivity"
+ ],
+ "parameters": [
+  {
+   "title": "Wave Form",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pulse Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pulse Width Mod",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Scale",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Peak",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MG Wave Form",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MG Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MG Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oscillator MG",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oscillator EG",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Oscillator EG Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter MG",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter EG",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter EG Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Portamento",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "NoiseType",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Kbd Track",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Velocity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Polyphony",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Velocity Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

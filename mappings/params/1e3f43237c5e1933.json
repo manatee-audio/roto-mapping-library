@@ -1,0 +1,48 @@
+{
+ "format": "VST",
+ "name": "Transient Master",
+ "shown": [
+  "Attack",
+  "Sustain",
+  "Gain",
+  "Limit",
+  "Smooth"
+ ],
+ "parameters": [
+  {
+   "title": "Default",
+   "stepCount": 128,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limit",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Smooth",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

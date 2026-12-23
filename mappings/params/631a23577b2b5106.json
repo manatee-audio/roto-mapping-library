@@ -1,0 +1,104 @@
+{
+ "format": "AU",
+ "name": "VM FG-A",
+ "shown": [
+  "Bypass",
+  "HF Frequency",
+  "HF Gain",
+  "HF Shelf",
+  "MF2 Frequency",
+  "MF2 Gain",
+  "MF1 Frequency",
+  "MF1 Gain",
+  "LF Frequency",
+  "LF Gain",
+  "LF Shelf",
+  "Filter",
+  "Opamp",
+  "Output Gain",
+  "Main Input Gain",
+  "Main Output Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "HF Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF2 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF2 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF1 Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MF1 Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Opamp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Main Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

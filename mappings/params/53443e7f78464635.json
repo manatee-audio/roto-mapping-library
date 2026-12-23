@@ -1,0 +1,77 @@
+{
+ "format": "AU",
+ "name": "L1 limiter (s)",
+ "shown": [
+  "Release",
+  "Ceiling",
+  "Threshold",
+  "Auto Release"
+ ],
+ "parameters": [
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ceiling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In VU R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attenuation VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Update Modern Classic Skin",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

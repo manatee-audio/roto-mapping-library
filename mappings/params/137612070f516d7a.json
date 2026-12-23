@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "Air Mover",
+ "shown": [
+  "AIR",
+  "MODE",
+  "MOVE",
+  "OUTPUT VOLUME",
+  "INPUT VOLUME"
+ ],
+ "parameters": [
+  {
+   "title": "AIR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MODE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MOVE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "OUTPUT VOLUME",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "INPUT VOLUME",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

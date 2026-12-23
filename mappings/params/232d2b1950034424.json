@@ -1,0 +1,25 @@
+{
+ "format": "AU",
+ "name": "REFERENCE",
+ "shown": [
+  "Reference Track",
+  "Original/Reference"
+ ],
+ "parameters": [
+  {
+   "title": "Empty",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reference Track",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Original/Reference",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

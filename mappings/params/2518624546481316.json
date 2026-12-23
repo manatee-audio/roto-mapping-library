@@ -1,0 +1,115 @@
+{
+ "format": "AU",
+ "name": "Simplon",
+ "shown": [
+  "Filter Routing",
+  "Input Level",
+  "Output Level",
+  "Effect Mix",
+  "Receive Midi",
+  "Filter 1 Freq",
+  "Filter 1 Peak",
+  "Filter 1 Characteristic",
+  "Filter 1 Response",
+  "Filter 1 Slope",
+  "Filter 1 Enabled",
+  "Filter 2 Freq",
+  "Filter 2 Peak",
+  "Filter 2 Characteristic",
+  "Filter 2 Response",
+  "Filter 2 Slope",
+  "Filter 2 Enabled"
+ ],
+ "parameters": [
+  {
+   "title": "Filter Routing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Effect Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Receive Midi",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Correct Gain Behavior",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter 1 Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter 1 Peak",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter 1 Characteristic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter 1 Response",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter 1 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter 1 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter 2 Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter 2 Peak",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter 2 Characteristic",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter 2 Response",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter 2 Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter 2 Enabled",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

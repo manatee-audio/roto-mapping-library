@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "Faturator",
+ "shown": [
+  "Drive",
+  "Fuzz",
+  "Width",
+  "Color",
+  "Mix",
+  "Enabled"
+ ],
+ "parameters": [
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Fuzz",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "format": "AU",
+ "name": "UAD Tube-Tech CL 1B mk II",
+ "shown": [
+  "Output Volume",
+  "Ratio",
+  "Threshold",
+  "Meter",
+  "Attack",
+  "Release",
+  "Select Attack Release",
+  "Sidechain",
+  "Sidechain Low Cut",
+  "Parallel Compression",
+  "In",
+  "Mode"
+ ],
+ "parameters": [
+  {
+   "title": "Output Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select Attack Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Parallel Compression",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mode",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

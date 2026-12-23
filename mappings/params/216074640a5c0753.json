@@ -1,0 +1,170 @@
+{
+ "format": "AU",
+ "name": "SPL Vitalizer MK3-T",
+ "shown": [
+  "Bank",
+  "Power",
+  "Stereo Expander",
+  "Processing Model",
+  "Bass Split Mode",
+  "Headroom",
+  "Mono Maker",
+  "TMT Channel",
+  "TMT Stereo Mode",
+  "Auto Bypass",
+  "Auto Bypass Interval",
+  "Active",
+  "Drive",
+  "Output Gain",
+  "Bass Sound",
+  "Bass Sound Soft",
+  "Bass Sound Tight",
+  "Bass Compression",
+  "Mid-Hi Tune",
+  "Process",
+  "Intensity",
+  "LC-EQ"
+ ],
+ "parameters": [
+  {
+   "title": "Bank",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Expander",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Processing Model",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Split Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Headroom",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mono Maker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TMT Channel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TMT Stereo Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Bypass Interval",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Active",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Sound",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Sound Soft",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Sound Tight",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass Compression",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid-Hi Tune",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Process",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Intensity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LC-EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Meter L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Meter R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Meter L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Meter R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Balance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter Correlation",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

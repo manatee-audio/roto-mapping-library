@@ -1,0 +1,139 @@
+{
+ "format": "AU",
+ "name": "Harrison Stunning Phaser",
+ "shown": [
+  "BPM",
+  "Mix",
+  "LFO Phase",
+  "Beat Division",
+  "Filter Regeneration",
+  "LFO Step 1",
+  "LFO Step 2",
+  "LFO Step 3",
+  "LFO Step 4",
+  "LFO Step 5",
+  "LFO Step 6",
+  "LFO Step 7",
+  "LFO Step 8",
+  "Sync Mode",
+  "LFO Bias",
+  "LFO Mode",
+  "Bypass",
+  "Filter Sweep Range",
+  "Filter Sweep Base Frequency",
+  "LFO Stereo Offset",
+  "Filter Mode"
+ ],
+ "parameters": [
+  {
+   "title": "BPM",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Momentary Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Beat Division",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Regeneration",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Step 8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Bias",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Filter Sweep Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Sweep Base Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Stereo Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Mode",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "format": "AU",
+ "name": "RX 11 Breath Control",
+ "shown": [
+  "Algorithm",
+  "Gain",
+  "Sensitivity",
+  "Global bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Algorithm",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

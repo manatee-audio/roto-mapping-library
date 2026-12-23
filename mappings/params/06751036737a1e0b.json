@@ -1,0 +1,38 @@
+{
+ "format": "AU",
+ "name": "ERA 6 Noise Remover Pro",
+ "shown": [
+  "On/Off",
+  "Output Gain",
+  "Processing",
+  "Hum/Buzz Control",
+  "Input Gain"
+ ],
+ "parameters": [
+  {
+   "title": "On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Processing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Hum/Buzz Control",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

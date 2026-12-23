@@ -1,0 +1,84 @@
+{
+ "format": "AU",
+ "name": "Harrison MPC Spectral Compressor",
+ "shown": [
+  "Bypass",
+  "Knee",
+  "Output Trim",
+  "Band 1 Depth",
+  "Band 2 Depth",
+  "Band 3 Depth",
+  "Band 4 Depth",
+  "Band 5 Depth",
+  "Band 6 Depth",
+  "Threshold",
+  "Range"
+ ],
+ "parameters": [
+  {
+   "title": "Momentary Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Range",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

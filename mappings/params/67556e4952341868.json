@@ -1,0 +1,146 @@
+{
+ "format": "AU",
+ "name": "SSL PlateVerb",
+ "shown": [
+  "Mix",
+  "Kill",
+  "Size",
+  "Time",
+  "Ducking Threshold",
+  "Ducking Release",
+  "Ducking Ext S/C",
+  "High Damping",
+  "Output Gain",
+  "Pre-Delay",
+  "Ducking Attack",
+  "Density",
+  "Early/Late",
+  "Low Damping",
+  "Ducking",
+  "Input Gain",
+  "Bypass",
+  "Colour",
+  "Freeze",
+  "Time Sync",
+  "Pre-Delay Division",
+  "Time Division",
+  "Pre-Delay Sync"
+ ],
+ "parameters": [
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Kill",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducking Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducking Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducking Ext S/C",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Damping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre-Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducking Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Density",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Early/Late",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Damping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducking",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Colour",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freeze",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre-Delay Division",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time Division",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre-Delay Sync",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

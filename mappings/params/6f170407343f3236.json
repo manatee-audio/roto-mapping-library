@@ -1,0 +1,128 @@
+{
+ "format": "AU",
+ "name": "Ozone 11 Maximizer",
+ "shown": [
+  "GAIN: Input L (Locked)",
+  "GAIN: Input L (Unlocked)",
+  "GAIN: Input R (Unlocked)",
+  "GAIN: Output L (Locked)",
+  "GAIN: Output L (Unlocked)",
+  "GAIN: Output R (Unlocked)",
+  "Global Bypass",
+  "MAX: Bypass",
+  "MAX: Input Gain",
+  "MAX: Output Level",
+  "MAX: Link Input Gain and Output Level",
+  "MAX: Character",
+  "MAX: Upward Compression Amt",
+  "MAX: Soft Clip On/Off",
+  "MAX: Soft Clip Mix",
+  "MAX: Soft Clip Mode",
+  "MAX: Transient Shaping Amt",
+  "MAX: Stereo Ind. Sustain Amt",
+  "MAX: Stereo Ind. Transient Amt",
+  "MAX: Link Stereo Amounts"
+ ],
+ "parameters": [
+  {
+   "title": "GAIN: Input L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Input R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Locked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output L (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GAIN: Output R (Unlocked)",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MAX: Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MAX: Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MAX: Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MAX: Link Input Gain and Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MAX: Character",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MAX: Upward Compression Amt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MAX: Soft Clip On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MAX: Soft Clip Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MAX: Soft Clip Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MAX: Transient Shaping Amt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MAX: Stereo Ind. Sustain Amt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MAX: Stereo Ind. Transient Amt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MAX: Link Stereo Amounts",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

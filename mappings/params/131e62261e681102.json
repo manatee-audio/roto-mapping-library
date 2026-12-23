@@ -1,0 +1,134 @@
+{
+ "format": "AU",
+ "name": "SSL Native X-Echo",
+ "shown": [
+  "Mix",
+  "Bass",
+  "Kill",
+  "Tap 4 Enable",
+  "Width",
+  "Treble",
+  "Tap 2 Enable",
+  "Wow & Flutter",
+  "Master Bypass",
+  "Output Gain",
+  "De-Esser",
+  "Diffusion",
+  "Tap 3 Enable",
+  "Delay Time",
+  "Input Gain",
+  "Note Snap",
+  "Tap 1 Enable",
+  "Saturation",
+  "Ping Pong",
+  "Feedback",
+  "Freeze"
+ ],
+ "parameters": [
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Kill",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 4 Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 2 Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wow & Flutter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Diffusion",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 3 Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Note Snap",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tap 1 Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Saturation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ping Pong",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freeze",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

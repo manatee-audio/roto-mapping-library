@@ -1,0 +1,326 @@
+{
+ "format": "AU",
+ "name": "Cymatics Quake",
+ "shown": [
+  "Width - Mode",
+  "Width - Tone",
+  "Width - Width",
+  "Envelope - Volume - Attack - Curve",
+  "Filter - Type",
+  "Envelope - Volume - Sustain",
+  "Envelope - Filter - Velocity",
+  "Noise - Amount",
+  "Drive",
+  "Gain",
+  "Envelope - Pitch - Attack - Curve",
+  "Envelope - Pitch - Sustain",
+  "Envelope - Filter - Sustain",
+  "Envelope - Filter - Decay",
+  "Envelope - Volume - Decay",
+  "Envelope - Pitch - Decay",
+  "Envelope - Pitch - Hold",
+  "Noise - Width",
+  "Noise - Frequency",
+  "Envelope - Volume - Release",
+  "Sample - In",
+  "Envelope - Filter - Attack - Curve",
+  "Envelope - Pitch - Decay - Curve",
+  "Envelope Shape",
+  "Filter - Resonance",
+  "Sample - Out",
+  "Envelope - Volume - Decay - Curve",
+  "Envelope - Pitch - Release",
+  "Envelope - Filter - Release",
+  "Filter - Cutoff",
+  "Envelope - Filter - Hold",
+  "Envelope - Volume - Hold",
+  "Envelope - Filter - Amount",
+  "Sample - Glide",
+  "Envelope - Filter - Attack",
+  "Sample - Pitch",
+  "Sample - Start",
+  "Sample - Fine",
+  "Sample - Loop",
+  "Envelope - Pitch - Release - Curve",
+  "Envelope - Pitch - Velocity",
+  "Sample - Length",
+  "Envelope - Volume - Velocity",
+  "Filter - Keytrack",
+  "Envelope - Volume - Release - Curve",
+  "Envelope - Filter - Release - Curve",
+  "Envelope - Filter - Decay - Curve",
+  "Envelope - Volume - Amount",
+  "Envelope - Volume - Attack",
+  "Envelope - Pitch - Amount",
+  "Envelope - Pitch - Attack",
+  "Metal",
+  "Push"
+ ],
+ "parameters": [
+  {
+   "title": "Width - Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width - Tone",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Width - Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Volume - Attack - Curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter - Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Volume - Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Filter - Velocity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise - Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Pitch - Attack - Curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Pitch - Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Filter - Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Filter - Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Volume - Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Pitch - Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Pitch - Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise - Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise - Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Volume - Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sample - In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Filter - Attack - Curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Pitch - Decay - Curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter - Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sample - Out",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Volume - Decay - Curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Pitch - Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Filter - Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter - Cutoff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Filter - Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Volume - Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Filter - Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sample - Glide",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Filter - Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sample - Pitch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sample - Start",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sample - Fine",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sample - Loop",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Pitch - Release - Curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Pitch - Velocity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sample - Length",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Volume - Velocity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter - Keytrack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Volume - Release - Curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Filter - Release - Curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Filter - Decay - Curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Volume - Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Volume - Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Pitch - Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Envelope - Pitch - Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Metal",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Push",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

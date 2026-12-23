@@ -1,0 +1,90 @@
+{
+ "format": "AU",
+ "name": "L3 UltraMaximizer (m)",
+ "shown": [
+  "Release",
+  "Out Ceiling",
+  "Threshold",
+  "Quantize",
+  "Dither",
+  "Shaping",
+  "Profile"
+ ],
+ "parameters": [
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out Ceiling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Quantize",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dither",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shaping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Profile",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CEL VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "ATTN VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Quantize Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dither Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shaping Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Profile Popup",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

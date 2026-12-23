@@ -1,0 +1,49 @@
+{
+ "format": "VST",
+ "name": "KNOCK Clipper",
+ "shown": [
+  "Quality",
+  "Input Gain",
+  "Output Gain",
+  "Clip",
+  "Clip Curve",
+  "Clip Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Quality",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Curve",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Bypass",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

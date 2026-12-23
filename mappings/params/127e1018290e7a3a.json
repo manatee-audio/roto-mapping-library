@@ -1,0 +1,374 @@
+{
+ "format": "AU",
+ "name": "UADx PolyMAX Synth",
+ "shown": [
+  "Master Volume",
+  "Mod Wheel",
+  "Glide Rate",
+  "Tuning",
+  "Unison",
+  "Amp Env Attack",
+  "Amp Env Decay",
+  "Amp Env Sustain",
+  "Amp Env Release",
+  "Amp Env Velocity",
+  "Filter Env Attack",
+  "Filter Env Decay",
+  "Filter Env Sustain",
+  "Filter Env Release",
+  "Filter Env Velocity",
+  "Filter LFO Amt",
+  "Pitch Mod",
+  "LFO Rate",
+  "Osc 2 Coarse Tune",
+  "Osc 2 Fine Tune",
+  "Osc 2 Shape",
+  "Osc 2 Sync",
+  "Osc 1 Coarse Tune",
+  "Osc 1 Fine Tune",
+  "Osc 1 Shape",
+  "Osc 1 FM Amount",
+  "Osc 1 Volume",
+  "Osc 2 Volume",
+  "Noise Volume",
+  "Filter Cutoff Freq",
+  "Filter Resonance",
+  "Filter Env Amt",
+  "Filter Mode",
+  "Filter Slope",
+  "Filter Key Follow",
+  "Mod FX Enable",
+  "Mod FX Rate",
+  "Mod FX Depth",
+  "Space FX Amount",
+  "Space FX Param1",
+  "Space FX Param2"
+ ],
+ "parameters": [
+  {
+   "title": "Polyphony",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Note Trigger Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod Wheel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Arp Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Arp Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Arp Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Arp Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Glide Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Bend Range",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tuning",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Unison",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amp Env Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amp Env Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amp Env Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amp Env Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Amp Env Velocity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Env Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Env Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Env Sustain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Env Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Env Velocity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter LFO Amt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Mod",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Mod Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc1 Shape Mod",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc1 Shape Mod Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc2 Shape Mod",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc2 Shape Mod Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc1 FM Mod",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc1 FM Mod Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc2 Sync Mod",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc2 Sync Mod Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod Wheel Amt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod Wheel Dest",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc 2 Coarse Tune",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc 2 Fine Tune",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc 2 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc 2 Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc 1 Coarse Tune",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc 1 Fine Tune",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc 1 Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc 1 FM Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise Color",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc 1 Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Osc 2 Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Noise Volume",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Cutoff Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Resonance",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Env Amt",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Slope",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Key Follow",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Voice Panning",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod FX Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod FX Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod FX Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod FX Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space FX Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space FX Amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space FX Param1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Space FX Param2",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

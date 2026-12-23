@@ -1,0 +1,170 @@
+{
+ "format": "AU",
+ "name": "UAD AMS DMX 15-80 S",
+ "shown": [
+  "Input Config",
+  "Output Config",
+  "Output Level",
+  "Input Ch A",
+  "Input Ch B",
+  "Regen Ch A",
+  "Regen Ch B",
+  "VCO Speed",
+  "VCO Depth",
+  "VCO Enable",
+  "Tempo Sync",
+  "VCO Set",
+  "Pan Ch A",
+  "Pan Ch B",
+  "Delay Ch A",
+  "Delay Ch B",
+  "Filter",
+  "Phase Ch A",
+  "Pitch Ch A",
+  "Pitch Ch B",
+  "Chorus Speed",
+  "Chorus Depth",
+  "Chorus Enable",
+  "Mix",
+  "Wet Solo",
+  "Bit Depth",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Input Config",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Config",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Ch A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Ch B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Regen Ch A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Regen Ch B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCO Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCO Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCO Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tempo Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VCO Set",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan Ch A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan Ch B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Ch A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Ch B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase Ch A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Ch A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch Ch B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus Speed",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bit Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

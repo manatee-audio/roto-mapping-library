@@ -1,0 +1,98 @@
+{
+ "format": "AU",
+ "name": "SSL Sourcerer",
+ "shown": [
+  "Time",
+  "Depth",
+  "HPF In",
+  "LPF In",
+  "LPF",
+  "Threshold",
+  "Detector",
+  "Ducking Delay Unit",
+  "External Sidechain",
+  "Sidechain Listen",
+  "Ducking",
+  "Ducking Gain",
+  "HPF",
+  "Ext Key Delay",
+  "Bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPF In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Detector",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducking Delay Unit",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "External Sidechain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducking",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducking Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HPF",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ext Key Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  }
+ ]
+}

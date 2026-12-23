@@ -1,0 +1,101 @@
+{
+ "format": "AU",
+ "name": "C1 comp (m)",
+ "shown": [
+  "Low/Peak Ref",
+  "Attack",
+  "Release",
+  "PDR Tc",
+  "Ratio",
+  "Makeup",
+  "Output Gain",
+  "Threshold"
+ ],
+ "parameters": [
+  {
+   "title": "Low/Peak Ref",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PDR Tc",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU_PEAK",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "IO Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Thresh Slider",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

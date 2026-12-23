@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "RX 11 De-click",
+ "shown": [
+  "Algorithm",
+  "Sensitivity",
+  "Output clicks only",
+  "Global bypass",
+  "Frequency skew",
+  "Click widening"
+ ],
+ "parameters": [
+  {
+   "title": "Algorithm",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output clicks only",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frequency skew",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Click widening",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

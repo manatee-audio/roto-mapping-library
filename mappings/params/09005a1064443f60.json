@@ -1,0 +1,153 @@
+{
+ "format": "AU",
+ "name": "Harrison 32 Bus",
+ "shown": [
+  "Input Drive",
+  "Limiter In",
+  "Input Drive In",
+  "Compressor Release",
+  "Compressor Threshold",
+  "Bypass",
+  "EQ Low Band Gain",
+  "EQ Mid Band Gain",
+  "EQ Pre Comp",
+  "Compressor Attack",
+  "Output Trim",
+  "Input Trim",
+  "Compressor Sidechain HPF In",
+  "Compressor Makeup",
+  "Compressor In",
+  "Compressor Sidechain HPF Frequency",
+  "Equalizer In",
+  "EQ Hi Band Frequency",
+  "EQ Hi Band Gain",
+  "Compressor Ratio"
+ ],
+ "parameters": [
+  {
+   "title": "Input Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Momentary Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limiter In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Drive In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Input Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "EQ Low Band Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Mid Band Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Reduction Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Pre Comp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Sidechain HPF In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Equalizer Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Makeup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Sidechain HPF Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Equalizer In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi Band Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi Band Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Ratio",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

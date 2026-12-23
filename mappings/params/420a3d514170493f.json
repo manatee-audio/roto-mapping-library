@@ -1,0 +1,496 @@
+{
+ "format": "AU",
+ "name": "Harrison FasTrack",
+ "shown": [
+  "Gate Release",
+  "De-Esser Attack",
+  "Gate Depth",
+  "Gate Ratio",
+  "Reverb In",
+  "Chorus Mix",
+  "Delay Output Level",
+  "De-Esser Hi Frequency",
+  "Delay Time",
+  "Compressor Release",
+  "Polarity",
+  "De-Esser Ess Depth",
+  "Filters In",
+  "Reverb Low-Pass Frequency",
+  "Compressor Threshold",
+  "Gate Hold",
+  "Gate Knee",
+  "Bypass",
+  "Delay In",
+  "De-Esser Threshold",
+  "Gate Hysteresis",
+  "Chorus In",
+  "Gate Threshold",
+  "Delay Low-Pass Frequency",
+  "Compressor Attack",
+  "High-Pass Filter Bump",
+  "High-Pass Filter Frequency",
+  "Chorus Delay",
+  "EQ Low Band Bell/Shelf Mode",
+  "Master Output Trim",
+  "Reverb Pre/Post-Processing",
+  "De-Esser Hi Solo",
+  "Reverb High-Pass Frequency",
+  "Routing",
+  "Master Input Trim",
+  "De-Esser Ess Solo",
+  "Compressor Makeup",
+  "De-Esser Hi Depth",
+  "Delay Pre/Post-Processing",
+  "De-Esser Ess Frequency",
+  "Reverb Damping",
+  "Compressor In",
+  "EQ Hi Band Frequency",
+  "EQ Hi-Mid Band Frequency",
+  "EQ Low-Mid Band Frequency",
+  "EQ Low Band Frequency",
+  "EQ Hi Band Gain",
+  "EQ Hi-Mid Band Gain",
+  "EQ Low-Mid Band Gain",
+  "EQ Low Band Gain",
+  "Delay Feedback",
+  "Reverb Output Level",
+  "Gate Attack",
+  "Reverb Room Size",
+  "Equalizer In",
+  "EQ Hi Band Bell/Shelf Mode",
+  "Chorus Detune",
+  "Gate In",
+  "De-Esser In",
+  "Delay High-Pass Frequency",
+  "Gate Expander Mode",
+  "Compressor Ratio",
+  "Low-Pass Filter Frequency"
+ ],
+ "parameters": [
+  {
+   "title": "Gate Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Momentary Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Reduction Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Input Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Input Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Hi Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Polarity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Ess Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Ess Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filters In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Low-Pass Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Input Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Knee",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Delay In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filters Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Hysteresis",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Reduction Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Low-Pass Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High-Pass Filter Bump",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High-Pass Filter Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low Band Bell/Shelf Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Output Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Pre/Post-Processing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Hi Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb High-Pass Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Routing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Master Input Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Equalizer Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Ess Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Makeup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Hi Depth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Pre/Post-Processing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Ess Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Damping",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi Band Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi-Mid Band Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low-Mid Band Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low Band Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi Band Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi-Mid Band Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low-Mid Band Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Low Band Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay Feedback",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Output Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Room Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Equalizer In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Hi Band Bell/Shelf Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Chorus Detune",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser In",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delay High-Pass Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Router Listen 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Router Listen 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Router Listen 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Router Listen 4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Router Listen 5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Router Listen 6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "De-Esser Reduction Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Expander Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low-Pass Filter Frequency",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

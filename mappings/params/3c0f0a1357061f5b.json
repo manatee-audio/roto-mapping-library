@@ -1,0 +1,74 @@
+{
+ "format": "AU",
+ "name": "SoundID Reference Plugin",
+ "shown": [
+  "Gain",
+  "Mono state",
+  "Mute state",
+  "Reverb amount",
+  "Calibration state",
+  "Previous preset",
+  "Bypass",
+  "Next preset",
+  "Safe headroom state",
+  "Dry/Wet",
+  "L/R channel swap state"
+ ],
+ "parameters": [
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mono state",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mute state",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb amount",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Calibration state",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Previous preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Next preset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Safe headroom state",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/R channel swap state",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

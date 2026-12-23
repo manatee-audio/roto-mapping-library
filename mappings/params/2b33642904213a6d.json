@@ -1,0 +1,86 @@
+{
+ "format": "AU",
+ "name": "UAD Precision Reflection Engine",
+ "shown": [
+  "Shape",
+  "Predelay",
+  "Size",
+  "Recirc",
+  "Lo Pass",
+  "Mix",
+  "Wet Solo",
+  "Pan A",
+  "Pan B",
+  "Pan Link",
+  "Level",
+  "Power",
+  "Sync"
+ ],
+ "parameters": [
+  {
+   "title": "Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Predelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Recirc",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Lo Pass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Wet Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Sync",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

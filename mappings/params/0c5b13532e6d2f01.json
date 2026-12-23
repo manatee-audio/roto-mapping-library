@@ -1,0 +1,742 @@
+{
+ "format": "AU",
+ "name": "Vocal Bender (m)",
+ "shown": [
+  "Mod1 Warp",
+  "Mod1 Level",
+  "Mod1 Rate Synced",
+  "Mod1 Rate",
+  "Mod1 Sync On/Off",
+  "Mod1 Phase",
+  "Mod1 Type",
+  "Mod1 Smooth",
+  "Mod1 Steps",
+  "Mod2 Warp",
+  "Mod2 Level",
+  "Mod2 Rate Synced",
+  "Mod2 Rate",
+  "Mod2 Sync On/Off",
+  "Mod2 Phase",
+  "Mod2 Type",
+  "Mod2 Smooth",
+  "Mod2 Steps",
+  "AM Attack",
+  "AM Release",
+  "AM Level",
+  "PT Smooth",
+  "PT Offset",
+  "PT Level",
+  "Pitch",
+  "Formant",
+  "Mix",
+  "Flatten Note",
+  "Flatten On/Off"
+ ],
+ "parameters": [
+  {
+   "title": "Mod1 Warp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Rate Synced",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Sync On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Smooth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Steps",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Warp",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Rate Synced",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Rate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Sync On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Smooth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Steps",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AM Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AM Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AM Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PT Smooth",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PT Offset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PT Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pitch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Formant",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flatten Note",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flatten On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO0 Tab",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LFO1 Tab",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AMP Tab",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PITCH Tab",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Slots Container",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BgImage SAMPLER GRAPH 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Warp Mod0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Warp Mod1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Warp Mod2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Warp Mod3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Level Mod0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Level Mod1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Level Mod2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Level Mod3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Rate Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Rate Mod0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Rate Mod1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Rate Mod2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Rate Mod3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Phase Mod0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Phase Mod1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Phase Mod2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Phase Mod3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Draw",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod1 Type Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BgImage SAMPLER GRAPH 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Warp Mod0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Warp Mod1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Warp Mod2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Warp Mod3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Level Mod0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Level Mod1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Level Mod2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Level Mod3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Rate Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Rate Mod0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Rate Mod1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Rate Mod2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Rate Mod3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Phase Mod0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Phase Mod1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Phase Mod2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Phase Mod3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Draw",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod2 Type Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod Erase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Save Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Delete Shape",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mod Draw On/Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BgImage AMP",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AM Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AM Attack Mod0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AM Attack Mod1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AM Attack Mod2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AM Attack Mod3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AM Release Mod0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AM Release Mod1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AM Release Mod2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AM Release Mod3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AM Level Mod0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AM Level Mod1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AM Level Mod2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "AM Level Mod3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BgImage PITCH_MODULATOR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PT Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PT Smooth Mod0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PT Smooth Mod1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PT Smooth Mod2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PT Smooth Mod3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PT Level Mod0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PT Level Mod1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PT Level Mod2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PT Level Mod3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Shapes Menu",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TilesScrollBar",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Fine",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Fine Knobs scals",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1 Pitch Mod0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1 Pitch Mod1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1 Pitch Mod2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1 Pitch Mod3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1 Formant Mod0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1 Formant Mod1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1 Formant Mod2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1 Formant Mod3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1 Mix Mod0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1 Mix Mod1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1 Mix Mod2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "1 Mix Mod3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Flatten Note Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expand Tab",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Collapse Tab",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CorrectionTcPitch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "CorrectionTcFormant",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_SHRINK_PSOLA_WINDOW",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EMPHASIS_EQ_OnOff",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EMPHASIS_EQ_Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EMPHASIS_EQ_Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "WATCH_VARS_FOR_EXPORT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_MONITOR_0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EXTREMA_DPLL_GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MIN_VOICED_DETECT_HZ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "MAX_VOICED_DETECT_HZ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_ENV_OUT_GAIN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_ENV_INP_ATT_TC_MS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_ENV_INP_REL_TC_MS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_ENV_OUT_ATT_TC_MS",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PARAM_ENV_OUT_REL_TC_MS",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "format": "AU",
+ "name": "C1 comp-sc (m)",
+ "shown": [
+  "Low/Peak Ref",
+  "LookAhead",
+  "Comp Attack",
+  "Comp Release",
+  "Comp PDR Tc",
+  "Comp Ratio",
+  "Comp Makeup",
+  "Output Gain",
+  "Threshold",
+  "Filter Type",
+  "Filter Freq",
+  "Filter Q",
+  "Monitor",
+  "EQ Mode"
+ ],
+ "parameters": [
+  {
+   "title": "Low/Peak Ref",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LookAhead",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp PDR Tc",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Makeup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "out VU mono",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compressor Attn",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip mono",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frq Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frq Mark",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "C1-IO Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "C1-Comp Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Thresh Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Thresh Slider",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Type Pop",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

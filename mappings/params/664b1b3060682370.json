@@ -1,0 +1,86 @@
+{
+ "format": "AU",
+ "name": "UAD EP-34 Tape Echo",
+ "shown": [
+  "Delay",
+  "Repeats",
+  "Echo Vol",
+  "Rec Vol",
+  "Treble",
+  "Bass",
+  "Pan",
+  "Input",
+  "Tension",
+  "Send",
+  "TempSync",
+  "WetSolo",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Repeats",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Echo Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Rec Vol",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pan",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tension",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Send",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "TempSync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "WetSolo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "SoulSquash",
+ "shown": [
+  "Output",
+  "Output Adj",
+  "Boost Switch",
+  "Input Adj",
+  "Compress",
+  "Dry Mix"
+ ],
+ "parameters": [
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Adj",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Boost Switch",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Adj",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Compress",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry Mix",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

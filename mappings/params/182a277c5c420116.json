@@ -1,0 +1,242 @@
+{
+ "format": "AU",
+ "name": "UAD Neve 88RS Legacy",
+ "shown": [
+  "Gate Enable",
+  "G/E Hyst",
+  "G/E THR",
+  "G/E -40dB",
+  "G/E RGE",
+  "G/E FAST",
+  "G/E REL",
+  "L/C Enable",
+  "L/C Gain",
+  "L/C HARD",
+  "L/C THR",
+  "L/C -20dB",
+  "L/C RAT",
+  "L/C FAST",
+  "L/C REL",
+  "EQ Enable",
+  "LF Gain",
+  "LF Freq",
+  "LF Shelf",
+  "LF HI-Q",
+  "LMF Gain",
+  "LMF Freq",
+  "LMF Q",
+  "HMF Gain",
+  "HMF Freq",
+  "HMF Q",
+  "HF Gain",
+  "HF Freq",
+  "HF Shelf",
+  "HF Hi-Q",
+  "LC Enable",
+  "LC Freq",
+  "HC Enable",
+  "HC Freq",
+  "SC-EQ",
+  "PRE-DYN",
+  "Phase",
+  "Output",
+  "Power"
+ ],
+ "parameters": [
+  {
+   "title": "Gate Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "G/E Hyst",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "G/E THR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "G/E -40dB",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "G/E RGE",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "G/E FAST",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "G/E REL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/C Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/C Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/C HARD",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/C THR",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/C -20dB",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/C RAT",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/C FAST",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "L/C REL",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "EQ Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LF HI-Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LMF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HMF Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Shelf",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Hi-Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LC Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LC Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HC Enable",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HC Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "SC-EQ",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PRE-DYN",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Phase",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Power",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

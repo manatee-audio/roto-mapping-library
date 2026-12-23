@@ -1,0 +1,447 @@
+{
+ "format": "AU",
+ "name": "Clarity Vx - DeReverb Pro (s)",
+ "shown": [
+  "Main Knob",
+  "Difference",
+  "Global Bypass",
+  "Reset Neural Network",
+  "Auto Reset",
+  "Analysis/Width",
+  "Strength Multiplier",
+  "Tail Smoothing",
+  "Presence",
+  "Band 1 On / Off",
+  "Band 1 Frq",
+  "Band 1 Strength",
+  "Band 1 Q",
+  "Band 1 Solo",
+  "Band 2 On / Off",
+  "Band 2 Frq",
+  "Band 2 Strength",
+  "Band 2 Q",
+  "Band 2 Solo",
+  "Band 3 On / Off",
+  "Band 3 Frq",
+  "Band 3 Strength",
+  "Band 3 Q",
+  "Band 3 Solo",
+  "Band 4 On / Off",
+  "Band 4 Frq",
+  "Band 4 Strength",
+  "Band 4 Q",
+  "Band 4 Solo",
+  "Band 5 On / Off",
+  "Band 5 Frq",
+  "Band 5 Strength",
+  "Band 5 Q",
+  "Band 5 Solo",
+  "Band 6 On / Off",
+  "Band 6 Frq",
+  "Band 6 Strength",
+  "Band 6 Q",
+  "Band 6 Solo",
+  "Link L/R Output",
+  "Output Volume Left",
+  "Output Volume Right",
+  "Output Width",
+  "Limiter"
+ ],
+ "parameters": [
+  {
+   "title": "Main Knob",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Difference",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reset Neural Network",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Reset",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analysis/Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Strength Multiplier",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Tail Smoothing",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Presence",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 On / Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Frq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Strength",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 On / Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Frq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Strength",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 On / Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Frq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Strength",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 On / Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Frq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Strength",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 On / Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Frq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Strength",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 On / Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Frq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Strength",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Solo",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link L/R Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Volume Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Volume Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Width",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Limiter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Network Type Hover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Network Type Inc",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Network Type Dec",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Network Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Collapse Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "NR Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Widget bg",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Widget bg",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Widget bg",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Widget bg",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Widget bg",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Widget bg",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 1 Values Hover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 2 Values Hover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 3 Values Hover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 4 Values Hover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 5 Values Hover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Band 6 Values Hover",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Advanced control modified off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Advanced control modified",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Network Type Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "FFT View",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reset Request Arrow Animation",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attenuation L1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reset Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Load Message Display",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analysis/Width Popup",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

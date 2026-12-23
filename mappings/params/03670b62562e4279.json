@@ -1,0 +1,85 @@
+{
+ "format": "VST",
+ "name": "VCA Compressor",
+ "shown": [
+  "Compression",
+  "Ratio",
+  "Output",
+  "Attack",
+  "Release",
+  "HF Make-Up",
+  "Stereo Link",
+  "Sidechain Punch",
+  "Sidechain Filter",
+  "External Sidechain",
+  "Output Drive",
+  "Dry/Wet"
+ ],
+ "parameters": [
+  {
+   "title": "Compression",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "HF Make-Up",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Stereo Link",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Punch",
+   "stepCount": 1,
+   "bypass": false
+  },
+  {
+   "title": "Sidechain Filter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "External Sidechain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 1,
+   "bypass": true
+  }
+ ]
+}

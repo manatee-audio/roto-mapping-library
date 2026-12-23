@@ -1,0 +1,32 @@
+{
+ "format": "AU",
+ "name": "Smasher",
+ "shown": [
+  "Bypass",
+  "Input Gain",
+  "Output Gain",
+  "Mix"
+ ],
+ "parameters": [
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

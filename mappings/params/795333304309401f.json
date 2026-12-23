@@ -1,0 +1,46 @@
+{
+ "format": "AU",
+ "name": "RVox (m)",
+ "shown": [
+  "Compression",
+  "Gate",
+  "Gain"
+ ],
+ "parameters": [
+  {
+   "title": "Compression",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attn",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Skin Type",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

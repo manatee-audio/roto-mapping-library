@@ -1,0 +1,32 @@
+{
+ "format": "AU",
+ "name": "RX 11 De-plosive",
+ "shown": [
+  "Sensitivity",
+  "Strength",
+  "Frequency limit [Hz]",
+  "Global bypass"
+ ],
+ "parameters": [
+  {
+   "title": "Sensitivity",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Strength",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frequency limit [Hz]",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Global bypass",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

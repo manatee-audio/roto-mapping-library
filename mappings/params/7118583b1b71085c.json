@@ -1,0 +1,329 @@
+{
+ "format": "AU",
+ "name": "CLA-76 (m)",
+ "shown": [
+  "Input",
+  "Output",
+  "Attack",
+  "Release",
+  "Ratio",
+  "Analog",
+  "Revision",
+  "Meter",
+  "Comp Off",
+  "Mix",
+  "Trim"
+ ],
+ "parameters": [
+  {
+   "title": "Input",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analog",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Revision",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trim",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input_7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input_8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input_9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input_10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input_11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input_12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input_13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input_14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input_15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input_16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input_17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_7",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_8",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_9",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_10",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_11",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_12",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_13",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_14",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_15",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_16",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output_17",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack_0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attack_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release_0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release_1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release_2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release_3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release_4",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release_5",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Release_6",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reduction Meter",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Peak Led",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

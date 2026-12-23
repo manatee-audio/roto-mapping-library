@@ -1,0 +1,206 @@
+{
+ "format": "AU",
+ "name": "SSL GateVerb",
+ "shown": [
+  "Mix",
+  "Kill",
+  "Size",
+  "Time",
+  "Retro",
+  "Trigger High Cut",
+  "Time Sync",
+  "Ducking Threshold",
+  "Ducking Release",
+  "Pre-Delay Division",
+  "Ducking Ext S/C",
+  "Gate Hold Sync",
+  "Feedback Gate",
+  "Trigger",
+  "Gate Hold",
+  "Gate Release",
+  "Output Gain",
+  "Time Division",
+  "Pre-Delay",
+  "Ducking Attack",
+  "Density",
+  "Trigger Listen",
+  "Trigger Low Cut",
+  "Reverb Gate",
+  "Trigger Source",
+  "Gate Attack",
+  "Gate Hold Division",
+  "Ducking",
+  "Input Gain",
+  "Pre-Delay Sync",
+  "Bypass",
+  "Colour",
+  "Freeze"
+ ],
+ "parameters": [
+  {
+   "title": "Mix",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Kill",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Size",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Retro",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trigger High Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducking Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducking Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre-Delay Division",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducking Ext S/C",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Hold Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Feedback Gate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trigger",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Time Division",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre-Delay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducking Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Density",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trigger Listen",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trigger Low Cut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Reverb Gate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Trigger Source",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Hold Division",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ducking",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Pre-Delay Sync",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Bypass",
+   "stepCount": 0,
+   "bypass": true
+  },
+  {
+   "title": "Colour",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Freeze",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

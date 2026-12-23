@@ -1,0 +1,303 @@
+{
+ "format": "AU",
+ "name": "C1 comp-gate (s)",
+ "shown": [
+  "Low/Peak ref",
+  "Gate Hold",
+  "LookAhead",
+  "Gate Attack",
+  "Gate Release",
+  "Floor",
+  "Gate open",
+  "Gate close",
+  "Expander/Gate",
+  "Exp Bypass",
+  "Comp Attack",
+  "Comp Release",
+  "PDR Tc",
+  "Ratio",
+  "Makeup Gain",
+  "Output Gain",
+  "Threshold",
+  "Comp Bypass",
+  "In Left Gain",
+  "In Right Gain",
+  "Filter Type",
+  "Filter Freq",
+  "Filter Q",
+  "Gate Filter On",
+  "Select monitor",
+  "Comp Filter On",
+  "Key Mode",
+  "Strap Att",
+  "Strap Rel",
+  "Strap Thresh"
+ ],
+ "parameters": [
+  {
+   "title": "Low/Peak ref",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Hold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "LookAhead",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Floor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate open",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate close",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Expander/Gate",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Exp Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Attack",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "PDR Tc",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Makeup Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Bypass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In Left Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "In Right Gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Type",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Freq",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Q",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Filter On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Select monitor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Filter On",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Key Mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Strap Att",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Strap Rel",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Strap Thresh",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Exp PEAK",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Exp Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp PEAK",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip L",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frq Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frq Mark",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "C1-IO Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dummy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Comp Energy",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Open Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Close Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold Marker",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold Slider",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Close Slider",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Gate Open Slider",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Strap EQ mode",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Key Mode Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Out VU R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip R",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Filter Type Pop",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GateSliderMaster",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "format": "AU",
+ "name": "Abbey Road Plates (m->s)",
+ "shown": [
+  "Plate Selector",
+  "Damper",
+  "BassCut",
+  "Drive",
+  "Predelay",
+  "Treble",
+  "Analog",
+  "Input Level",
+  "Dry/Wet",
+  "Output Level Left",
+  "Output Level Right",
+  "Output Link"
+ ],
+ "parameters": [
+  {
+   "title": "Plate Selector",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Damper",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BassCut",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Predelay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analog",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input Level",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Level Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Level Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU In Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU In Left Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Out Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Out Left Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Out Right",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Out Right Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plate Selector A",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plate Selector B",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plate Selector C",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Plate Selector D",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BassCut 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BassCut 1",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BassCut 2",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "BassCut 3",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive 50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Drive 100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Predelay 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Predelay 250",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Predelay 500",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble -20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Treble +20",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analog Off",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analog 50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Analog 100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet 0",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet 50",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Dry/Wet 100",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Collapse",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Damper +",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Damper -",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Load Message Display",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "GraphType",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

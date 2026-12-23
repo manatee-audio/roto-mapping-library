@@ -1,0 +1,87 @@
+{
+ "format": "AU",
+ "name": "MaxxBass (s)",
+ "shown": [
+  "Input gain",
+  "Orig Bass gain",
+  "Ratio",
+  "Harmonics gain",
+  "Harmonics Decay",
+  "Response",
+  "Monitor",
+  "Highpass",
+  "Frequency"
+ ],
+ "parameters": [
+  {
+   "title": "Input gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Orig Bass gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ratio",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harmonics gain",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Harmonics Decay",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Response",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Monitor",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highpass",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Frequency",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Graph",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Left",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Clip",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Highpass Popup",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "VU Right",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "format": "AU",
+ "name": "kHs 3-Band EQ",
+ "shown": [
+  "Low",
+  "Mid",
+  "High",
+  "Low Split",
+  "High Split",
+  "Enabled"
+ ],
+ "parameters": [
+  {
+   "title": "Low",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Mid",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Low Split",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "High Split",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Enabled",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}

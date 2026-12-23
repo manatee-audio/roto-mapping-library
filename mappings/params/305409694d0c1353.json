@@ -1,0 +1,57 @@
+{
+ "format": "AU",
+ "name": "L1 limiter (m)",
+ "shown": [
+  "Release",
+  "Ceiling",
+  "Threshold",
+  "Auto Release"
+ ],
+ "parameters": [
+  {
+   "title": "Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Ceiling",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Threshold",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Auto Release",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Attenuation VU",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Link",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Input VUs",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Output VUs",
+   "stepCount": 0,
+   "bypass": false
+  },
+  {
+   "title": "Update Modern Classic Skin",
+   "stepCount": 0,
+   "bypass": false
+  }
+ ]
+}
